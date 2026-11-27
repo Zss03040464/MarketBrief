@@ -1,0 +1,28 @@
+name: MarketBrief Daily Run
+
+on:
+  schedule:
+    - cron: "30 0,12 * * 1-5"
+  workflow_dispatch:
+
+jobs:
+  build-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Generate brief
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: python run_brief.py
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: marketbrief-output
+          path: output/

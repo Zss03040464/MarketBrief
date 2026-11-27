@@ -1,0 +1,119 @@
+"""Fetch clean 1-month daily quotes and 15-day price trends."""
+
+from __future__ import annotations
+
+import json
+import urllib.error
+import urllib.parse
+import urllib.request
+from dataclasses import dataclass
+from typing import Any
+
+
+USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+
+
+@dataclass
+class QuoteSnapshot:
+    symbol: str
+    name: str
+    market: str
+    sector: str
+    currency: str
+    last_price: float
+    change_pct: float
+    return_5d: float
+    vol_ratio: float
+    sparkline_15d: list[float]
+    is_notable: bool
+    ok: bool = True
+    error: str = ""
+
+
+def _http_get(url: str, timeout: int = 12) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read()
+
+
+def fetch_quotes(items: list[dict[str, Any]], alert_change_pct: float = 3.0, timeout: int = 12) -> list[QuoteSnapshot]:
+    """Fetch 1-month daily prices & volumes from Yahoo Finance without heavy technical indicators."""
+    results: list[QuoteSnapshot] = []
+    for item in items:
+        symbol = item["symbol"]
+        name = item.get("name", symbol)
+        market = item.get("market", "US")
+        sector = item.get("sector", "指数")
+        encoded = urllib.parse.quote(symbol, safe="")
+        url = f"https://query1.finance.yahoo.com/v8/finance/chart/{encoded}?interval=1d&range=1mo"
+        try:
+            raw = _http_get(url, timeout=timeout)
+            payload = json.loads(raw.decode("utf-8"))
+            chart_res = (payload.get("chart") or {}).get("result") or []
+            if not chart_res:
+                raise ValueError("empty chart result")
+            node = chart_res[0]
+            meta = node.get("meta") or {}
+            currency = str(meta.get("currency") or ("HKD" if market == "HK" else "USD"))
+            quote = ((node.get("indicators") or {}).get("quote") or [{}])[0]
+            raw_close = quote.get("close") or []
+            raw_vol = quote.get("volume") or []
+
+            closes: list[float] = []
+            volumes: list[int] = []
+            for i, c in enumerate(raw_close):
+                if c is None:
+                    continue
+                closes.append(float(c))
+                volumes.append(int(raw_vol[i]) if i < len(raw_vol) and raw_vol[i] is not None else 0)
+
+            if len(closes) < 2:
+                raise ValueError("insufficient trading days")
+
+            last_price = closes[-1]
+            prev_close = closes[-2]
+            change_pct = (last_price - prev_close) / prev_close * 100.0 if prev_close else 0.0
+
+            idx_5d = max(0, len(closes) - 6)
+            base_5d = closes[idx_5d]
+            return_5d = (last_price - base_5d) / base_5d * 100.0 if base_5d else 0.0
+
+            prev_vols = [v for v in volumes[:-1][-10:] if v > 0]
+            last_vol = volumes[-1]
+            avg_vol = sum(prev_vols) / len(prev_vols) if prev_vols else 0.0
+            vol_ratio = (last_vol / avg_vol) if (avg_vol > 0 and last_vol > 0) else 1.0
+
+            results.append(
+                QuoteSnapshot(
+                    symbol=symbol,
+                    name=name,
+                    market=market,
+                    sector=sector,
+                    currency=currency,
+                    last_price=round(last_price, 2),
+                    change_pct=round(change_pct, 2),
+                    return_5d=round(return_5d, 2),
+                    vol_ratio=round(vol_ratio, 2),
+                    sparkline_15d=[round(x, 2) for x in closes[-15:]],
+                    is_notable=abs(change_pct) >= alert_change_pct,
+                )
+            )
+        except (urllib.error.URLError, TimeoutError, ValueError, KeyError, json.JSONDecodeError) as exc:
+            results.append(
+                QuoteSnapshot(
+                    symbol=symbol,
+                    name=name,
+                    market=market,
+                    sector=sector,
+                    currency="HKD" if market == "HK" else "USD",
+                    last_price=0.0,
+                    change_pct=0.0,
+                    return_5d=0.0,
+                    vol_ratio=1.0,
+                    sparkline_15d=[],
+                    is_notable=False,
+                    ok=False,
+                    error=str(exc),
+                )
+            )
+    return results
