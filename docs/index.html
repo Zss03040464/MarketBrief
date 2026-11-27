@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MarketBrief · 港美股市场热点工作台</title>
+  <style>
+    :root {
+      font-family: "Inter Variable", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      --ink: #1a2329;
+      --graphite: #354149;
+      --muted: #738089;
+      --faint: #9ca6ac;
+      --line: rgba(55, 68, 77, 0.12);
+      --cyan: #287f84;
+      --cyan-soft: #dcebec;
+      --green: #3d806e;
+      --red: #b3544d;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100vh; background: #edf0f2; color: var(--ink); -webkit-font-smoothing: antialiased; }
+    button, input { font: inherit; color: inherit; }
+    .app-shell { min-height: 100vh; display: grid; grid-template-columns: 192px minmax(0, 1fr); }
+
+    /* LogiLens-style dark slate sidebar */
+    .sidebar {
+      position: sticky; top: 0; height: 100vh; padding: 20px 10px 16px;
+      display: flex; flex-direction: column; color: rgba(255,255,255,.92);
+      background: #2b353c; border-radius: 0 14px 14px 0;
+      box-shadow: inset -1px 0 rgba(255,255,255,.16), 10px 0 32px rgba(37,48,56,.12);
+    }
+    .brand { height: 54px; padding: 0 12px 16px; display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 650; color: #fff; }
+    .brand-mark {
+      width: 30px; height: 30px; display: grid; place-items: center; border-radius: 8px;
+      border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.09); font-size: 13px; color: #91ced0;
+    }
+    .nav-list { display: grid; gap: 4px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.1); }
+    .nav-item {
+      position: relative; width: 100%; height: 42px; padding: 0 14px; display: flex; align-items: center; gap: 10px;
+      color: rgba(255,255,255,.7); background: transparent; border: 0; border-radius: 8px; cursor: pointer; font-size: 13.5px; text-align: left;
+    }
+    .nav-item:hover { color: #fff; background: rgba(255,255,255,.06); }
+    .nav-item.is-active { color: #fff; background: rgba(255,255,255,.11); box-shadow: inset 0 1px rgba(255,255,255,.12); }
+    .nav-item.is-active::before { content: ""; position: absolute; left: -10px; width: 2.5px; height: 22px; border-radius: 2px; background: #91ced0; }
+    .sidebar-footer { margin-top: auto; }
+    .source-status {
+      padding: 11px 12px; display: flex; align-items: center; gap: 10px;
+      border: 1px solid rgba(255,255,255,.1); border-radius: 8px; background: rgba(255,255,255,.05);
+    }
+    .source-status i { width: 7px; height: 7px; border-radius: 50%; background: #5eb7aa; box-shadow: 0 0 0 4px rgba(94,183,170,.14); flex-shrink: 0; }
+    .source-status strong { display: block; font-size: 12px; font-weight: 600; }
+    .source-status small { display: block; font-size: 10.5px; color: rgba(255,255,255,.55); margin-top: 2px; }
+
+    /* Main shell & topbar */
+    .main-shell { min-width: 0; padding: 0 20px 20px; display: grid; grid-template-rows: 78px minmax(0, 1fr); }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+    .eyebrow { margin: 0 0 3px; color: var(--faint); font-size: 11px; font-weight: 600; }
+    .topbar h1 { margin: 0; font-size: 22px; font-weight: 670; letter-spacing: -0.2px; }
+    .topbar-actions {
+      height: 40px; padding: 0 12px; display: flex; align-items: center; gap: 12px; border-radius: 10px;
+      border: 1px solid rgba(255,255,255,.8); background: rgba(249,250,251,.78);
+      box-shadow: inset 0 1px rgba(255,255,255,.7), 0 8px 20px rgba(37,48,55,.06); font-size: 12px; color: var(--muted);
+    }
+    .divider { width: 1px; height: 16px; background: var(--line); }
+
+    /* Frosted page stage */
+    .page-stage {
+      border: 1px solid rgba(54,67,76,.12); border-radius: 12px; background: rgba(249,250,251,.88);
+      box-shadow: 0 17px 42px rgba(49,61,69,.08); overflow: hidden; display: flex; flex-direction: column;
+    }
+    .metric-strip {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-bottom: 1px solid var(--line); background: rgba(255,255,255,.55);
+    }
+    .metric-strip > div {
+      padding: 14px 18px; display: flex; align-items: flex-end; justify-content: space-between; gap: 10px;
+      border-right: 1px solid var(--line);
+    }
+    .metric-strip > div:last-child { border-right: 0; }
+    .metric-strip span { color: var(--muted); font-size: 11.5px; }
+    .metric-strip strong { font-size: 22px; font-weight: 650; font-variant-numeric: tabular-nums; }
+    .up { color: var(--green); } .down { color: var(--red); }
+
+    .view-pane { display: none; padding: 18px; flex: 1; }
+    .view-pane.is-active { display: block; }
+
+    /* Overview 2-col layout */
+    .overview-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; align-items: start; }
+    .section-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 8px; flex-wrap: wrap; }
+    .section-head h2 { margin: 0; font-size: 15px; font-weight: 650; color: var(--ink); }
+    .filter-group { display: flex; gap: 6px; flex-wrap: wrap; }
+    .pill-btn {
+      padding: 5px 11px; border-radius: 7px; border: 1px solid var(--line); background: #fff;
+      font-size: 12px; color: var(--graphite); cursor: pointer;
+    }
+    .pill-btn.active { background: #34454d; color: #fff; border-color: #34454d; }
+
+    .topic-stack { display: flex; flex-direction: column; gap: 12px; }
+    .topic-card {
+      background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px;
+      box-shadow: 0 4px 14px rgba(37,48,55,.04);
+    }
+    .topic-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+    .topic-head h3 { margin: 0; font-size: 14.5px; font-weight: 650; color: var(--cyan); }
+    .topic-head small { color: var(--muted); font-size: 11.5px; }
+    .chip-row { display: flex; gap: 6px; flex-wrap: wrap; }
+    .sym-pill {
+      padding: 3px 8px; border-radius: 6px; border: 1px solid var(--line); background: #f7f9fa;
+      font-size: 11.5px; cursor: pointer;
+    }
+    .sym-pill:hover { border-color: var(--cyan); }
+    .topic-news-ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 7px; }
+    .topic-news-li { display: flex; align-items: baseline; gap: 7px; font-size: 12.8px; line-height: 1.5; color: var(--graphite); }
+    .li-time { color: var(--faint); font-size: 11px; font-variant-numeric: tabular-nums; flex-shrink: 0; }
+    .li-ch { background: var(--cyan-soft); color: var(--cyan); font-size: 11px; padding: 1px 6px; border-radius: 4px; flex-shrink: 0; }
+    .li-title { flex: 1; }
+
+    .quote-card { background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    th { text-align: left; padding: 9px 10px; color: var(--muted); font-weight: 600; font-size: 11.5px; border-bottom: 1px solid var(--line); background: #f7f9fa; }
+    th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; }
+    td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+    tr.quote-row { cursor: pointer; }
+    tr.quote-row:hover, tr.quote-row.selected { background: #eef5f6; }
+    .q-name { font-weight: 600; display: flex; align-items: center; gap: 5px; }
+    .q-sub { font-size: 11px; color: var(--muted); margin-top: 1px; }
+    .notable-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--cyan); display: inline-block; }
+
+    /* Brief & copy view */
+    .brief-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 18px; align-items: start; }
+    .doc-box { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+    .doc-pre { white-space: pre-wrap; font-family: inherit; font-size: 13px; line-height: 1.65; color: var(--graphite); margin: 0; }
+    .copy-card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 12px; }
+    .copy-card p { margin: 8px 0 0; font-size: 13px; line-height: 1.65; color: var(--graphite); }
+
+    /* Feed search view */
+    .search-input {
+      width: 240px; padding: 6px 10px; border-radius: 7px; border: 1px solid var(--line); background: #fff; font-size: 12.5px;
+    }
+    .feed-list { display: flex; flex-direction: column; gap: 10px; max-height: 640px; overflow-y: auto; }
+    .feed-row { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 11px 14px; }
+    .feed-row.selected { border-color: var(--cyan); background: #f3f9f9; }
+    .feed-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 5px; }
+    .topic-pill { background: #f1f5f9; color: var(--graphite); font-size: 11px; padding: 1px 6px; border-radius: 4px; }
+    .imp-tag { background: rgba(179,84,77,.12); color: var(--red); font-size: 11px; padding: 1px 6px; border-radius: 4px; font-weight: 600; }
+    .feed-sym { background: #e8f1f8; color: #2b5c8f; font-size: 11px; padding: 1px 6px; border-radius: 4px; font-weight: 600; }
+    .feed-title { font-size: 13.5px; font-weight: 600; margin-bottom: 3px; }
+    .feed-body { font-size: 12.2px; color: var(--muted); line-height: 1.55; }
+
+    @media (max-width: 1024px) {
+      .app-shell { grid-template-columns: 1fr; }
+      .sidebar { position: static; height: auto; border-radius: 0; }
+      .metric-strip, .overview-grid, .brief-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">MB</div>
+        <span>MarketBrief</span>
+      </div>
+      <nav class="nav-list">
+        <button class="nav-item is-active" onclick="switchView('overview', this)">热点总览</button>
+        <button class="nav-item" onclick="switchView('brief', this)">简报与素材</button>
+        <button class="nav-item" onclick="switchView('feeds', this)">快讯检索库</button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="source-status">
+          <i></i>
+          <span>
+            <strong>资讯与行情已同步</strong>
+            <small>58 条去重快讯</small>
+          </span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-shell">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">运营工作台 / 港美股热点</div>
+          <h1 id="page-title">热点总览</h1>
+        </div>
+        <div class="topbar-actions">
+          <span>日期：2026-11-27</span>
+          <span class="divider"></span>
+          <span>更新：2026-11-27 23:56:45</span>
+        </div>
+      </header>
+
+      <section class="page-stage">
+        <div class="metric-strip">
+          <div><span>纳指100 ETF · QQQ</span><strong class="up">+1.79%</strong></div>
+          <div><span>恒生科技 ETF · 3033.HK</span><strong class="up">+6.26%</strong></div>
+          <div><span>今日聚合快讯</span><strong>58</strong></div>
+          <div><span>显著波动标的 (≥3%)</span><strong>9</strong></div>
+        </div>
+
+        <div id="view-overview" class="view-pane is-active">
+          <div class="overview-grid">
+            <div>
+              <div class="section-head">
+                <h2>今日市场热点主线</h2>
+                <button class="pill-btn" id="clear-sym-btn" style="display:none;" onclick="selectSymbol(null)">清除标的筛选</button>
+              </div>
+              <div class="topic-stack"><article class="topic-card"><div class="topic-head"><div><h3>AI算力与科技产品</h3><small>16 条聚合快讯 · 2 条重点</small></div><div class="chip-row"><button class="sym-pill" onclick="selectSymbol('3690.HK')">美团-W <span class="up">+8.21%</span></button><button class="sym-pill" onclick="selectSymbol('1211.HK')">比亚迪股份 <span class="up">+3.69%</span></button><button class="sym-pill" onclick="selectSymbol('NVDA')">英伟达 <span class="down">-1.26%</span></button><button class="sym-pill" onclick="selectSymbol('MSFT')">微软 <span class="up">+0.31%</span></button></div></div><ul class="topic-news-ul"><li class="topic-news-li"><span class="li-time">11-27 21:32</span><span class="li-ch">美股</span><span class="li-title">周五美股盘前你需要了解的全球要闻</span></li><li class="topic-news-li"><span class="li-time">11-27 21:15</span><span class="li-ch">港股</span><span class="li-title">王兴：预计明年AI相关的资本支出将低于今年</span></li><li class="topic-news-li"><span class="li-time">11-27 20:27</span><span class="li-ch">港股</span><span class="li-title">比亚迪海洋网发布第五大IP，旗舰MPV海鲸首秀</span></li><li class="topic-news-li"><span class="li-time">11-27 18:06</span><span class="li-ch">港股</span><span class="li-title">支付宝与比亚迪、理想等80多家车企完成定点</span></li></ul></article><article class="topic-card"><div class="topic-head"><div><h3>财报与业绩</h3><small>3 条聚合快讯 · 2 条重点</small></div><div class="chip-row"><button class="sym-pill" onclick="selectSymbol('3690.HK')">美团-W <span class="up">+8.21%</span></button></div></div><ul class="topic-news-ul"><li class="topic-news-li"><span class="li-time">11-27 16:31</span><span class="li-ch">港股</span><span class="li-title">美团第三季度营收1,155.6亿元人民币，预估1,133.7亿元人民币</span></li><li class="topic-news-li"><span class="li-time">11-27 22:31</span><span class="li-ch">港股</span><span class="li-title">恒大汽车：联交所上市委员会决定取消公司的上市地位</span></li><li class="topic-news-li"><span class="li-time">11-27 23:11</span><span class="li-ch">宏观</span><span class="li-title">俄罗斯天然气公司Gazprom三季度净利润2465亿卢布</span></li></ul></article><article class="topic-card"><div class="topic-head"><div><h3>宏观利率与政策</h3><small>4 条聚合快讯 · 1 条重点</small></div><div class="chip-row"><button class="sym-pill" onclick="selectSymbol('9988.HK')">阿里巴巴-W <span class="up">+7.03%</span></button><button class="sym-pill" onclick="selectSymbol('AMD')">AMD <span class="up">+2.08%</span></button><button class="sym-pill" onclick="selectSymbol('NVDA')">英伟达 <span class="down">-1.26%</span></button></div></div><ul class="topic-news-ul"><li class="topic-news-li"><span class="li-time">11-27 22:31</span><span class="li-ch">美股</span><span class="li-title">美股开盘：纳斯达克100指数涨1.5%，中概指数涨3%</span></li><li class="topic-news-li"><span class="li-time">11-27 22:12</span><span class="li-ch">美股</span><span class="li-title">美联储常备回购便利工具使用量创九个月新高</span></li><li class="topic-news-li"><span class="li-time">11-27 22:02</span><span class="li-ch">美股</span><span class="li-title">据美国纽约联储数据，上个交易日（11月25日）担保隔夜融资利率（SOFR）报3.95%，之前一天报3.94%</span></li><li class="topic-news-li"><span class="li-time">11-27 21:35</span><span class="li-ch">美股</span><span class="li-title">美国商品贸易逆差连续第四个月扩大，资本品进口继续增长</span></li></ul></article><article class="topic-card"><div class="topic-head"><div><h3>中概与港股动态</h3><small>3 条聚合快讯 · 1 条重点</small></div><div class="chip-row"></div></div><ul class="topic-news-ul"><li class="topic-news-li"><span class="li-time">11-27 18:27</span><span class="li-ch">港股</span><span class="li-title">港交所科技100指数调整成份股，立讯精密、中际旭创等6只股票获纳入</span></li><li class="topic-news-li"><span class="li-time">11-27 18:11</span><span class="li-ch">港股</span><span class="li-title">京东健康：陈兴垚辞任审计委员会主席，Laura Marie Butler接任</span></li><li class="topic-news-li"><span class="li-time">11-27 17:11</span><span class="li-ch">港股</span><span class="li-title">泡泡玛特：11月27日于港交所斥资约4949万港元回购35万股</span></li></ul></article></div>
+            </div>
+
+            <div>
+              <div class="section-head">
+                <h2>核心标的盘面（15日走势）</h2>
+                <div class="filter-group" id="market-filters">
+                  <button class="pill-btn active" onclick="filterMarket('ALL', this)">全部</button>
+                  <button class="pill-btn" onclick="filterMarket('US', this)">美股</button>
+                  <button class="pill-btn" onclick="filterMarket('HK', this)">港股</button>
+                </div>
+              </div>
+              <div class="quote-card">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>标的</th>
+                      <th class="num">最新价</th>
+                      <th class="num">日涨跌</th>
+                      <th>15日走势</th>
+                    </tr>
+                  </thead>
+                  <tbody><tr class="quote-row" data-market="HK" data-symbol="3690.HK" onclick="selectSymbol('3690.HK')"><td><div class="q-name"><span class="notable-dot" title="波动超过3%"></span>美团-W</div><div class="q-sub">3690.HK · 本地生活</div></td><td class="num">67.85<div class="q-sub">HKD</div></td><td class="num up"><strong>+8.21%</strong><div class="q-sub">5日 +2.0%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#3d806e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,3.4 7.7,3.0 13.4,6.4 19.1,7.4 24.9,10.3 30.6,8.1 36.3,9.4 42.0,9.9 47.7,13.2 53.4,14.5 59.1,14.7 64.9,17.5 70.6,21.0 76.3,19.4 82.0,12.8"/></svg></td></tr><tr class="quote-row" data-market="HK" data-symbol="9988.HK" onclick="selectSymbol('9988.HK')"><td><div class="q-name"><span class="notable-dot" title="波动超过3%"></span>阿里巴巴-W</div><div class="q-sub">9988.HK · 电商与云</div></td><td class="num">88.3<div class="q-sub">HKD</div></td><td class="num up"><strong>+7.03%</strong><div class="q-sub">5日 +5.9%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#3d806e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,3.0 7.7,5.2 13.4,6.0 19.1,11.1 24.9,13.5 30.6,13.8 36.3,17.3 42.0,17.5 47.7,21.0 53.4,18.9 59.1,19.1 64.9,19.8 70.6,20.5 76.3,19.5 82.0,15.2"/></svg></td></tr><tr class="quote-row" data-market="US" data-symbol="TSLA" onclick="selectSymbol('TSLA')"><td><div class="q-name"><span class="notable-dot" title="波动超过3%"></span>特斯拉</div><div class="q-sub">TSLA · 智能驾驶</div></td><td class="num">398.8<div class="q-sub">USD</div></td><td class="num up"><strong>+4.91%</strong><div class="q-sub">5日 +6.5%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#3d806e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,16.8 7.7,10.0 13.4,9.5 19.1,5.7 24.9,3.5 30.6,5.9 36.3,9.5 42.0,9.3 47.7,8.1 53.4,11.3 59.1,21.0 64.9,7.5 70.6,7.8 76.3,9.3 82.0,3.0"/></svg></td></tr><tr class="quote-row" data-market="HK" data-symbol="9888.HK" onclick="selectSymbol('9888.HK')"><td><div class="q-name"><span class="notable-dot" title="波动超过3%"></span>百度集团-SW</div><div class="q-sub">9888.HK · 搜索与AI</div></td><td class="num">62.65<div class="q-sub">HKD</div></td><td class="num up"><strong>+4.77%</strong><div class="q-sub">5日 -2.2%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#3d806e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,4.1 7.7,3.0 13.4,4.0 19.1,5.6 24.9,8.0 30.6,7.0 36.3,11.0 42.0,11.6 47.7,14.7 53.4,17.2 59.1,17.6 64.9,18.6 70.6,20.2 76.3,21.0 82.0,18.4"/></svg></td></tr><tr class="quote-row" data-market="HK" data-symbol="1810.HK" onclick="selectSymbol('1810.HK')"><td><div class="q-name"><span class="notable-dot" title="波动超过3%"></span>小米集团-W</div><div class="q-sub">1810.HK · 消费电子</div></td><td class="num">27.8<div class="q-sub">HKD</div></td><td class="num up"><strong>+4.51%</strong><div class="q-sub">5日 +0.6%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#3d806e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,5.2 7.7,3.0 13.4,5.2 19.1,5.7 24.9,10.6 30.6,9.7 36.3,7.0 42.0,7.1 47.7,12.1 53.4,16.0 59.1,16.5 64.9,21.0 70.6,20.7 76.3,20.6 82.0,15.3"/></svg></td></tr><tr class="quote-row" data-market="US" data-symbol="META" onclick="selectSymbol('META')"><td><div class="q-name"><span class="notable-dot" title="波动超过3%"></span>Meta</div><div class="q-sub">META · 数字广告</div></td><td class="num">635.34<div class="q-sub">USD</div></td><td class="num up"><strong>+4.17%</strong><div class="q-sub">5日 +6.6%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#3d806e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,10.0 7.7,3.1 13.4,3.1 19.1,5.9 24.9,7.0 30.6,3.0 36.3,6.4 42.0,8.1 47.7,8.6 53.4,13.1 59.1,21.0 64.9,12.8 70.6,14.5 76.3,10.1 82.0,4.4"/></svg></td></tr><tr class="quote-row" data-market="US" data-symbol="AMZN" onclick="selectSymbol('AMZN')"><td><div class="q-name"><span class="notable-dot" title="波动超过3%"></span>亚马逊</div><div class="q-sub">AMZN · 电商与云</div></td><td class="num">253.81<div class="q-sub">USD</div></td><td class="num up"><strong>+3.84%</strong><div class="q-sub">5日 -1.4%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#3d806e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,10.9 7.7,5.7 13.4,3.0 19.1,6.2 24.9,5.3 30.6,5.9 36.3,11.9 42.0,11.8 47.7,5.1 53.4,12.2 59.1,19.4 64.9,13.5 70.6,15.6 76.3,21.0 82.0,14.6"/></svg></td></tr><tr class="quote-row" data-market="HK" data-symbol="1211.HK" onclick="selectSymbol('1211.HK')"><td><div class="q-name"><span class="notable-dot" title="波动超过3%"></span>比亚迪股份</div><div class="q-sub">1211.HK · 新能源车</div></td><td class="num">59.0<div class="q-sub">HKD</div></td><td class="num up"><strong>+3.69%</strong><div class="q-sub">5日 -5.4%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#3d806e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,3.0 7.7,3.6 13.4,6.8 19.1,8.7 24.9,11.6 30.6,11.5 36.3,12.6 42.0,12.7 47.7,13.7 53.4,14.7 59.1,16.0 64.9,17.1 70.6,19.8 76.3,21.0 82.0,18.6"/></svg></td></tr><tr class="quote-row" data-market="HK" data-symbol="0700.HK" onclick="selectSymbol('0700.HK')"><td><div class="q-name"><span class="notable-dot" title="波动超过3%"></span>腾讯控股</div><div class="q-sub">0700.HK · 互联网</div></td><td class="num">352.0<div class="q-sub">HKD</div></td><td class="num up"><strong>+3.23%</strong><div class="q-sub">5日 +2.3%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#3d806e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,3.0 7.7,3.1 13.4,5.0 19.1,7.4 24.9,10.1 30.6,9.2 36.3,12.4 42.0,13.1 47.7,18.6 53.4,19.5 59.1,19.5 64.9,20.1 70.6,21.0 76.3,20.2 82.0,17.8"/></svg></td></tr><tr class="quote-row" data-market="US" data-symbol="AMD" onclick="selectSymbol('AMD')"><td><div class="q-name">AMD</div><div class="q-sub">AMD · AI算力</div></td><td class="num">414.47<div class="q-sub">USD</div></td><td class="num up"><strong>+2.08%</strong><div class="q-sub">5日 -15.3%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#3d806e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,16.7 7.7,10.7 13.4,10.0 19.1,6.3 24.9,3.0 30.6,8.1 36.3,11.1 42.0,11.2 47.7,8.5 53.4,12.7 59.1,19.2 64.9,16.2 70.6,20.3 76.3,21.0 82.0,20.2"/></svg></td></tr><tr class="quote-row" data-market="US" data-symbol="NVDA" onclick="selectSymbol('NVDA')"><td><div class="q-name">英伟达</div><div class="q-sub">NVDA · AI算力</div></td><td class="num">147.42<div class="q-sub">USD</div></td><td class="num down"><strong>-1.26%</strong><div class="q-sub">5日 +1.0%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#b3544d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,3.0 7.7,5.3 13.4,8.2 19.1,6.8 24.9,9.0 30.6,10.0 36.3,12.0 42.0,12.2 47.7,13.5 53.4,15.0 59.1,21.0 64.9,9.4 70.6,12.2 76.3,14.0 82.0,14.6"/></svg></td></tr><tr class="quote-row" data-market="US" data-symbol="AAPL" onclick="selectSymbol('AAPL')"><td><div class="q-name">苹果</div><div class="q-sub">AAPL · 消费电子</div></td><td class="num">359.25<div class="q-sub">USD</div></td><td class="num up"><strong>+1.03%</strong><div class="q-sub">5日 +2.9%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#3d806e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,21.0 7.7,12.1 13.4,14.5 19.1,6.9 24.9,7.7 30.6,6.2 36.3,9.9 42.0,10.8 47.7,10.3 53.4,13.7 59.1,20.8 64.9,13.8 70.6,8.5 76.3,6.9 82.0,3.0"/></svg></td></tr><tr class="quote-row" data-market="US" data-symbol="MSFT" onclick="selectSymbol('MSFT')"><td><div class="q-name">微软</div><div class="q-sub">MSFT · 云计算AI</div></td><td class="num">491.46<div class="q-sub">USD</div></td><td class="num up"><strong>+0.31%</strong><div class="q-sub">5日 -1.4%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#3d806e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,7.3 7.7,3.0 13.4,6.6 19.1,10.1 24.9,9.6 30.6,9.3 36.3,11.1 42.0,14.6 47.7,13.9 53.4,16.9 59.1,21.0 64.9,18.6 70.6,17.6 76.3,19.4 82.0,18.9"/></svg></td></tr><tr class="quote-row" data-market="US" data-symbol="GOOGL" onclick="selectSymbol('GOOGL')"><td><div class="q-name">谷歌</div><div class="q-sub">GOOGL · 搜索与AI</div></td><td class="num">272.94<div class="q-sub">USD</div></td><td class="num down"><strong>-0.06%</strong><div class="q-sub">5日 +0.1%</div></td><td><svg width="84" height="24" viewBox="0 0 84 24" style="display:block;"><polyline fill="none" stroke="#b3544d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="2.0,10.5 7.7,8.7 13.4,9.1 19.1,5.8 24.9,3.0 30.6,4.6 36.3,11.1 42.0,13.0 47.7,11.8 53.4,17.0 59.1,21.0 64.9,11.9 70.6,13.6 76.3,16.8 82.0,16.9"/></svg></td></tr></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="view-brief" class="view-pane">
+          <div class="brief-grid">
+            <div class="doc-box">
+              <div class="section-head">
+                <h2>港美股每日市场热点简报</h2>
+                <button class="pill-btn" onclick="copyById('md-preview', this)">复制 Markdown</button>
+              </div>
+              <pre class="doc-pre" id="md-preview"># 港美股每日市场热点简报（2026-11-27）
+
+- 生成时间：2026-11-27 23:56:45 | 模式：rule
+
+## 一、大盘基准概览
+| 市场 | 代码 | 名称 | 最新价 | 日涨跌 | 近5日 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| US | QQQ | 纳指100 ETF | 645.25 USD | +1.79% | +0.03% |
+| US | SPY | 标普500 ETF | 725.42 USD | +1.22% | +1.33% |
+| HK | 2800.HK | 盈富基金 | 22.84 HKD | +1.96% | +1.33% |
+| HK | 3033.HK | 恒生科技 ETF | 3.56 HKD | +6.26% | +3.66% |
+
+## 二、今日市场热点主线
+### AI算力与科技产品（16 条快讯 · 关联：美团-W(+8.21%)、比亚迪股份(+3.69%)、英伟达(-1.26%)、微软(+0.31%)）
+- `11-27 21:32` [华尔街见闻/美股] 周五美股盘前你需要了解的全球要闻
+- `11-27 21:15` [华尔街见闻/港股] 王兴：预计明年AI相关的资本支出将低于今年
+- `11-27 20:27` [华尔街见闻/港股] 比亚迪海洋网发布第五大IP，旗舰MPV海鲸首秀
+- `11-27 18:06` [华尔街见闻/港股] 支付宝与比亚迪、理想等80多家车企完成定点
+### 财报与业绩（3 条快讯 · 关联：美团-W(+8.21%)）
+- `11-27 16:31` [华尔街见闻/港股] 美团第三季度营收1,155.6亿元人民币，预估1,133.7亿元人民币
+- `11-27 22:31` [华尔街见闻/港股] 恒大汽车：联交所上市委员会决定取消公司的上市地位
+- `11-27 23:11` [华尔街见闻/宏观] 俄罗斯天然气公司Gazprom三季度净利润2465亿卢布
+### 宏观利率与政策（4 条快讯 · 关联：阿里巴巴-W(+7.03%)、AMD(+2.08%)、英伟达(-1.26%)）
+- `11-27 22:31` [华尔街见闻/美股] 美股开盘：纳斯达克100指数涨1.5%，中概指数涨3%
+- `11-27 22:12` [华尔街见闻/美股] 美联储常备回购便利工具使用量创九个月新高
+- `11-27 22:02` [华尔街见闻/美股] 据美国纽约联储数据，上个交易日（11月25日）担保隔夜融资利率（SOFR）报3.95%，之前一天报3.94%
+- `11-27 21:35` [华尔街见闻/美股] 美国商品贸易逆差连续第四个月扩大，资本品进口继续增长
+### 中概与港股动态（3 条快讯 · 关联：大盘/行业联动）
+- `11-27 18:27` [华尔街见闻/港股] 港交所科技100指数调整成份股，立讯精密、中际旭创等6只股票获纳入
+- `11-27 18:11` [华尔街见闻/港股] 京东健康：陈兴垚辞任审计委员会主席，Laura Marie Butler接任
+- `11-27 17:11` [华尔街见闻/港股] 泡泡玛特：11月27日于港交所斥资约4949万港元回购35万股
+
+## 三、重点关注标的盘面
+| 市场 | 标的 | 板块 | 最新价 | 日涨跌 | 近5日 | 量比(10D) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| HK | 美团-W(3690.HK) | 本地生活 | 67.85 HKD | +8.21% | +2.03% | 1.33x |
+| HK | 阿里巴巴-W(9988.HK) | 电商与云 | 88.3 HKD | +7.03% | +5.94% | 0.98x |
+| US | 特斯拉(TSLA) | 智能驾驶 | 398.8 USD | +4.91% | +6.51% | 0.43x |
+| HK | 百度集团-SW(9888.HK) | 搜索与AI | 62.65 HKD | +4.77% | -2.19% | 1.62x |
+| HK | 小米集团-W(1810.HK) | 消费电子 | 27.8 HKD | +4.51% | +0.58% | 1.21x |
+| US | Meta(META) | 数字广告 | 635.34 USD | +4.17% | +6.56% | 0.32x |
+| US | 亚马逊(AMZN) | 电商与云 | 253.81 USD | +3.84% | -1.38% | 0.23x |
+| HK | 比亚迪股份(1211.HK) | 新能源车 | 59.0 HKD | +3.69% | -5.37% | 1.97x |
+| HK | 腾讯控股(0700.HK) | 互联网 | 352.0 HKD | +3.23% | +2.33% | 1.07x |
+| US | AMD(AMD) | AI算力 | 414.47 USD | +2.08% | -15.27% | 0.21x |
+| US | 英伟达(NVDA) | AI算力 | 147.42 USD | -1.26% | +0.99% | 0.20x |
+| US | 苹果(AAPL) | 消费电子 | 359.25 USD | +1.03% | +2.88% | 0.17x |
+| US | 微软(MSFT) | 云计算AI | 491.46 USD | +0.31% | -1.37% | 0.14x |
+| US | 谷歌(GOOGL) | 搜索与AI | 272.94 USD | -0.06% | +0.10% | 0.25x |
+
+## 四、运营素材初稿（发布前请人工核对口径）
+- **盘前早报摘要稿**：【港美股盘前速览】指数方面，纳指100 ETF(+1.79%)、恒生科技 ETF(+6.26%)；重点关注标的中，特斯拉(+4.91%) 与 美团-W(+8.21%) 波动相对居前。当前市场焦点集中在「AI算力与科技产品」，代表性快讯：周五美股盘前你需要了解的全球要闻。
+- **焦点事件快讯稿**：【焦点事件整理】英伟达(NVDA) 最新变动 -1.26%，消息面出现新动态：纳斯达克100指数涨幅收窄至1%，英伟达转跌，CoreWeave跌2.5%。该事件归类为「市场快讯」，建议结合盘面成交变化与后续公告持续跟踪（客观信息整理，不构成投资建议）。
+</pre>
+            </div>
+            <div>
+              <div class="copy-card">
+                <div class="section-head" style="margin-bottom:4px;">
+                  <h2>盘前早报摘要稿</h2>
+                  <button class="pill-btn" onclick="copyById('copy-morning', this)">复制</button>
+                </div>
+                <p id="copy-morning">【港美股盘前速览】指数方面，纳指100 ETF(+1.79%)、恒生科技 ETF(+6.26%)；重点关注标的中，特斯拉(+4.91%) 与 美团-W(+8.21%) 波动相对居前。当前市场焦点集中在「AI算力与科技产品」，代表性快讯：周五美股盘前你需要了解的全球要闻。</p>
+              </div>
+              <div class="copy-card">
+                <div class="section-head" style="margin-bottom:4px;">
+                  <h2>焦点事件快讯稿</h2>
+                  <button class="pill-btn" onclick="copyById('copy-event', this)">复制</button>
+                </div>
+                <p id="copy-event">【焦点事件整理】英伟达(NVDA) 最新变动 -1.26%，消息面出现新动态：纳斯达克100指数涨幅收窄至1%，英伟达转跌，CoreWeave跌2.5%。该事件归类为「市场快讯」，建议结合盘面成交变化与后续公告持续跟踪（客观信息整理，不构成投资建议）。</p>
+              </div>
+              <div class="copy-card" style="background:#f7f9fa;">
+                <small style="color:var(--muted); line-height:1.6; display:block;">
+                  提示：以上文案为基于当日公开快讯自动整理的初稿，正式发布前请人工核对涨跌幅统计时间口径并确认表达客观。
+                </small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="view-feeds" class="view-pane">
+          <div class="section-head">
+            <h2>实时快讯检索库</h2>
+            <div class="filter-group" id="feed-filters">
+              <input class="search-input" id="feed-search" type="text" placeholder="搜索标的、事件或关键词..." oninput="applyFeedFilter()" />
+              <button class="pill-btn active" onclick="setFeedCh('ALL', this)">全部</button>
+              <button class="pill-btn" onclick="setFeedCh('美股', this)">美股</button>
+              <button class="pill-btn" onclick="setFeedCh('港股', this)">港股</button>
+              <button class="pill-btn" onclick="setFeedCh('宏观', this)">宏观</button>
+              <button class="pill-btn" onclick="setFeedCh('IMP', this)">重点</button>
+            </div>
+          </div>
+          <div class="feed-list" id="feed-list"><div class="feed-row" data-ch="美股" data-imp="1" data-syms="NVDA" data-text="纳斯达克100指数涨幅收窄至1%，英伟达转跌，coreweave跌2.5% 纳斯达克100指数涨幅收窄至1%，英伟达转跌，coreweave跌2.5%。"><div class="feed-meta"><span class="li-time">11-27 22:39</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span><span class="imp-tag">重点</span><span class="feed-sym">NVDA</span></div><div class="feed-title">纳斯达克100指数涨幅收窄至1%，英伟达转跌，CoreWeave跌2.5%</div><div class="feed-body">纳斯达克100指数涨幅收窄至1%，英伟达转跌，CoreWeave跌2.5%。</div></div><div class="feed-row" data-ch="美股" data-imp="1" data-syms="NVDA,AMD,9988.HK" data-text="美股开盘：纳斯达克100指数涨1.5%，中概指数涨3% 美股盘初，闪迪涨8.1%，nebius集团涨5.1%，希捷科技、sk海力士adr、西部数据、cerebras系统、美光、coreweave、英特尔、amd、台积电至多涨超4%，英伟达涨1.2%。 anthropic涨3.6%，spacex涨2.8%。 纽交所黄金矿商指数涨4.5%。 vertex pharma跌8.5%，创2025年8月份以来最大盘中跌幅。 纳斯达克金龙中国指数上涨3.01%，中概股里，石榴云医涨104%，瑞图生态涨28%，博美集团涨9.7%，金山云涨8.3%，b站涨8.2%，蔚来涨6.7%，禾赛涨6.2%，阿里巴巴涨超4.8%，京东涨4.4%，理想、日月光半导体至多涨约4.2%，网易涨超3.4%，拼多多涨超3.1%。 中概etf cqqq涨8.5%，kweb涨4.9%。 美股将提前收盘。 国常会：加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能。 adobe报告显示，美国消费者在“黑色星期五”的线上消费将达到创纪录的129亿美元，同比增长9.2%。"><div class="feed-meta"><span class="li-time">11-27 22:31</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">宏观利率与政策</span><span class="imp-tag">重点</span><span class="feed-sym">NVDA</span><span class="feed-sym">AMD</span><span class="feed-sym">9988.HK</span></div><div class="feed-title">美股开盘：纳斯达克100指数涨1.5%，中概指数涨3%</div><div class="feed-body">美股盘初，闪迪涨8.1%，Nebius集团涨5.1%，希捷科技、SK海力士ADR、西部数据、Cerebras系统、美光、CoreWeave、英特尔、AMD、台积电至多涨超4%，英伟达涨1.2%。 Anthropic涨3.6%，SpaceX涨2.8%。 纽交所黄金矿商指数涨4.5%。 Vertex Pharma跌8.5%，创2025年8月份以来最大盘中跌幅。 纳斯达克金龙中国指数上涨3.01%，中概股里，石榴云医涨104%，瑞图生态涨28%，博美集团涨9.7%，金山云涨8.3%，B站涨8.2%，蔚来涨6.7%，禾赛涨6.2%，阿里巴巴涨超4.8%，京东涨4.4%，理想、日月光半导体至多涨约4.2%，网易涨超3.4%，拼多多涨超3.1%。 中概ETF CQQQ涨8.5%，KWEB涨4.9%。 美股将提前收盘。 国常会：加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能。 Adobe报告显示，美国消费者在“黑色星期五”的线上消费将达到创纪录的129亿美元，同比增长9.2%。</div></div><div class="feed-row" data-ch="美股" data-imp="1" data-syms="3690.HK" data-text="周五美股盘前你需要了解的全球要闻 美股盘前科技股集体大涨，闪迪大涨10%，纳指100期货盘前涨约2.5%。 国常会：加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能。 中国证监会：抓紧研究出台相关增量政策，壮大中长期资金入市力量。 外卖大战降温，美团q3营收同比增长21.6%超预期，营业利润连续两个季度盈利，核心业务扭亏为盈。 美团王兴：预计明年ai相关的资本支出将低于今年。 报道：美国曾敦促委内瑞拉和伊拉克退出opec。 英国人疯狂囤现金：五周额外提取7亿英镑，创2009年金融危机以来次高。 日经225指数收涨2.1%，沪指收涨3.73%，恒指收涨2.11%。"><div class="feed-meta"><span class="li-time">11-27 21:32</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">AI算力与科技产品</span><span class="imp-tag">重点</span><span class="feed-sym">3690.HK</span></div><div class="feed-title">周五美股盘前你需要了解的全球要闻</div><div class="feed-body">美股盘前科技股集体大涨，闪迪大涨10%，纳指100期货盘前涨约2.5%。 国常会：加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能。 中国证监会：抓紧研究出台相关增量政策，壮大中长期资金入市力量。 外卖大战降温，美团Q3营收同比增长21.6%超预期，营业利润连续两个季度盈利，核心业务扭亏为盈。 美团王兴：预计明年AI相关的资本支出将低于今年。 报道：美国曾敦促委内瑞拉和伊拉克退出OPEC。 英国人疯狂囤现金：五周额外提取7亿英镑，创2009年金融危机以来次高。 日经225指数收涨2.1%，沪指收涨3.73%，恒指收涨2.11%。</div></div><div class="feed-row" data-ch="港股" data-imp="1" data-syms="3690.HK" data-text="美团第三季度营收1,155.6亿元人民币，预估1,133.7亿元人民币 美团第三季度营收1,155.6亿元人民币，预估1,133.7亿元人民币。 第三季度调整后净利润18.5亿元人民币，预估22亿元人民币。 第三季度毛利376.8亿元人民币，预估356.9亿元人民币。 第三季度新业务收入372.7亿元人民币，预估369.3亿元人民币。 第三季度核心本地商业收入782.8亿元人民币。"><div class="feed-meta"><span class="li-time">11-27 16:31</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">财报与业绩</span><span class="imp-tag">重点</span><span class="feed-sym">3690.HK</span></div><div class="feed-title">美团第三季度营收1,155.6亿元人民币，预估1,133.7亿元人民币</div><div class="feed-body">美团第三季度营收1,155.6亿元人民币，预估1,133.7亿元人民币。 第三季度调整后净利润18.5亿元人民币，预估22亿元人民币。 第三季度毛利376.8亿元人民币，预估356.9亿元人民币。 第三季度新业务收入372.7亿元人民币，预估369.3亿元人民币。 第三季度核心本地商业收入782.8亿元人民币。</div></div><div class="feed-row" data-ch="港股" data-imp="0" data-syms="3690.HK" data-text="王兴：预计明年ai相关的资本支出将低于今年 “无论前端交互方式如何演进，用户对本地生活服务的核心需求并未改变。”11月27日晚，美团三季度财报电话会上，ceo王兴表示，“ai要真正创造价值，关键在于将高价值场景、高质量数据和闭环执行能力深度结合，这正是美团的优势所在。”王兴同时表示，“今年我们通过ai相关的资本支出订单锁定了部分算力用于未来使用，因此我们预计明年ai相关的资本支出将低于今年。”（新浪财经）"><div class="feed-meta"><span class="li-time">11-27 21:15</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">AI算力与科技产品</span><span class="feed-sym">3690.HK</span></div><div class="feed-title">王兴：预计明年AI相关的资本支出将低于今年</div><div class="feed-body">“无论前端交互方式如何演进，用户对本地生活服务的核心需求并未改变。”11月27日晚，美团三季度财报电话会上，CEO王兴表示，“AI要真正创造价值，关键在于将高价值场景、高质量数据和闭环执行能力深度结合，这正是美团的优势所在。”王兴同时表示，“今年我们通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此我们预计明年AI相关的资本支出将低于今年。”（新浪财经）</div></div><div class="feed-row" data-ch="港股" data-imp="0" data-syms="1211.HK" data-text="比亚迪海洋网发布第五大ip，旗舰mpv海鲸首秀 11月27日，比亚迪海洋网在广州车展发布第五大ip，首款旗舰mpv海鲸全球首秀，预计2027年一季度上市，锚定30万级家用mpv市场，承载多元出行需求。海鲸基于比亚迪专为下一代mpv打造的专属平台开发，提供纯电、插混两个版本：纯电版cltc续航超900km，插混版纯电续航超400km，均支持闪充。新车长宽高为5270/1996/1815mm，轴距3130mm。"><div class="feed-meta"><span class="li-time">11-27 20:27</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">AI算力与科技产品</span><span class="feed-sym">1211.HK</span></div><div class="feed-title">比亚迪海洋网发布第五大IP，旗舰MPV海鲸首秀</div><div class="feed-body">11月27日，比亚迪海洋网在广州车展发布第五大IP，首款旗舰MPV海鲸全球首秀，预计2027年一季度上市，锚定30万级家用MPV市场，承载多元出行需求。海鲸基于比亚迪专为下一代MPV打造的专属平台开发，提供纯电、插混两个版本：纯电版CLTC续航超900km，插混版纯电续航超400km，均支持闪充。新车长宽高为5270/1996/1815mm，轴距3130mm。</div></div><div class="feed-row" data-ch="港股" data-imp="0" data-syms="1211.HK" data-text="支付宝与比亚迪、理想等80多家车企完成定点 广州车展期间，支付宝发布ai原生车载智能体“车载助手3.0”。据悉，支付宝车载助手3.0已与80多个品牌完成定点，比亚迪、理想、奇瑞等陆续量产交付，极氪等多个车企品牌将于广州车展后启动ota远程升级。（第一财经）"><div class="feed-meta"><span class="li-time">11-27 18:06</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">AI算力与科技产品</span><span class="feed-sym">1211.HK</span></div><div class="feed-title">支付宝与比亚迪、理想等80多家车企完成定点</div><div class="feed-body">广州车展期间，支付宝发布AI原生车载智能体“车载助手3.0”。据悉，支付宝车载助手3.0已与80多个品牌完成定点，比亚迪、理想、奇瑞等陆续量产交付，极氪等多个车企品牌将于广州车展后启动OTA远程升级。（第一财经）</div></div><div class="feed-row" data-ch="港股" data-imp="1" data-syms="" data-text="恒大汽车：联交所上市委员会决定取消公司的上市地位 恒大汽车在港交所公告，公司接获联交所函件，当中载述联交所上市委员会已决定根据上市规则第6.01a(1)条取消本公司的上市地位，因为上市委员会认为本公司未能于2026年9月30日的复牌截止时间达成所有复牌指引。公司有权于除牌决定发出日期起计七个营业日内，将除牌决定提交上市复核委员会复核。倘公司决定不要求进行上市复核委员会复核，则股份的最后上市日期将为2026年12月11日，而股份的上市地位将于2026年12月14日上午九时正起取消。董事会正征询其顾问的意见，并考虑是否提出请求，将除牌决定提交联交所上市复核委员会作进一步复核。"><div class="feed-meta"><span class="li-time">11-27 22:31</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">财报与业绩</span><span class="imp-tag">重点</span></div><div class="feed-title">恒大汽车：联交所上市委员会决定取消公司的上市地位</div><div class="feed-body">恒大汽车在港交所公告，公司接获联交所函件，当中载述联交所上市委员会已决定根据上市规则第6.01A(1)条取消本公司的上市地位，因为上市委员会认为本公司未能于2026年9月30日的复牌截止时间达成所有复牌指引。公司有权于除牌决定发出日期起计七个营业日内，将除牌决定提交上市复核委员会复核。倘公司决定不要求进行上市复核委员会复核，则股份的最后上市日期将为2026年12月11日，而股份的上市地位将于2026年12月14日上午九时正起取消。董事会正征询其顾问的意见，并考虑是否提出请求，将除牌决定提交联交所上市复核委员会作进一步复核。</div></div><div class="feed-row" data-ch="美股" data-imp="1" data-syms="" data-text="美国10月批发库存环比初值 0.9%，预期 0.5%，前值 0.7% 美国10月批发库存环比初值 0.9%，预期 0.5%，前值 0.7%。"><div class="feed-meta"><span class="li-time">11-27 21:30</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span><span class="imp-tag">重点</span></div><div class="feed-title">美国10月批发库存环比初值 0.9%，预期 0.5%，前值 0.7%</div><div class="feed-body">美国10月批发库存环比初值 0.9%，预期 0.5%，前值 0.7%。</div></div><div class="feed-row" data-ch="美股" data-imp="1" data-syms="" data-text="美国10月零售库存环比 0.8%，预期 0.3%，前值 0.3% 美国10月零售库存环比 0.8%，预期 0.3%，前值 0.3%。"><div class="feed-meta"><span class="li-time">11-27 21:30</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span><span class="imp-tag">重点</span></div><div class="feed-title">美国10月零售库存环比 0.8%，预期 0.3%，前值 0.3%</div><div class="feed-body">美国10月零售库存环比 0.8%，预期 0.3%，前值 0.3%。</div></div><div class="feed-row" data-ch="美股" data-imp="1" data-syms="" data-text="美国10月商品贸易帐 -1495亿美元，预期 -1360亿美元，前值 -1349亿美元 美国10月商品贸易帐 -1495亿美元，预期 -1360亿美元，前值 -1349亿美元。"><div class="feed-meta"><span class="li-time">11-27 21:30</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span><span class="imp-tag">重点</span></div><div class="feed-title">美国10月商品贸易帐 -1495亿美元，预期 -1360亿美元，前值 -1349亿美元</div><div class="feed-body">美国10月商品贸易帐 -1495亿美元，预期 -1360亿美元，前值 -1349亿美元。</div></div><div class="feed-row" data-ch="港股" data-imp="1" data-syms="" data-text="香港交易所将于明年起为证券市场半日交易提供常规交收服务 香港交易所发布公告称，将于2027年1月29日起，为香港证券市场的半日交易日提供款项及证券交收服务。半日交易日包括平安夜、新年除夕及农历新年前夕。半日交易日将被视为正常交收日，并会处理因行使及分配的期权合约而产生的已行使期权交易。香港交易所表示，此举将有助降低交收风险，同时提高市场参与者的资本效率。"><div class="feed-meta"><span class="li-time">11-27 19:03</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">AI算力与科技产品</span><span class="imp-tag">重点</span></div><div class="feed-title">香港交易所将于明年起为证券市场半日交易提供常规交收服务</div><div class="feed-body">香港交易所发布公告称，将于2027年1月29日起，为香港证券市场的半日交易日提供款项及证券交收服务。半日交易日包括平安夜、新年除夕及农历新年前夕。半日交易日将被视为正常交收日，并会处理因行使及分配的期权合约而产生的已行使期权交易。香港交易所表示，此举将有助降低交收风险，同时提高市场参与者的资本效率。</div></div><div class="feed-row" data-ch="港股" data-imp="1" data-syms="" data-text="港交所科技100指数调整成份股，立讯精密、中际旭创等6只股票获纳入 香港交易所指数有限公司公布科技100指数2026年12月半年度指数调整结果。立讯精密、中际旭创、上海曦智科技、manycore tech、杭州德适生物科技及长春长光辰芯微电子6家公司将获纳入；四环医药、中国通信服务、绿叶制药、复星医药、黑芝麻智能、正力新能及阜博集团7家公司将被剔除。上述调整将于12月11日收市后实施，并于12月14日起生效。"><div class="feed-meta"><span class="li-time">11-27 18:27</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">中概与港股动态</span><span class="imp-tag">重点</span></div><div class="feed-title">港交所科技100指数调整成份股，立讯精密、中际旭创等6只股票获纳入</div><div class="feed-body">香港交易所指数有限公司公布科技100指数2026年12月半年度指数调整结果。立讯精密、中际旭创、上海曦智科技、Manycore Tech、杭州德适生物科技及长春长光辰芯微电子6家公司将获纳入；四环医药、中国通信服务、绿叶制药、复星医药、黑芝麻智能、正力新能及阜博集团7家公司将被剔除。上述调整将于12月11日收市后实施，并于12月14日起生效。</div></div><div class="feed-row" data-ch="宏观" data-imp="0" data-syms="" data-text="欧盟农民集会反对投资战争和军备 欧洲理事会特别峰会11月26日举行期间，数百名来自欧盟各成员国的农民代表在布鲁塞尔举行游行集会。对于欧盟预算提案中可能将共同农业政策预算削减超过20%，现场集会者表示反对和担忧。有农民代表表示，欧盟将资源用于战争和军备，却不愿投入到农业的未来之中，这简直“令人难以置信”。（cctv国际时讯）"><div class="feed-meta"><span class="li-time">11-27 23:52</span><span class="li-ch">华尔街见闻 · 宏观</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">欧盟农民集会反对投资战争和军备</div><div class="feed-body">欧洲理事会特别峰会11月26日举行期间，数百名来自欧盟各成员国的农民代表在布鲁塞尔举行游行集会。对于欧盟预算提案中可能将共同农业政策预算削减超过20%，现场集会者表示反对和担忧。有农民代表表示，欧盟将资源用于战争和军备，却不愿投入到农业的未来之中，这简直“令人难以置信”。（CCTV国际时讯）</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="国际贵金属期货持续走高，comex黄金涨幅扩大至3%，站上3700美元/盎司；comex白银涨超7%，报44.8美元/盎司 国际贵金属期货持续走高，comex黄金涨幅扩大至3%，站上3700美元/盎司；comex白银涨超7%，报44.8美元/盎司。 现货黄金亦涨超3%，逼近3680美元/盎司；现货白银涨逾7%，站上44.5美元/盎司。"><div class="feed-meta"><span class="li-time">11-27 23:51</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；COMEX白银涨超7%，报44.8美元/盎司</div><div class="feed-body">国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；COMEX白银涨超7%，报44.8美元/盎司。 现货黄金亦涨超3%，逼近3680美元/盎司；现货白银涨逾7%，站上44.5美元/盎司。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="伊朗最高领袖顾问表示：霍尔木兹海峡不会开放，我们不会允许封锁持续下去 伊朗最高领袖顾问表示：霍尔木兹海峡不会开放，我们不会允许封锁持续下去。"><div class="feed-meta"><span class="li-time">11-27 23:48</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">伊朗最高领袖顾问表示：霍尔木兹海峡不会开放，我们不会允许封锁持续下去</div><div class="feed-body">伊朗最高领袖顾问表示：霍尔木兹海峡不会开放，我们不会允许封锁持续下去。</div></div><div class="feed-row" data-ch="宏观" data-imp="0" data-syms="" data-text="codelco审视智利百年丘基卡马塔露天矿的未来 智利国家铜业公司（codelco）表示，在工会对丘基卡马塔（chuquicamata）百年铜矿部分设施可能被关闭表达担忧后，该公司正在重新评估该矿区部分业务的未来。这家智利国有矿业公司在一份声明中表示，目前尚未做出影响整个分部的即时决定，但承认作为对丘基卡马塔商业模式审查的一部分，公司正在评估“某些区域和流程的运营连续性”。codelco称，正在研究确保该矿山长期可行性的替代方案，并正与工会讨论相关提案。"><div class="feed-meta"><span class="li-time">11-27 23:48</span><span class="li-ch">华尔街见闻 · 宏观</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">Codelco审视智利百年丘基卡马塔露天矿的未来</div><div class="feed-body">智利国家铜业公司（Codelco）表示，在工会对丘基卡马塔（Chuquicamata）百年铜矿部分设施可能被关闭表达担忧后，该公司正在重新评估该矿区部分业务的未来。这家智利国有矿业公司在一份声明中表示，目前尚未做出影响整个分部的即时决定，但承认作为对丘基卡马塔商业模式审查的一部分，公司正在评估“某些区域和流程的运营连续性”。Codelco称，正在研究确保该矿山长期可行性的替代方案，并正与工会讨论相关提案。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="德国政府支持裕信银行提名的两名德国商业银行监事会独立候选人 德国财政部表示，支持意大利裕信银行（unicredit spa）提名的候选人担任德国商业银行（commerzbank ag）监事会中的独立成员，尽管部分投资者对新治理机构的组成表达了担忧。 德国财政部发言人在一份声明中表示：“裕信银行提名的两名监事会独立成员，对德国市场和德国商业银行均有着极佳的了解。我们将支持这两位候选人，他们在提名前已与裕信银行进行了磋商。”"><div class="feed-meta"><span class="li-time">11-27 23:44</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">德国政府支持裕信银行提名的两名德国商业银行监事会独立候选人</div><div class="feed-body">德国财政部表示，支持意大利裕信银行（UniCredit SpA）提名的候选人担任德国商业银行（Commerzbank AG）监事会中的独立成员，尽管部分投资者对新治理机构的组成表达了担忧。 德国财政部发言人在一份声明中表示：“裕信银行提名的两名监事会独立成员，对德国市场和德国商业银行均有着极佳的了解。我们将支持这两位候选人，他们在提名前已与裕信银行进行了磋商。”</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="纳斯达克100指数涨幅扩大至1.8%，刷新日高，标普涨1.1%，道指涨0.9%，纳指涨1.6%，半导体指数涨3% 纳斯达克100指数涨幅扩大至1.8%，刷新日高，标普涨1.1%，道指涨0.9%，纳指涨1.6%，半导体指数涨3%。"><div class="feed-meta"><span class="li-time">11-27 23:39</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">纳斯达克100指数涨幅扩大至1.8%，刷新日高，标普涨1.1%，道指涨0.9%，纳指涨1.6%，半导体指数涨3%</div><div class="feed-body">纳斯达克100指数涨幅扩大至1.8%，刷新日高，标普涨1.1%，道指涨0.9%，纳指涨1.6%，半导体指数涨3%。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="洲际交易所（ice）放弃英国国债期货规则变更计划 全球交易所运营商洲际交易所（intercontinental exchange inc.）放弃了其上周提出的英国国债期货合约修改方案，此举令交易员感到意外，并令那些原本指望该调整能减少价格扭曲的投资者感到失望。 原拟议的变更将剔除部分老旧债券，这些债券由于票息较低，有时会适用不同的税务处理规则，从而可能扭曲定价。 根据周四晚些时候分发给客户的一份通知，该交易所将不再推进旨在修改其主力期货合约标的池（即一篮子可交割英国国债）准入规则的提案。"><div class="feed-meta"><span class="li-time">11-27 23:37</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">洲际交易所（ICE）放弃英国国债期货规则变更计划</div><div class="feed-body">全球交易所运营商洲际交易所（Intercontinental Exchange Inc.）放弃了其上周提出的英国国债期货合约修改方案，此举令交易员感到意外，并令那些原本指望该调整能减少价格扭曲的投资者感到失望。 原拟议的变更将剔除部分老旧债券，这些债券由于票息较低，有时会适用不同的税务处理规则，从而可能扭曲定价。 根据周四晚些时候分发给客户的一份通知，该交易所将不再推进旨在修改其主力期货合约标的池（即一篮子可交割英国国债）准入规则的提案。</div></div><div class="feed-row" data-ch="宏观" data-imp="0" data-syms="" data-text="俄罗斯总统弗拉基米尔·普京在莫斯科举行的“人工智能之旅”会议上 俄罗斯总统弗拉基米尔·普京在莫斯科举行的“人工智能之旅”会议上，与被称为“印度人工智能神童”的印度企业家、人工智能开发者劳尔·约翰·阿朱讨论了人工智能在教育领域的风险。"><div class="feed-meta"><span class="li-time">11-27 23:34</span><span class="li-ch">华尔街见闻 · 宏观</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">俄罗斯总统弗拉基米尔·普京在莫斯科举行的“人工智能之旅”会议上</div><div class="feed-body">俄罗斯总统弗拉基米尔·普京在莫斯科举行的“人工智能之旅”会议上，与被称为“印度人工智能神童”的印度企业家、人工智能开发者劳尔·约翰·阿朱讨论了人工智能在教育领域的风险。</div></div><div class="feed-row" data-ch="宏观" data-imp="0" data-syms="" data-text="巴西总统卢拉：我们需要增长，必须明智地开销 巴西总统卢拉：我们需要增长，必须明智地开销。 我们将不得不做出一些调整。 不可能削减任何针对穷人的福利。 没有任何削减教育福利的可能性。"><div class="feed-meta"><span class="li-time">11-27 23:33</span><span class="li-ch">华尔街见闻 · 宏观</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">巴西总统卢拉：我们需要增长，必须明智地开销</div><div class="feed-body">巴西总统卢拉：我们需要增长，必须明智地开销。 我们将不得不做出一些调整。 不可能削减任何针对穷人的福利。 没有任何削减教育福利的可能性。</div></div><div class="feed-row" data-ch="宏观" data-imp="0" data-syms="" data-text="日本公明党前党首神崎武法去世 据共同社等媒体报道，相关人士27日透露，曾任日本公明党党首的前众议员神崎武法25日去世，享年83岁。他1943年出生在天津，曾表示“在天津出生时呼吸的空气留在身体里”，生前反对参拜靖国神社，主张日本应该对侵略战争进行反省和道歉，树立绝不重蹈历史覆辙的坚定决心，认真致力于日中友好。 1998年11月新党和平与公明党重组新“公明党”时，他出任党首。（环球时报新媒体）"><div class="feed-meta"><span class="li-time">11-27 23:30</span><span class="li-ch">华尔街见闻 · 宏观</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">日本公明党前党首神崎武法去世</div><div class="feed-body">据共同社等媒体报道，相关人士27日透露，曾任日本公明党党首的前众议员神崎武法25日去世，享年83岁。他1943年出生在天津，曾表示“在天津出生时呼吸的空气留在身体里”，生前反对参拜靖国神社，主张日本应该对侵略战争进行反省和道歉，树立绝不重蹈历史覆辙的坚定决心，认真致力于日中友好。 1998年11月新党和平与公明党重组新“公明党”时，他出任党首。（环球时报新媒体）</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="美国联邦通信委员会（fcc）主席carr：现在是投资频谱和电信业务的好时机 美国联邦通信委员会（fcc）主席carr：现在是投资频谱和电信业务的好时机。（cnbc）"><div class="feed-meta"><span class="li-time">11-27 23:28</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">美国联邦通信委员会（FCC）主席Carr：现在是投资频谱和电信业务的好时机</div><div class="feed-body">美国联邦通信委员会（FCC）主席Carr：现在是投资频谱和电信业务的好时机。（CNBC）</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="卡塔尔外交部：以最强烈的措辞谴责胡塞武装对沙特吉赞炼油厂发动的袭击 卡塔尔外交部：以最强烈的措辞谴责胡塞武装对沙特吉赞炼油厂发动的袭击。"><div class="feed-meta"><span class="li-time">11-27 23:28</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">卡塔尔外交部：以最强烈的措辞谴责胡塞武装对沙特吉赞炼油厂发动的袭击</div><div class="feed-body">卡塔尔外交部：以最强烈的措辞谴责胡塞武装对沙特吉赞炼油厂发动的袭击。</div></div><div class="feed-row" data-ch="宏观" data-imp="0" data-syms="" data-text="义乌又爆单：欧美订单大涨80% 随着欧美年底购物季临近，被誉为“世界超市”的浙江义乌迎来出口高峰。商家借助ai、3d打印等新技术快速接单，满足海外采购商定制化需求，有企业订单同比增长80%。（央视财经）"><div class="feed-meta"><span class="li-time">11-27 23:24</span><span class="li-ch">华尔街见闻 · 宏观</span><span class="topic-pill">AI算力与科技产品</span></div><div class="feed-title">义乌又爆单：欧美订单大涨80%</div><div class="feed-body">随着欧美年底购物季临近，被誉为“世界超市”的浙江义乌迎来出口高峰。商家借助AI、3D打印等新技术快速接单，满足海外采购商定制化需求，有企业订单同比增长80%。（央视财经）</div></div><div class="feed-row" data-ch="港股" data-imp="0" data-syms="" data-text="迅策：拟斥资最高5亿港元回购股份 11月27日，迅策发布公告，根据股东周年大会授予的一般授权，公司董事会有意在未来6个月内于公开市场回购总值不超过5亿港元的h股。根据回购授权，公司最多回购2671.76万股h股，占股东周年大会日期已发行h股（不包括库存股份）总数的10%。公告显示，其董事会认为公司业务运营稳定、财务状况稳健，股份当前成交价格并未反映其内在价值及实际业务前景，当前为回购股份的合适时机。"><div class="feed-meta"><span class="li-time">11-27 23:20</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">AI算力与科技产品</span></div><div class="feed-title">迅策：拟斥资最高5亿港元回购股份</div><div class="feed-body">11月27日，迅策发布公告，根据股东周年大会授予的一般授权，公司董事会有意在未来6个月内于公开市场回购总值不超过5亿港元的H股。根据回购授权，公司最多回购2671.76万股H股，占股东周年大会日期已发行H股（不包括库存股份）总数的10%。公告显示，其董事会认为公司业务运营稳定、财务状况稳健，股份当前成交价格并未反映其内在价值及实际业务前景，当前为回购股份的合适时机。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="高盛：欧洲股市对外资吸引力下降 高盛包括奥本海默（peter oppenheimer）在内的策略师团队表示，尽管欧洲股市近期表现占优，但近几个月外资流入已经放缓，外资趋于谨慎，原因包括欧元走弱、欧美股市估值差距收窄。外资仍是欧洲股票的主要买方。美国投资者关注美元计价收益，而欧元持续走弱。美股估值下调，使得欧美估值差距收窄，“不再具备当初那种极具吸引力的价值投资理由去布局欧洲”。报告称，即便外资流入进一步走弱，新股发行减少、持续的股票回购仍会对欧洲股市形成支撑。看多欧洲零售、科技、电信与公用事业板块。"><div class="feed-meta"><span class="li-time">11-27 23:18</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">资金回购与评级</span></div><div class="feed-title">高盛：欧洲股市对外资吸引力下降</div><div class="feed-body">高盛包括奥本海默（Peter Oppenheimer）在内的策略师团队表示，尽管欧洲股市近期表现占优，但近几个月外资流入已经放缓，外资趋于谨慎，原因包括欧元走弱、欧美股市估值差距收窄。外资仍是欧洲股票的主要买方。美国投资者关注美元计价收益，而欧元持续走弱。美股估值下调，使得欧美估值差距收窄，“不再具备当初那种极具吸引力的价值投资理由去布局欧洲”。报告称，即便外资流入进一步走弱，新股发行减少、持续的股票回购仍会对欧洲股市形成支撑。看多欧洲零售、科技、电信与公用事业板块。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="印度储备银行：印度储备银行发布关于“涉嫌洗钱账户以预防网络金融诈骗”的修订指示 印度储备银行：印度储备银行发布关于“涉嫌洗钱账户以预防网络金融诈骗”的修订指示。"><div class="feed-meta"><span class="li-time">11-27 23:15</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">AI算力与科技产品</span></div><div class="feed-title">印度储备银行：印度储备银行发布关于“涉嫌洗钱账户以预防网络金融诈骗”的修订指示</div><div class="feed-body">印度储备银行：印度储备银行发布关于“涉嫌洗钱账户以预防网络金融诈骗”的修订指示。</div></div><div class="feed-row" data-ch="宏观" data-imp="0" data-syms="" data-text="俄罗斯天然气公司gazprom三季度净利润2465亿卢布 俄罗斯天然气公司gazprom三季度净利润2465亿卢布。"><div class="feed-meta"><span class="li-time">11-27 23:11</span><span class="li-ch">华尔街见闻 · 宏观</span><span class="topic-pill">财报与业绩</span></div><div class="feed-title">俄罗斯天然气公司Gazprom三季度净利润2465亿卢布</div><div class="feed-body">俄罗斯天然气公司Gazprom三季度净利润2465亿卢布。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="法国农业信贷银行收购banco bpm案面临投资者质疑 法国农业信贷银行（credit agricole sa）计划将其意大利银行业务与banco bpm spa进行合并，但该方案在交易范围及估值方面正面临投资者和分析师的质疑。 部分banco bpm投资者对目前缺乏明确收购价格或换股比例表示担忧，并力推一项能反映“该交易将使banco bpm实质上退出市场（丧失被其他买家收购可能性）”这一事实的估值方案。 法国农业信贷银行表示，拟议的换股比例体现了对banco bpm估值给予20%溢价的设定，该溢价是相对于用于评估拟注入合并实体资产的2027年预期市盈率倍数而言的。"><div class="feed-meta"><span class="li-time">11-27 23:09</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">法国农业信贷银行收购Banco BPM案面临投资者质疑</div><div class="feed-body">法国农业信贷银行（Credit Agricole SA）计划将其意大利银行业务与Banco BPM SpA进行合并，但该方案在交易范围及估值方面正面临投资者和分析师的质疑。 部分Banco BPM投资者对目前缺乏明确收购价格或换股比例表示担忧，并力推一项能反映“该交易将使Banco BPM实质上退出市场（丧失被其他买家收购可能性）”这一事实的估值方案。 法国农业信贷银行表示，拟议的换股比例体现了对Banco BPM估值给予20%溢价的设定，该溢价是相对于用于评估拟注入合并实体资产的2027年预期市盈率倍数而言的。</div></div><div class="feed-row" data-ch="宏观" data-imp="0" data-syms="" data-text="乌克兰外交部长表示，乌克兰已向国际盟友提交了黑海停火以保障粮食出口的提议 乌克兰外交部长表示，乌克兰已向国际盟友提交了黑海停火以保障粮食出口的提议。 石油问题只能是更广泛能源停火协议的一部分。"><div class="feed-meta"><span class="li-time">11-27 23:04</span><span class="li-ch">华尔街见闻 · 宏观</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">乌克兰外交部长表示，乌克兰已向国际盟友提交了黑海停火以保障粮食出口的提议</div><div class="feed-body">乌克兰外交部长表示，乌克兰已向国际盟友提交了黑海停火以保障粮食出口的提议。 石油问题只能是更广泛能源停火协议的一部分。</div></div><div class="feed-row" data-ch="宏观" data-imp="0" data-syms="" data-text="意大利外长：乌在利比亚军事行动未事先通报盟友 当地时间11月27日，意大利副总理兼外长塔亚尼在维罗纳参加活动时表示，乌克兰在利比亚实施针对俄罗斯的军事行动前，并未向意大利及其他盟友通报，也未就行动进行协调。针对乌总统泽连斯基有关行动与伙伴协调的说法，塔亚尼表示并不属实。他强调，意大利不希望战事扩大至其他地区，也不希望地中海进一步卷入冲突。（央视）"><div class="feed-meta"><span class="li-time">11-27 23:03</span><span class="li-ch">华尔街见闻 · 宏观</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">意大利外长：乌在利比亚军事行动未事先通报盟友</div><div class="feed-body">当地时间11月27日，意大利副总理兼外长塔亚尼在维罗纳参加活动时表示，乌克兰在利比亚实施针对俄罗斯的军事行动前，并未向意大利及其他盟友通报，也未就行动进行协调。针对乌总统泽连斯基有关行动与伙伴协调的说法，塔亚尼表示并不属实。他强调，意大利不希望战事扩大至其他地区，也不希望地中海进一步卷入冲突。（央视）</div></div><div class="feed-row" data-ch="宏观" data-imp="0" data-syms="" data-text="内盘期货夜市多数收涨，烧碱涨超3.8% 烧碱夜盘收涨3.84%，纯碱、铁矿石至少涨1.45%，燃油涨1.35%，豆二、菜粕、豆粕、热卷至少涨0.95%，聚丙烯、纸浆、玻璃、豆油、焦炭至少涨0.65%，甲醇、橡胶、pvc、玉米淀粉、棉花、白糖、合成橡胶、螺纹钢至少涨0.3%，20号胶、菜油、棕榈油、焦煤至少涨0.16%。 棉纱、短纤、豆一、聚丙烯、乙二醇、丙烯、pta夜盘至多收跌0.82%，苯乙烯、瓶片、对二甲苯、沥青、lpg至多跌1.42%，低硫燃油跌1.94%，纯苯跌1.99%。"><div class="feed-meta"><span class="li-time">11-27 23:00</span><span class="li-ch">华尔街见闻 · 宏观</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">内盘期货夜市多数收涨，烧碱涨超3.8%</div><div class="feed-body">烧碱夜盘收涨3.84%，纯碱、铁矿石至少涨1.45%，燃油涨1.35%，豆二、菜粕、豆粕、热卷至少涨0.95%，聚丙烯、纸浆、玻璃、豆油、焦炭至少涨0.65%，甲醇、橡胶、PVC、玉米淀粉、棉花、白糖、合成橡胶、螺纹钢至少涨0.3%，20号胶、菜油、棕榈油、焦煤至少涨0.16%。 棉纱、短纤、豆一、聚丙烯、乙二醇、丙烯、PTA夜盘至多收跌0.82%，苯乙烯、瓶片、对二甲苯、沥青、LPG至多跌1.42%，低硫燃油跌1.94%，纯苯跌1.99%。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="日本烟草股价飙升，因传言称其可能收购帝国烟草部分业务 周五，日本烟草公司（2914.t）股价应声大涨，因市场预期该公司将与奥驰亚（mo.n）联手，以一笔潜在的数十亿美元交易收购并拆分英国卷烟制造商帝国品牌（imb.l）。 美国烟草集团奥驰亚（altria）前一天表示，正在考虑对帝国品牌（imperial brands）发起全现金收购要约，并正与另一方就收购其部分业务进行磋商。周五早盘，其股价一度下跌逾2.5%，随后收复部分失地。"><div class="feed-meta"><span class="li-time">11-27 22:59</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">日本烟草股价飙升，因传言称其可能收购帝国烟草部分业务</div><div class="feed-body">周五，日本烟草公司（2914.T）股价应声大涨，因市场预期该公司将与奥驰亚（MO.N）联手，以一笔潜在的数十亿美元交易收购并拆分英国卷烟制造商帝国品牌（IMB.L）。 美国烟草集团奥驰亚（Altria）前一天表示，正在考虑对帝国品牌（Imperial Brands）发起全现金收购要约，并正与另一方就收购其部分业务进行磋商。周五早盘，其股价一度下跌逾2.5%，随后收复部分失地。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="供应预警后，英国电网被迫采购高价备用电力 随着寒潮连续第四天给英国电力系统带来压力，英国周五被迫求助于高价的电力进口和燃气发电厂。 英国国家能源系统运营商（neso）曾警告，在下午2点至晚上8点期间，备用容量缺口可能高达1.8吉瓦（gw），这促使该机构呼吁增加发电量。在确保获得足够的供应后，该警告随后被撤销。"><div class="feed-meta"><span class="li-time">11-27 22:55</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">供应预警后，英国电网被迫采购高价备用电力</div><div class="feed-body">随着寒潮连续第四天给英国电力系统带来压力，英国周五被迫求助于高价的电力进口和燃气发电厂。 英国国家能源系统运营商（NESO）曾警告，在下午2点至晚上8点期间，备用容量缺口可能高达1.8吉瓦（GW），这促使该机构呼吁增加发电量。在确保获得足够的供应后，该警告随后被撤销。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="网络股指数etf涨2%，在美股盘初领跑行业etf，半导体etf涨约1.9%，全球科技股指数etf涨1.8%，科技行业etf、能源业e… 网络股指数etf涨2%，在美股盘初领跑行业etf，半导体etf涨约1.9%，全球科技股指数etf涨1.8%，科技行业etf、能源业etf涨超1.5%，生物科技指数etf跌超0.2%。"><div class="feed-meta"><span class="li-time">11-27 22:32</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">资金回购与评级</span></div><div class="feed-title">网络股指数ETF涨2%，在美股盘初领跑行业ETF，半导体ETF涨约1.9%，全球科技股指数ETF涨1.8%，科技行业ETF、能源业E…</div><div class="feed-body">网络股指数ETF涨2%，在美股盘初领跑行业ETF，半导体ETF涨约1.9%，全球科技股指数ETF涨1.8%，科技行业ETF、能源业ETF涨超1.5%，生物科技指数ETF跌超0.2%。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="标普500指数高开79.83点 标普500指数高开79.83点，涨幅1.11%，报7262.61点； 道琼斯工业平均指数高开275.91点，涨幅0.55%，报50458.86点； 纳斯达克综合指数高开372.66点，涨幅1.58%，报23958.46点。"><div class="feed-meta"><span class="li-time">11-27 22:30</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">标普500指数高开79.83点</div><div class="feed-body">标普500指数高开79.83点，涨幅1.11%，报7262.61点； 道琼斯工业平均指数高开275.91点，涨幅0.55%，报50458.86点； 纳斯达克综合指数高开372.66点，涨幅1.58%，报23958.46点。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="融资失败后，廉价航司挪威大西洋航空在欧洲申请破产 廉价航司挪威大西洋航空周五申请破产，并表示在燃油成本飙升全年拖累公司运营后，未能获得融资。 其母公司挪威大西洋航空股份公司（norse atlantic asa）得出结论，这家挪威航司已不再具备继续运营的基础。 该公司在周五的一份声明中表示：“尽管付出了巨大努力，但公司迄今仍未能获得满足其短期流动性需求的足够资金。” 此前数日，挪威大西洋航空曾表示其正面临“危急的财务状况”，并在考虑各种选择，从战略收购到acmi合同（即短期运力租赁）。"><div class="feed-meta"><span class="li-time">11-27 22:27</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">融资失败后，廉价航司挪威大西洋航空在欧洲申请破产</div><div class="feed-body">廉价航司挪威大西洋航空周五申请破产，并表示在燃油成本飙升全年拖累公司运营后，未能获得融资。 其母公司挪威大西洋航空股份公司（Norse Atlantic ASA）得出结论，这家挪威航司已不再具备继续运营的基础。 该公司在周五的一份声明中表示：“尽管付出了巨大努力，但公司迄今仍未能获得满足其短期流动性需求的足够资金。” 此前数日，挪威大西洋航空曾表示其正面临“危急的财务状况”，并在考虑各种选择，从战略收购到ACMI合同（即短期运力租赁）。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="美联储常备回购便利工具使用量创九个月新高 由于额外拍卖结算与临近月末报表日期的叠加效应推高了无担保通用抵押回购（gc repo）利率，美联储常备回购便利（srp）的余额攀升至2月以来的最高水平。 交易对手方动用了美联储这一流动性后盾工具每日提供的两次操作中的第一次。该工具允许符合条件的机构以美国国债和机构债券为抵押换取现金。 在周五的早间操作中，交易对手方通过srp提取了231.5亿美元资金。美联储还将于美国东部时间下午1:30至1:45进行第二次操作。"><div class="feed-meta"><span class="li-time">11-27 22:12</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">宏观利率与政策</span></div><div class="feed-title">美联储常备回购便利工具使用量创九个月新高</div><div class="feed-body">由于额外拍卖结算与临近月末报表日期的叠加效应推高了无担保通用抵押回购（GC Repo）利率，美联储常备回购便利（SRP）的余额攀升至2月以来的最高水平。 交易对手方动用了美联储这一流动性后盾工具每日提供的两次操作中的第一次。该工具允许符合条件的机构以美国国债和机构债券为抵押换取现金。 在周五的早间操作中，交易对手方通过SRP提取了231.5亿美元资金。美联储还将于美国东部时间下午1:30至1:45进行第二次操作。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="据美国纽约联储数据，上个交易日（11月25日）担保隔夜融资利率（sofr）报3.95%，之前一天报3.94% 据美国纽约联储数据，上个交易日（11月25日）担保隔夜融资利率（sofr）报3.95%，之前一天报3.94%。 上个交易日有效的联邦基金利率报3.88%，之前一天报3.88%。"><div class="feed-meta"><span class="li-time">11-27 22:02</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">宏观利率与政策</span></div><div class="feed-title">据美国纽约联储数据，上个交易日（11月25日）担保隔夜融资利率（SOFR）报3.95%，之前一天报3.94%</div><div class="feed-body">据美国纽约联储数据，上个交易日（11月25日）担保隔夜融资利率（SOFR）报3.95%，之前一天报3.94%。 上个交易日有效的联邦基金利率报3.88%，之前一天报3.88%。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="美国商品贸易逆差连续第四个月扩大，资本品进口继续增长 随着资本品进口继续增长，美国10月商品贸易逆差（未经通胀调整）连续第四个月扩大。 美国商务部周五公布的数据显示，10月商品贸易逆差较前月扩大10.7%，至1495亿美元，为2025年3月以来最高，受访经济学家预估中值为小幅扩大至1360亿美元。 商品进口增长6.1%，出口增长3.2%。资本品进口增长8.5%，创下新纪录；这一类别包括用于人工智能基础设施建设的计算机及配件、半导体和电信设备。"><div class="feed-meta"><span class="li-time">11-27 21:35</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">宏观利率与政策</span></div><div class="feed-title">美国商品贸易逆差连续第四个月扩大，资本品进口继续增长</div><div class="feed-body">随着资本品进口继续增长，美国10月商品贸易逆差（未经通胀调整）连续第四个月扩大。 美国商务部周五公布的数据显示，10月商品贸易逆差较前月扩大10.7%，至1495亿美元，为2025年3月以来最高，受访经济学家预估中值为小幅扩大至1360亿美元。 商品进口增长6.1%，出口增长3.2%。资本品进口增长8.5%，创下新纪录；这一类别包括用于人工智能基础设施建设的计算机及配件、半导体和电信设备。</div></div><div class="feed-row" data-ch="美股" data-imp="0" data-syms="" data-text="adobe报告称，消费者在感恩节当天的在线消费已达71亿美元，同比增长10.4%，超出了adobe预测的69亿美元 adobe报告称，消费者在感恩节当天的在线消费已达71亿美元，同比增长10.4%，超出了adobe预测的69亿美元。预计美国消费者在“黑色星期五”的线上消费将达到创纪录的129亿美元，同比增长9.2%。"><div class="feed-meta"><span class="li-time">11-27 20:59</span><span class="li-ch">华尔街见闻 · 美股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">Adobe报告称，消费者在感恩节当天的在线消费已达71亿美元，同比增长10.4%，超出了Adobe预测的69亿美元</div><div class="feed-body">Adobe报告称，消费者在感恩节当天的在线消费已达71亿美元，同比增长10.4%，超出了Adobe预测的69亿美元。预计美国消费者在“黑色星期五”的线上消费将达到创纪录的129亿美元，同比增长9.2%。</div></div><div class="feed-row" data-ch="港股" data-imp="0" data-syms="" data-text="京东集团与中国东航签署战略合作协议，共建高效协同的现代航空服务体系 京东集团与中国东方航空集团有限公司在北京签署战略合作协议。双方有关负责人出席签约仪式，并就进一步加强战略合作进行了会谈交流。"><div class="feed-meta"><span class="li-time">11-27 19:57</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">京东集团与中国东航签署战略合作协议，共建高效协同的现代航空服务体系</div><div class="feed-body">京东集团与中国东方航空集团有限公司在北京签署战略合作协议。双方有关负责人出席签约仪式，并就进一步加强战略合作进行了会谈交流。</div></div><div class="feed-row" data-ch="港股" data-imp="0" data-syms="" data-text="内地与香港科技合作委员会第二十次会议成功召开 11月26日，内地与香港科技合作委员会第二十次会议在安徽合肥召开。科技部副部长张光军与香港特别行政区政府创新科技及工业局局长孙东共同出席会议。"><div class="feed-meta"><span class="li-time">11-27 18:13</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">市场快讯</span></div><div class="feed-title">内地与香港科技合作委员会第二十次会议成功召开</div><div class="feed-body">11月26日，内地与香港科技合作委员会第二十次会议在安徽合肥召开。科技部副部长张光军与香港特别行政区政府创新科技及工业局局长孙东共同出席会议。</div></div><div class="feed-row" data-ch="港股" data-imp="0" data-syms="" data-text="京东健康：陈兴垚辞任审计委员会主席，laura marie butler接任 京东健康在港交所公告，陈兴垚递交辞呈，辞任独立非执行董事、本公司审计委员会主席及本公司薪酬委员会成员，自2026年11月27日起生效，以投入更多时间于其他专业事务。laura marie butler已获委任为本公司独立非执行董事，自2026年11月27日起生效。于陈兴垚辞任后，butler已获委任为审计委员会主席，自2026年11月27日起生效；及廖家杰教授已获委任为薪酬委员会成员，自2026年11月27日起生效。"><div class="feed-meta"><span class="li-time">11-27 18:11</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">中概与港股动态</span></div><div class="feed-title">京东健康：陈兴垚辞任审计委员会主席，Laura Marie Butler接任</div><div class="feed-body">京东健康在港交所公告，陈兴垚递交辞呈，辞任独立非执行董事、本公司审计委员会主席及本公司薪酬委员会成员，自2026年11月27日起生效，以投入更多时间于其他专业事务。Laura Marie Butler已获委任为本公司独立非执行董事，自2026年11月27日起生效。于陈兴垚辞任后，Butler已获委任为审计委员会主席，自2026年11月27日起生效；及廖家杰教授已获委任为薪酬委员会成员，自2026年11月27日起生效。</div></div><div class="feed-row" data-ch="港股" data-imp="0" data-syms="" data-text="泡泡玛特：11月27日于港交所斥资约4949万港元回购35万股 泡泡玛特：11月27日于港交所斥资约4949万港元回购35万股。"><div class="feed-meta"><span class="li-time">11-27 17:11</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">中概与港股动态</span></div><div class="feed-title">泡泡玛特：11月27日于港交所斥资约4949万港元回购35万股</div><div class="feed-body">泡泡玛特：11月27日于港交所斥资约4949万港元回购35万股。</div></div><div class="feed-row" data-ch="港股" data-imp="0" data-syms="" data-text="蜜雪集团拟回购不超过380万股h股 蜜雪集团发布公告称，拟不时于公开市场回购h股，并向公司h股奖励计划的受托人提供资金以购买h股，回购股份总数不超过380万股h股，占公告日期公司已发行h股总数约2.52%。"><div class="feed-meta"><span class="li-time">11-27 16:51</span><span class="li-ch">华尔街见闻 · 港股</span><span class="topic-pill">AI算力与科技产品</span></div><div class="feed-title">蜜雪集团拟回购不超过380万股H股</div><div class="feed-body">蜜雪集团发布公告称，拟不时于公开市场回购H股，并向公司H股奖励计划的受托人提供资金以购买H股，回购股份总数不超过380万股H股，占公告日期公司已发行H股总数约2.52%。</div></div><div class="feed-row" data-ch="海外" data-imp="0" data-syms="NVDA" data-text="all these nvidia headlines are just noise: why you should keep watching ai spending yahoo finance executive editor brian sozzi shares a few thoughts on the latest flurry of nvidia (nvda)-related headlines."><div class="feed-meta"><span class="li-time">海外</span><span class="li-ch">Yahoo Finance · 海外</span><span class="topic-pill">AI算力与科技产品</span><span class="feed-sym">NVDA</span></div><div class="feed-title">All these Nvidia headlines are just noise: Why you should keep watching AI spending</div><div class="feed-body">Yahoo Finance Executive Editor Brian Sozzi shares a few thoughts on the latest flurry of Nvidia (NVDA)-related headlines.</div></div><div class="feed-row" data-ch="海外" data-imp="0" data-syms="NVDA" data-text="stocks snap from a $6 trillion washout to a $3 trillion surge as nvidia, micron, and spacex bounce back wall street is no longer running for the exits as chipmakers pull stocks off wednesday&#x27;s lows."><div class="feed-meta"><span class="li-time">海外</span><span class="li-ch">Yahoo Finance · 海外</span><span class="topic-pill">市场快讯</span><span class="feed-sym">NVDA</span></div><div class="feed-title">Stocks snap from a $6 trillion washout to a $3 trillion surge as Nvidia, Micron, and SpaceX bounce back</div><div class="feed-body">Wall Street is no longer running for the exits as chipmakers pull stocks off Wednesday&#x27;s lows.</div></div><div class="feed-row" data-ch="海外" data-imp="0" data-syms="NVDA" data-text="nvidia halts sales to se asia, spacex surges on musk&#x27;s share promise nvidia has halted sales to southeast asia following the u.s. government&#x27;s decision to tighten restrictions on china. spacex shares are popping after elon musk promised two shares of the company to every child in america with an active trump"><div class="feed-meta"><span class="li-time">海外</span><span class="li-ch">Yahoo Finance · 海外</span><span class="topic-pill">市场快讯</span><span class="feed-sym">NVDA</span></div><div class="feed-title">Nvidia halts sales to SE Asia, SpaceX surges on Musk&#x27;s share promise</div><div class="feed-body">Nvidia has halted sales to Southeast Asia following the U.S. government&#x27;s decision to tighten restrictions on China. SpaceX shares are popping after Elon Musk promised two shares of the company to every child in America with an active Trump</div></div><div class="feed-row" data-ch="海外" data-imp="0" data-syms="NVDA" data-text="prediction: this overlooked ai stock could be a big winner in nvidia’s shadow every advanced gpu starts as software before it becomes silicon, and one company sells the tools that make that possible. record results haven&#x27;t stopped its stock from sliding, which raises a question about what the market is missing."><div class="feed-meta"><span class="li-time">海外</span><span class="li-ch">Yahoo Finance · 海外</span><span class="topic-pill">AI算力与科技产品</span><span class="feed-sym">NVDA</span></div><div class="feed-title">Prediction: This Overlooked AI Stock Could Be a Big Winner in Nvidia’s Shadow</div><div class="feed-body">Every advanced GPU starts as software before it becomes silicon, and one company sells the tools that make that possible. Record results haven&#x27;t stopped its stock from sliding, which raises a question about what the market is missing.</div></div><div class="feed-row" data-ch="海外" data-imp="0" data-syms="NVDA" data-text="dan ives calls nvidia&#x27;s china risk &#x27;containable&#x27;, while gene munster says ai trade is in the &#x27;penalty box&#x27; dan ives said nvidia ceo jensen huang &quot;carries the weight of the entire tech sector&quot; in his washington sessions next week."><div class="feed-meta"><span class="li-time">海外</span><span class="li-ch">Yahoo Finance · 海外</span><span class="topic-pill">AI算力与科技产品</span><span class="feed-sym">NVDA</span></div><div class="feed-title">Dan Ives Calls Nvidia&#x27;s China Risk &#x27;Containable&#x27;, While Gene Munster Says AI Trade Is In The &#x27;Penalty Box&#x27;</div><div class="feed-body">Dan Ives said Nvidia CEO Jensen Huang &quot;carries the weight of the entire tech sector&quot; in his Washington sessions next week.</div></div><div class="feed-row" data-ch="海外" data-imp="0" data-syms="NVDA" data-text="stock market surges as jensen huang returns as nvidia ceo; abercrombie leads retail winners: weekly review the stock market surged in a wild, holiday-shortened week, largely on jensen huang returning as nvidia ceo. a rally attempt is underway."><div class="feed-meta"><span class="li-time">海外</span><span class="li-ch">Yahoo Finance · 海外</span><span class="topic-pill">AI算力与科技产品</span><span class="feed-sym">NVDA</span></div><div class="feed-title">Stock Market Surges As Jensen Huang Returns As Nvidia CEO; Abercrombie Leads Retail Winners: Weekly Review</div><div class="feed-body">The stock market surged in a wild, holiday-shortened week, largely on Jensen Huang returning as Nvidia CEO. A rally attempt is underway.</div></div><div class="feed-row" data-ch="海外" data-imp="0" data-syms="NVDA" data-text="jim cramer offers an unusual explanation for nvidia stock’s price that expensive price tag hides a twist."><div class="feed-meta"><span class="li-time">海外</span><span class="li-ch">Yahoo Finance · 海外</span><span class="topic-pill">市场快讯</span><span class="feed-sym">NVDA</span></div><div class="feed-title">Jim Cramer offers an unusual explanation for Nvidia stock’s price</div><div class="feed-body">That expensive price tag hides a twist.</div></div><div class="feed-row" data-ch="海外" data-imp="0" data-syms="MSFT,GOOGL" data-text="anthropic just hit an $81 billion run rate—why wall street’s post-ipo jitters are a gift anthropic&#x27;s stock has slid back to its ipo price, and headlines are calling it a dud. one investor sees something else in the numbers, and he keeps buying while microsoft and alphabet fail to tempt him."><div class="feed-meta"><span class="li-time">海外</span><span class="li-ch">Yahoo Finance · 海外</span><span class="topic-pill">AI算力与科技产品</span><span class="feed-sym">MSFT</span><span class="feed-sym">GOOGL</span></div><div class="feed-title">Anthropic Just Hit an $81 Billion Run Rate—Why Wall Street’s Post-IPO Jitters Are a Gift</div><div class="feed-body">Anthropic&#x27;s stock has slid back to its IPO price, and headlines are calling it a dud. One investor sees something else in the numbers, and he keeps buying while Microsoft and Alphabet fail to tempt him.</div></div><div class="feed-row" data-ch="海外" data-imp="0" data-syms="NVDA" data-text="is walmart stock priced like 1999 again? today&#x27;s big story: how much of big tech&#x27;s ai spending reaches nvidia."><div class="feed-meta"><span class="li-time">海外</span><span class="li-ch">Yahoo Finance · 海外</span><span class="topic-pill">AI算力与科技产品</span><span class="feed-sym">NVDA</span></div><div class="feed-title">Is Walmart Stock Priced Like 1999 Again?</div><div class="feed-body">Today&#x27;s big story: How Much Of Big Tech&#x27;s AI Spending Reaches Nvidia.</div></div><div class="feed-row" data-ch="海外" data-imp="0" data-syms="" data-text="can ai earn a spot in the creative world? ja rule think so. can ai ultimately be used for good, especially for artists? yahoo finance executive editor brian sozzi sits down with musician ja rule, who describes his positive experiences with ai that are helping him rethink and reimagine his own work."><div class="feed-meta"><span class="li-time">海外</span><span class="li-ch">Yahoo Finance · 海外</span><span class="topic-pill">AI算力与科技产品</span></div><div class="feed-title">Can AI earn a spot in the creative world? Ja Rule think so.</div><div class="feed-body">Can AI ultimately be used for good, especially for artists? Yahoo Finance Executive Editor Brian Sozzi sits down with musician Ja Rule, who describes his positive experiences with AI that are helping him rethink and reimagine his own work.</div></div></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    let activeChannel = 'ALL';
+    let activeSymbol = null;
+
+    function switchView(id, btn) {
+      document.querySelectorAll('.nav-item').forEach(b => b.classList.remove('is-active'));
+      btn.classList.add('is-active');
+      document.querySelectorAll('.view-pane').forEach(v => v.classList.remove('is-active'));
+      document.getElementById('view-' + id).classList.add('is-active');
+      const titles = { overview: '热点总览', brief: '简报与素材', feeds: '快讯检索库' };
+      document.getElementById('page-title').innerText = titles[id] || '热点总览';
+    }
+
+    function filterMarket(market, btn) {
+      document.querySelectorAll('#market-filters .pill-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.quote-row').forEach(tr => {
+        tr.style.display = (market === 'ALL' || tr.dataset.market === market) ? '' : 'none';
+      });
+    }
+
+    function selectSymbol(sym) {
+      activeSymbol = (sym && activeSymbol !== sym) ? sym : null;
+      document.querySelectorAll('.quote-row').forEach(tr => {
+        tr.classList.toggle('selected', activeSymbol && tr.dataset.symbol === activeSymbol);
+      });
+      document.getElementById('clear-sym-btn').style.display = activeSymbol ? 'inline-block' : 'none';
+      if (activeSymbol) {
+        switchView('feeds', document.querySelectorAll('.nav-item')[2]);
+      }
+      applyFeedFilter();
+    }
+
+    function setFeedCh(ch, btn) {
+      activeChannel = ch;
+      document.querySelectorAll('#feed-filters .pill-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      applyFeedFilter();
+    }
+
+    function applyFeedFilter() {
+      const q = (document.getElementById('feed-search').value || '').trim().toLowerCase();
+      document.querySelectorAll('.feed-row').forEach(row => {
+        const matchCh = activeChannel === 'ALL' || (activeChannel === 'IMP' ? row.dataset.imp === '1' : row.dataset.ch === activeChannel);
+        const matchSym = !activeSymbol || (row.dataset.syms || '').split(',').includes(activeSymbol);
+        const matchQ = !q || (row.dataset.text || '').includes(q);
+        row.style.display = (matchCh && matchSym && matchQ) ? '' : 'none';
+        row.classList.toggle('selected', Boolean(activeSymbol && matchSym));
+      });
+    }
+
+    function copyById(id, btn) {
+      const txt = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(txt).then(() => {
+        const old = btn.innerText;
+        btn.innerText = '已复制';
+        setTimeout(() => btn.innerText = old, 1200);
+      });
+    }
+  </script>
+</body>
+</html>
