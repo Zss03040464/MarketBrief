@@ -180,6 +180,7 @@ def build_briefing_outputs(
     feeds: list[FeedItem],
     offline: bool = False,
     run_date: str | None = None,
+    events: list[dict] | None = None,
 ) -> dict[str, Any]:
     date_str = run_date or datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
     now_str = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
@@ -232,8 +233,14 @@ def build_briefing_outputs(
             f"- **焦点事件快讯稿**：{drafts['event_copy']}",
         ]
     )
+    if events is not None:
+        md_lines += ["", "## 五、运营选题（规则评分，非投资评级）"]
+        for e in events[:10]:
+            md_lines.append(f"- {e['score']}/9 · {e['title']}")
+            for evidence in e["evidence"]:
+                md_lines.append(f"  - {evidence['source']} · {evidence['time']} · {evidence['url'] or '原文缺失'}")
     markdown_text = "\n".join(md_lines) + "\n"
-    html_text = _render_logilens_workbench(date_str, now_str, benchmarks, quotes, feeds, clusters, drafts, markdown_text)
+    html_text = _render_logilens_workbench(date_str, now_str, benchmarks, quotes, feeds, clusters, drafts, markdown_text, events)
     return {
         "date": date_str,
         "mode": mode,
@@ -258,6 +265,7 @@ def _render_logilens_workbench(
     clusters: list[dict[str, Any]],
     drafts: dict[str, str],
     markdown_text: str,
+    events: list[dict] | None = None,
 ) -> str:
     qqq = next((b for b in benchmarks if b.ok and b.symbol == "QQQ"), None)
     hstech = next((b for b in benchmarks if b.ok and b.symbol == "3033.HK"), None)
@@ -300,6 +308,12 @@ def _render_logilens_workbench(
             f'<p>核验：{html.escape(f.source)} · {html.escape(f.time_str)} 北京时间 · {source_link(f)}</p>'
             '<small>建议：先核实原文与交易日期，再决定是否制作快讯或解读。</small></article>'
         )
+    if events is not None:
+        event_cards = []
+        for e in events[:5]:
+            rel = "；".join(f"{q['name']} {q['change']:+.2f}%（{q['date']} · {q['source']}）" for q in e["related"]) or "暂无匹配行情"
+            ev = e["evidence"][0]
+            event_cards.append(f'<article class="topic-card"><div class="topic-head"><h3>{html.escape(e["title"])}</h3><small>{e["score"]}/9 · {len(e["evidence"])} 条证据</small></div><p>{html.escape(e["summary"])}</p><p>关联行情（非因果）：{html.escape(rel)}</p><p>{html.escape(ev["source"])} · {html.escape(ev["time"])} 北京时间 · <a href="./research.html#events">查看选题与来源</a></p></article>')
     cluster_cards = []
     for c in clusters:
         chips = "".join(
@@ -521,6 +535,7 @@ def _render_logilens_workbench(
         <button class="nav-item is-active" onclick="switchView('overview', this)">热点总览</button>
         <button class="nav-item" onclick="switchView('brief', this)">简报与素材</button>
         <button class="nav-item" onclick="switchView('feeds', this)">快讯检索库</button>
+        <a class="nav-item" style="text-decoration:none" href="./research.html">市场研究与内容编辑</a>
       </nav>
       <div style="padding:12px"><a href="./history/" style="color:#c5e4e6;font-size:13px">历史简报</a></div><div class="sidebar-footer">
         <div class="source-status">
@@ -555,7 +570,7 @@ def _render_logilens_workbench(
         </div>
 
         <div id="view-overview" class="view-pane is-active">
-          <div class="section-head"><h2>运营选题候选</h2><small>重点 +3、关联标的 +2、涨跌≥3% +2、原文地址 +1；非投资评级</small></div>
+          <div class="section-head"><h2>运营选题候选</h2><small>规则评分：重点、关联、异动、原文及多来源；非投资评级</small></div>
           <div class="topic-stack" style="margin-bottom:18px;">{"".join(event_cards) or "暂未发现符合规则的选题"}</div>
           <p class="q-sub">行情来自 Yahoo Finance 日线，非实时或盘前盘后报价；港美股交易日可能不同。量比仅在日线确认收盘且有成交量时展示。资讯取最近48小时接口返回样本，非全量。</p>
           <div class="overview-grid">

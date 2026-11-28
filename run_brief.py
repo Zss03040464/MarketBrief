@@ -9,6 +9,7 @@ from pathlib import Path
 from src.briefing import build_briefing_outputs
 from src.feeds import fetch_all_feeds
 from src.quotes import fetch_quotes
+from src.research import fetch_research, event_groups, render_console, attach_discovery_symbols
 
 
 def main() -> int:
@@ -28,10 +29,23 @@ def main() -> int:
 
     benchmarks = fetch_quotes(config["benchmarks"], alert_change_pct=alert_pct)
     quotes = fetch_quotes(config["watchlist"], alert_change_pct=alert_pct)
-    feeds = fetch_all_feeds(config["watchlist"], config.get("topic_keywords", {}))
+    health = {}
+    feeds = fetch_all_feeds(config["watchlist"], config.get("topic_keywords", {}), health=health)
+    research = fetch_research()
+    attach_discovery_symbols(feeds, research)
+    events = event_groups(feeds, quotes, research)
 
-    outputs = build_briefing_outputs(benchmarks, quotes, feeds, offline=args.offline)
+    outputs = build_briefing_outputs(benchmarks, quotes, feeds, offline=args.offline, events=events)
     date_str = outputs["date"]
+    health["Yahoo Finance 行情"] = f"{sum(q.ok for q in benchmarks+quotes)}/{len(benchmarks+quotes)} 成功"
+    if any(not q.ok for q in benchmarks+quotes):
+        health["行情缺失标的"] = "、".join(q.symbol for q in benchmarks+quotes if not q.ok)
+    for rank in research["ranks"]:
+        health[f"东方财富/{rank['market']}/{rank['rank']}"] = "成功" if rank["ok"] else "获取失败"
+    for day in research["calendar"]:
+        health[f"Nasdaq 财报/{day['date']}"] = "成功" if day["ok"] else "获取失败"
+    outputs["summary_json"].update(events=events, research=research, health=health)
+    (out_dir / "research.html").write_text(render_console(research, events, health, outputs["summary_json"]["generated_at"]),encoding="utf-8")
 
     md_path = out_dir / f"market_brief_{date_str}.md"
     json_path = out_dir / f"summary_{date_str}.json"
@@ -43,6 +57,7 @@ def main() -> int:
 
     ok_q = sum(1 for q in quotes if q.ok)
     print(f"[MarketBrief] Benchmarks: {sum(1 for b in benchmarks if b.ok)}/{len(benchmarks)} | Watchlist: {ok_q}/{len(quotes)} | Feeds: {len(feeds)} | Mode: {outputs['mode']}")
+    print(f"[MarketBrief] Ranking sources: {sum(x['ok'] for x in research['ranks'])}/6 | Calendar: {sum(x['ok'] for x in research['calendar'])}/{len(research['calendar'])} | Events: {len(events)}")
     print(f"[MarketBrief] Saved:\n  - {md_path}\n  - {json_path}\n  - {html_path}")
     return 0
 

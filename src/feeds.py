@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import json
-from difflib import SequenceMatcher
 from email.utils import parsedate_to_datetime
 import re
 import urllib.error
@@ -97,9 +96,7 @@ def deduplicate_feeds(items: list[FeedItem]) -> list[FeedItem]:
         title, body = norm(item.title), norm(item.summary)
         if not title:
             continue
-        if any(title == norm(old.title) or (body and body == norm(old.summary))
-               or (len(title) >= 20 and len(norm(old.title)) >= 20
-                   and SequenceMatcher(None, title, norm(old.title)).ratio() >= .92) for old in out):
+        if any(item.source == old.source and (title == norm(old.title) or (body and body == norm(old.summary))) for old in out):
             continue
         out.append(item)
     return out
@@ -109,20 +106,26 @@ def fetch_all_feeds(
     watchlist: list[dict[str, Any]],
     topic_keywords: dict[str, list[str]],
     timeout: int = 10,
+    health: dict | None = None,
 ) -> list[FeedItem]:
     """Fetch Chinese live news from WallstreetCN + overseas headlines from Yahoo RSS."""
     collected: list[FeedItem] = []
+    health = health if health is not None else {}
     cutoff = int((datetime.now(timezone.utc) - timedelta(hours=48)).timestamp())
 
     # 1. WallstreetCN 3 channels (primary Chinese financial feed)
     for ch_id, ch_label in WSCN_CHANNELS:
         limit = 20 if ch_id == "global-channel" else 25
         url = f"https://api-one-wscn.awtmt.com/apiv1/content/lives?channel={ch_id}&limit={limit}"
+        before = len(collected)
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
-            for raw in ((data.get("data") or {}).get("items")) or []:
+            items = (data.get("data") or {}).get("items")
+            if not isinstance(items,list):
+                raise ValueError("missing items")
+            for raw in items:
                 body = _clean_text(raw.get("content_text") or raw.get("content") or "")
                 if not body:
                     continue
@@ -148,12 +151,15 @@ def fetch_all_feeds(
                         topic=classify_topic(full_text, topic_keywords),
                     )
                 )
-        except (urllib.error.URLError, TimeoutError, ValueError, json.JSONDecodeError):
+            health[f"华尔街见闻/{ch_label}"] = f"成功 · {len(collected)-before} 条有效样本"
+        except (OSError, ValueError, TypeError, KeyError, AttributeError):
+            health[f"华尔街见闻/{ch_label}"] = "获取失败或不完整"
             continue
 
     # 2. Yahoo Finance RSS (supplemental overseas headlines)
     top_symbols = [t["symbol"] for t in watchlist if t["market"] == "US"][:12]
     rss_url = f"https://feeds.finance.yahoo.com/rss/2.0/headline?s={urllib.parse.quote(','.join(top_symbols), safe=',')}&region=US&lang=en-US"
+    before = len(collected)
     try:
         req = urllib.request.Request(rss_url, headers={"User-Agent": USER_AGENT})
         with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -187,8 +193,9 @@ def fetch_all_feeds(
                     topic=classify_topic(full_text, topic_keywords),
                 )
             )
-    except (urllib.error.URLError, TimeoutError, ET.ParseError):
-        pass
+        health["Yahoo Finance RSS"] = f"成功 · {len(collected)-before} 条有效样本"
+    except (OSError, ValueError, ET.ParseError):
+        health["Yahoo Finance RSS"] = "获取失败或不完整"
 
     deduped = deduplicate_feeds(collected)
     return sorted(

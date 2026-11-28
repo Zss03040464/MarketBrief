@@ -1,6 +1,6 @@
 # 港美股每日市场热点简报（2026-11-29）
 
-- 生成时间（北京时间）：2026-11-29 01:47:12 | 模式：rule
+- 生成时间（北京时间）：2026-11-29 01:53:27 | 模式：rule
 
 ## 一、大盘基准概览
 | 市场 | 代码 | 名称 | 最新价 | 日涨跌 | 近5日 |
@@ -62,3 +62,25 @@
 ## 四、运营素材初稿（发布前请人工核对口径）
 - **盘前参考摘要稿**：【港美股日线与资讯速览】指数方面，纳指100 ETF(+2.69%)、恒生科技 ETF(+6.26%)；关注池中，美光科技(+7.60%) 与 中芯国际(+16.39%) 波动相对居前。本次采集资讯主要涉及「AI算力与科技产品」，代表性快讯：马斯克称谷歌有意从SpaceX租用更多算力。
 - **焦点事件快讯稿**：【焦点事件整理】特斯拉(TSLA) 最新变动 +5.22%，相关快讯（不代表涨跌原因）：挪威主权财富基金将再次投票反对马斯克万亿美元薪酬方案。该事件归类为「市场快讯」，建议结合盘面成交变化与后续公告持续跟踪（客观信息整理，不构成投资建议）。
+
+## 五、运营选题（规则评分，非投资评级）
+- 8/9 · 挪威主权财富基金将再次投票反对马斯克万亿美元薪酬方案
+  - 华尔街见闻 · 11-28 18:22 · https://wallstreetcn.com/livenews/3207350
+- 8/9 · 马斯克：Grok Bot目标是让你搭建出一整套完整的公司体系
+  - 华尔街见闻 · 11-28 10:28 · https://wallstreetcn.com/livenews/3207307
+- 5/9 · Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?
+  - Yahoo Finance · 11-29 01:33 · https://247wallst.com/investing/2026/11/28/tesla-stock-price-prediction-is-a-30-rally-possible-in-2027/?.tsrc=rss
+- 5/9 · Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?
+  - Yahoo Finance · 11-29 01:32 · https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss
+- 5/9 · Does Retailer Deals Change The Bull Case For Meta (META)?
+  - Yahoo Finance · 11-29 01:09 · https://finance.yahoo.com/markets/stocks/articles/does-retailer-deals-change-bull-170936205.html?.tsrc=rss
+- 5/9 · Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?
+  - Yahoo Finance · 11-29 01:06 · https://www.tikr.com/blog/meta-soars-12-in-a-week-as-talks-with-amazon-could-reopen-its-store-to-muse-time-to-buy?ref=yahoofinance&tlnk=yf-261128-mx523wcq&.tsrc=rss
+- 5/9 · Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?
+  - Yahoo Finance · 11-29 01:05 · https://www.fool.com/investing/2026/11/28/tech-stock-sell-off-down-13-is-amazon-a-buy-now/?.tsrc=rss
+- 5/9 · 国家能源局主要负责人会见伊朗能源部部长
+  - 华尔街见闻 · 11-28 19:08 · https://wallstreetcn.com/livenews/3207359
+- 5/9 · 快手治理网络视听节目不良传播行为：累计处置违规视频65万余条
+  - 华尔街见闻 · 11-28 16:10 · https://wallstreetcn.com/livenews/3207340
+- 5/9 · 马斯克称谷歌有意从SpaceX租用更多算力
+  - 华尔街见闻 · 11-28 15:10 · https://wallstreetcn.com/livenews/3207332
