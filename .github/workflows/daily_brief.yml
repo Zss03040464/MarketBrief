@@ -31,13 +31,14 @@ jobs:
         run: python run_brief.py
       - name: Publish updated workbench to docs/index.html
         run: |
-          mkdir -p docs
+          mkdir -p docs/data
           cp output/index.html docs/index.html
           cp output/research.html docs/research.html
+          cp output/rank_cache.json docs/data/rank_cache.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python scripts/archive.py
-          git add docs/index.html docs/research.html docs/history
+          git add docs/index.html docs/research.html docs/history docs/data/rank_cache.json
           if git diff --cached --quiet; then
             echo "No changes to docs/index.html"
           else

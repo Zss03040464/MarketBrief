@@ -1,5 +1,5 @@
 import unittest
-from src.research import parse_movers, parse_calendar, event_groups, render_console, attach_discovery_symbols
+from src.research import parse_movers, parse_calendar, event_groups, render_console, attach_discovery_symbols, merge_rank_cache, rank_index
 from src.feeds import FeedItem
 
 class ResearchTests(unittest.TestCase):
@@ -33,6 +33,16 @@ class ResearchTests(unittest.TestCase):
         event=event_groups([item],[],research)[0]
         self.assertEqual(event["related"][0]["source"],"东方财富榜单快照")
         self.assertEqual(event["score"],8)
+
+    def test_cache_is_not_fresh_evidence(self):
+        old={"market":"US","rank":"涨幅","ok":True,"rows":[{"symbol":"XYZ"}],"fetched_at":"2026-11-27"}
+        failed={"market":"US","rank":"涨幅","ok":False,"rows":[]}
+        rows,cache=merge_rank_cache([failed],{"US/涨幅":old})
+        self.assertTrue(rows[0]["cached"])
+        self.assertFalse(rows[0]["ok"])
+        self.assertEqual(rows[0]["rows"],old["rows"])
+        self.assertEqual(rank_index({"ranks":rows}),{})
+        self.assertTrue(cache["US/涨幅"]["ok"])
 
     def test_console_escape_and_controls(self):
         result=render_console({"ranks":[],"calendar":[]},[],{"source":"<unsafe>"},"2026-11-29")

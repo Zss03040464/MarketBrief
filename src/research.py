@@ -16,12 +16,16 @@ MARKETS = {"US": ("m:105,m:106,m:107", 5_000_000, "USD"),
            "HK": ("m:116+t:3,m:116+t:4", 5_000_000, "HKD")}
 RANKS = {"涨幅": ("f3", 1), "跌幅": ("f3", 0), "成交额": ("f6", 1)}
 EASTMONEY = "https://push2.eastmoney.com/api/qt/clist/get"
+EASTMONEY_ENDPOINTS = (EASTMONEY, "https://push2delay.eastmoney.com/api/qt/clist/get", "https://82.push2.eastmoney.com/api/qt/clist/get")
 NASDAQ = "https://api.nasdaq.com/api/calendar/earnings"
 HEADERS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36", "Accept": "application/json", "Referer": "https://www.nasdaq.com/"}
 
-def request_json(url, params):
-    req = urllib.request.Request(url + "?" + urllib.parse.urlencode(params), headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=9) as response:
+def request_json(url, params, timeout=9):
+    headers = dict(HEADERS)
+    if "eastmoney.com" in url:
+        headers["Referer"] = "https://quote.eastmoney.com/"
+    req = urllib.request.Request(url + "?" + urllib.parse.urlencode(params), headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout) as response:
         return json.load(response)
 
 def number(v):
@@ -60,10 +64,29 @@ def parse_movers(payload, market, rank):
 def fetch_movers(market, rank):
     fs, _, _ = MARKETS[market]
     fid, po = RANKS[rank]
-    try:
-        return parse_movers(request_json(EASTMONEY, dict(pn=1,pz=50,po=po,np=1,fltt=2,fid=fid,fs=fs,fields="f12,f14,f3,f2,f6,f13,f124")), market, rank)
-    except (OSError, ValueError, TypeError, KeyError, AttributeError):
-        return {"market":market,"rank":rank,"ok":False,"rows":[],"sample":0}
+    for endpoint in EASTMONEY_ENDPOINTS:
+        try:
+            result = parse_movers(request_json(endpoint, dict(pn=1,pz=50,po=po,np=1,fltt=2,fid=fid,fs=fs,fields="f12,f14,f3,f2,f6,f13,f124"),timeout=5), market, rank)
+            result["fetched_at"] = datetime.now(BJ).strftime("%Y-%m-%d %H:%M:%S")
+            return result
+        except (OSError, ValueError, TypeError, KeyError, AttributeError):
+            continue
+    return {"market":market,"rank":rank,"ok":False,"rows":[],"sample":0}
+
+def merge_rank_cache(ranks, previous):
+    """Keep last successful snapshots, never score them as fresh evidence."""
+    cache = dict(previous)
+    rendered = []
+    for result in ranks:
+        key = result["market"] + "/" + result["rank"]
+        if result["ok"]:
+            cache[key] = dict(result)
+            rendered.append(result)
+        elif key in cache and cache[key].get("ok"):
+            rendered.append(dict(cache[key], ok=False, cached=True))
+        else:
+            rendered.append(result)
+    return rendered, cache
 
 def parse_calendar(payload, day):
     data=payload.get("data")
@@ -183,7 +206,8 @@ def render_research(research, events, health):
         market=rank["market"]; label="美股" if market=="US" else "港股"
         rows="".join(f'<tr><td>{esc(r["name"])}<div class="q-sub">{esc(r["symbol"])} · <button class="symbol-find" data-symbol="{esc(r["symbol"])}">相关选题</button></div></td><td class="num">{r["price"]:.3f}</td><td class="num">{r["change"]:+.2f}%</td><td class="num">{r["turnover"]/1e6:,.1f}</td><td>{esc(r["time"])}</td></tr>' for r in rank["rows"])
         body=(f'<div class="table-scroll"><table><thead><tr><th>标的</th><th>价格</th><th>涨跌</th><th>成交额(百万{MARKETS[market][2]})</th><th>数据时间</th></tr></thead><tbody>{rows}</tbody></table></div>' if rows else '<p>接口失败，暂无数据。</p>' if not rank["ok"] else '<p>本次样本内没有符合流动性门槛的标的。</p>')
-        rank_cards.append(f'<article class="topic-card"><h3>{label} · {esc(rank["rank"])}榜</h3><small>源站返回 {esc(rank.get("sample",0))} 条，源站覆盖约 {esc(rank.get("total") or "未知")} 项（含ETF等）</small>{body}</article>')
+        status = ("本次获取失败 · 上次成功快照（北京时间 "+str(rank.get("fetched_at","未知"))+"）" if rank.get("cached") else "本次获取成功" if rank["ok"] else "本次获取失败")
+        rank_cards.append(f'<article class="topic-card"><h3>{label} · {esc(rank["rank"])}榜</h3><p><strong>{esc(status)}</strong></p><small>源站返回 {esc(rank.get("sample",0))} 条，源站覆盖约 {esc(rank.get("total") or "未知")} 项（含ETF等）</small>{body}</article>')
     calendar_cards=[]
     for day in research.get("calendar",[]):
         rows="".join(f'<tr><td>{esc(r["symbol"])}</td><td>{esc(r["name"])}</td><td>{esc(r["time"])}</td><td>{esc(r["eps"])}</td></tr>' for r in day["rows"][:25])
@@ -195,7 +219,7 @@ def render_research(research, events, health):
         rel="；".join(f'{q["name"]} {q["change"]:+.2f}%（{q["date"] or "日期未知"} · {q["source"]}{" · "+"、".join(q["ranks"]) if q["ranks"] else ""}）' for q in event["related"]) or "无匹配关注池或榜单行情"
         event_cards.append(f'<article class="topic-card event-card" data-symbols="{esc(" ".join(event["symbols"]))}" data-topic="{esc(event["topic"])}"><div class="topic-head"><h3>{esc(event["title"])}</h3><small>{event["score"]}/9 · {len(event["evidence"])} 条证据</small></div><p>{esc(event["summary"])}</p><p>关联行情（非因果）：{esc(rel)}</p><details><summary>查看证据与来源</summary><ul>{sources}</ul></details><button class="pill-btn event-pick" data-event-id="{esc(event["id"])}" data-event-title="{esc(event["title"])}" data-event-summary="{esc(event["summary"])}">加入编辑台</button></article>')
     status="".join(f'<li>{esc(k)}：{esc(v)}</li>' for k,v in health.items())
-    return {"discovery": '<p><a href="https://quote.eastmoney.com/center/" target="_blank" rel="noopener noreferrer">东方财富行情中心</a> · 榜单快照 · 每榜请求前50项，再按成交额≥500万当地货币筛选，最多展示10项；不代表全市场精确排序。含股票、ETF等，时间以源站为准。</p><div class="research-grid">'+ "".join(rank_cards)+'</div>',
+    return {"discovery": '<p><a href="https://quote.eastmoney.com/center/" target="_blank" rel="noopener noreferrer">东方财富行情中心</a> · 榜单快照 · 每榜请求前50项，再按成交额≥500万当地货币筛选，最多展示10项；不代表全市场精确排序。含股票、ETF等，时间以源站为准。缓存榜单不参与本次选题评分；如接口失败，请结合<a href="./">首页最新关注池行情</a>核对。</p><div class="research-grid">'+ "".join(rank_cards)+'</div>',
             "events":'<p>按标题近似度、标的、主题、时间及数字一致性保守归并；不是语义模型。评分：重点3、关联2、异动2、原文1、多来源1；关联行情不代表事件导致涨跌。</p><label>查找选题<input id="event-search" placeholder="标题 / 标的代码 / 主题"></label><p id="event-count" role="status"></p><div class="topic-stack">'+("".join(event_cards) or "<p>暂无候选事件。</p>")+'</div>',
             "calendar":'<p>Nasdaq 提供的接下来5个工作日日程（含当日）（美东），每日至多显示25项，预计日期可能变化。<a href="https://www.nasdaq.com/market-activity/earnings" target="_blank" rel="noopener noreferrer">核对源站</a>。目前不含港股财报日历。</p><div class="topic-stack">'+"".join(calendar_cards)+'</div>',
             "health":'<ul>'+status+'</ul><p>数据可能延迟；接口成功不代表每条事实已核实。仅用于研究与内容运营。</p>'}

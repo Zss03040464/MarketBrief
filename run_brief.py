@@ -9,7 +9,7 @@ from pathlib import Path
 from src.briefing import build_briefing_outputs
 from src.feeds import fetch_all_feeds
 from src.quotes import fetch_quotes
-from src.research import fetch_research, event_groups, render_console, attach_discovery_symbols
+from src.research import fetch_research, event_groups, render_console, attach_discovery_symbols, merge_rank_cache
 
 
 def main() -> int:
@@ -32,6 +32,13 @@ def main() -> int:
     health = {}
     feeds = fetch_all_feeds(config["watchlist"], config.get("topic_keywords", {}), health=health)
     research = fetch_research()
+    cache_path = base_dir / "docs" / "data" / "rank_cache.json"
+    try:
+        previous = json.loads(cache_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        previous = {}
+    research["ranks"], cache = merge_rank_cache(research["ranks"], previous)
+    (out_dir / "rank_cache.json").write_text(json.dumps(cache,ensure_ascii=False,indent=2),encoding="utf-8")
     attach_discovery_symbols(feeds, research)
     events = event_groups(feeds, quotes, research)
 
@@ -41,7 +48,7 @@ def main() -> int:
     if any(not q.ok for q in benchmarks+quotes):
         health["行情缺失标的"] = "、".join(q.symbol for q in benchmarks+quotes if not q.ok)
     for rank in research["ranks"]:
-        health[f"东方财富/{rank['market']}/{rank['rank']}"] = "成功" if rank["ok"] else "获取失败"
+        health[f"东方财富/{rank['market']}/{rank['rank']}"] = "成功" if rank["ok"] else "获取失败 · 使用上次成功快照" if rank.get("cached") else "获取失败"
     for day in research["calendar"]:
         health[f"Nasdaq 财报/{day['date']}"] = "成功" if day["ok"] else "获取失败"
     outputs["summary_json"].update(events=events, research=research, health=health)

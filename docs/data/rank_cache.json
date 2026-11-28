@@ -1,0 +1,700 @@
+{
+  "US/涨幅": {
+    "market": "US",
+    "rank": "涨幅",
+    "ok": true,
+    "total": 13887,
+    "sample": 50,
+    "rows": [
+      {
+        "symbol": "DCX",
+        "name": "Digital Currency X Technology I",
+        "change": 142.39,
+        "price": 1.17,
+        "turnover": 87637145.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "POM",
+        "name": "石榴云医",
+        "change": 93.79,
+        "price": 3.12,
+        "turnover": 172557834.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "MNDR",
+        "name": "Mobile-health Network Solutions",
+        "change": 82.57,
+        "price": 0.922,
+        "turnover": 53285759.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "AEHL",
+        "name": "羚羊控股",
+        "change": 80.67,
+        "price": 12.9,
+        "turnover": 64328743.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "KIDZ",
+        "name": "KIDZ AI Inc-B",
+        "change": 58.78,
+        "price": 1.03,
+        "turnover": 12227130.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "AMOD",
+        "name": "Alpha Modus Holdings Inc-A",
+        "change": 54.29,
+        "price": 1.02,
+        "turnover": 5398886.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "DOGZ",
+        "name": "多尼斯",
+        "change": 54.25,
+        "price": 0.352,
+        "turnover": 33409352.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "PDC",
+        "name": "Perpetuals.com Ltd ADR",
+        "change": 48.51,
+        "price": 0.77,
+        "turnover": 14879171.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "RETO",
+        "name": "瑞图生态",
+        "change": 43.46,
+        "price": 5.48,
+        "turnover": 94215961.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "UFG",
+        "name": "Uni-Fuels Holdings Ltd-A",
+        "change": 40.12,
+        "price": 2.41,
+        "turnover": 117668162.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      }
+    ],
+    "fetched_at": "2026-11-29 01:56:17"
+  },
+  "US/跌幅": {
+    "market": "US",
+    "rank": "跌幅",
+    "ok": true,
+    "total": 13887,
+    "sample": 50,
+    "rows": [
+      {
+        "symbol": "ZYN",
+        "name": "长安能源",
+        "change": -75.94,
+        "price": 2.43,
+        "turnover": 14919030.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "SNDQ",
+        "name": "二倍做空SNDK ETF-Tradr",
+        "change": -30.7,
+        "price": 35.15,
+        "turnover": 409357904.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "COHQ",
+        "name": "二倍做空COHR ETF-Tradr",
+        "change": -28.61,
+        "price": 23.23,
+        "turnover": 6705672.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "AXTQ",
+        "name": "二倍做空AXTI ETF-Tradr",
+        "change": -26.56,
+        "price": 32.32,
+        "turnover": 16957551.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "ANTY",
+        "name": "二倍做空Anthropic ETF-ProShares",
+        "change": -22.55,
+        "price": 22.118,
+        "turnover": 6334980.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "ANS",
+        "name": "二倍做空Anthropic ETF-GraniteSh",
+        "change": -22.27,
+        "price": 22.066,
+        "turnover": 7308054.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "ANDD",
+        "name": "二倍做空Anthropic ETF-Leverage",
+        "change": -22.27,
+        "price": 13.37,
+        "turnover": 44728445.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "ANTZ",
+        "name": "二倍做空Anthropic ETF-Tradr",
+        "change": -22.18,
+        "price": 22.24,
+        "turnover": 12723920.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "GDXD",
+        "name": "MicroSectors Gold Miners -3X In",
+        "change": -21.62,
+        "price": 23.46,
+        "turnover": 27256396.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "NIVF",
+        "name": "NewGenIvf Group Ltd-A",
+        "change": -21.47,
+        "price": 0.014,
+        "turnover": 5193372.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      }
+    ],
+    "fetched_at": "2026-11-29 01:56:17"
+  },
+  "US/成交额": {
+    "market": "US",
+    "rank": "成交额",
+    "ok": true,
+    "total": 13887,
+    "sample": 50,
+    "rows": [
+      {
+        "symbol": "SPY",
+        "name": "标普500ETF-SPDR",
+        "change": 1.62,
+        "price": 728.32,
+        "turnover": 29334278400.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "英伟达",
+        "change": 0.8,
+        "price": 150.49,
+        "turnover": 27653075712.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "QQQ",
+        "name": "纳斯达克100ETF-Invesco",
+        "change": 2.69,
+        "price": 650.99,
+        "turnover": 22863296000.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "MU",
+        "name": "美光科技",
+        "change": 7.6,
+        "price": 646.95,
+        "turnover": 17017175296.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "change": 10.98,
+        "price": 91.88,
+        "turnover": 12843566080.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "TSLA",
+        "name": "特斯拉",
+        "change": 5.22,
+        "price": 400.0,
+        "turnover": 10562872064.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "SOXL",
+        "name": "三倍做多半导体ETF-Direxion",
+        "change": 14.21,
+        "price": 36.57,
+        "turnover": 10143688448.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "AMD",
+        "name": "超威半导体",
+        "change": 4.56,
+        "price": 424.54,
+        "turnover": 9271564544.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "AAPL",
+        "name": "苹果",
+        "change": 0.83,
+        "price": 358.54,
+        "turnover": 8122578688.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      },
+      {
+        "symbol": "SNDK",
+        "name": "闪迪",
+        "change": 15.96,
+        "price": 85.36,
+        "turnover": 8046223872.0,
+        "currency": "USD",
+        "time": "2026-11-27 13:00 EST",
+        "date": "2026-11-27",
+        "market": "US"
+      }
+    ],
+    "fetched_at": "2026-11-29 01:56:17"
+  },
+  "HK/涨幅": {
+    "market": "HK",
+    "rank": "涨幅",
+    "ok": true,
+    "total": 2936,
+    "sample": 50,
+    "rows": [
+      {
+        "symbol": "2687.HK",
+        "name": "卓越睿新",
+        "change": 160.43,
+        "price": 187.9,
+        "turnover": 541555136.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "2670.HK",
+        "name": "云迹",
+        "change": 73.51,
+        "price": 3.505,
+        "turnover": 1089829792.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "2570.HK",
+        "name": "重塑能源",
+        "change": 43.09,
+        "price": 8.02,
+        "turnover": 12868887.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "1956.HK",
+        "name": "中科闻歌",
+        "change": 41.5,
+        "price": 43.1,
+        "turnover": 167075838.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "9630.HK",
+        "name": "芯碁微装",
+        "change": 34.72,
+        "price": 194.8,
+        "turnover": 333697344.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "1705.HK",
+        "name": "宾仕国际",
+        "change": 31.28,
+        "price": 1.595,
+        "turnover": 13504100.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "0136.HK",
+        "name": "中国儒意",
+        "change": 26.92,
+        "price": 1.155,
+        "turnover": 287483728.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "9903.HK",
+        "name": "天数智芯",
+        "change": 26.3,
+        "price": 53.55,
+        "turnover": 1466907216.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "1191.HK",
+        "name": "海光芯正",
+        "change": 26.23,
+        "price": 79.4,
+        "turnover": 221994969.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "1377.HK",
+        "name": "鼎泰高科",
+        "change": 26.2,
+        "price": 103.8,
+        "turnover": 58978395.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      }
+    ],
+    "fetched_at": "2026-11-29 01:56:17"
+  },
+  "HK/跌幅": {
+    "market": "HK",
+    "rank": "跌幅",
+    "ok": true,
+    "total": 2936,
+    "sample": 50,
+    "rows": [
+      {
+        "symbol": "6810.HK",
+        "name": "商米科技-W",
+        "change": -20.45,
+        "price": 103.1,
+        "turnover": 125940145.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "2723.HK",
+        "name": "深演智能",
+        "change": -17.07,
+        "price": 20.8,
+        "turnover": 154623203.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "9900.HK",
+        "name": "智云科技建设",
+        "change": -14.0,
+        "price": 4.73,
+        "turnover": 25818900.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "0113.HK",
+        "name": "迪生创建",
+        "change": -11.11,
+        "price": 5.6,
+        "turnover": 18935970.0,
+        "currency": "HKD",
+        "time": "2026-11-27 15:59 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "2272.HK",
+        "name": "科拓股份",
+        "change": -10.73,
+        "price": 168.0,
+        "turnover": 314865776.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "2206.HK",
+        "name": "新荷花",
+        "change": -9.92,
+        "price": 74.0,
+        "turnover": 38170200.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "0341.HK",
+        "name": "大家乐集团",
+        "change": -9.87,
+        "price": 6.07,
+        "turnover": 26535190.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "1626.HK",
+        "name": "嘉耀控股",
+        "change": -8.96,
+        "price": 33.52,
+        "turnover": 25219160.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      }
+    ],
+    "fetched_at": "2026-11-29 01:56:17"
+  },
+  "HK/成交额": {
+    "market": "HK",
+    "rank": "成交额",
+    "ok": true,
+    "total": 2936,
+    "sample": 50,
+    "rows": [
+      {
+        "symbol": "0981.HK",
+        "name": "中芯国际",
+        "change": 16.39,
+        "price": 53.4,
+        "turnover": 12909879552.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "0700.HK",
+        "name": "腾讯控股",
+        "change": 3.23,
+        "price": 352.0,
+        "turnover": 12403560960.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "9988.HK",
+        "name": "阿里巴巴-W",
+        "change": 7.03,
+        "price": 88.3,
+        "turnover": 10464615680.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "1347.HK",
+        "name": "华虹宏力",
+        "change": 20.69,
+        "price": 78.15,
+        "turnover": 7854633728.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "2513.HK",
+        "name": "智谱",
+        "change": 18.57,
+        "price": 347.4,
+        "turnover": 5770522880.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "1810.HK",
+        "name": "小米集团-W",
+        "change": 4.51,
+        "price": 27.8,
+        "turnover": 4974942208.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "1088.HK",
+        "name": "中国神华",
+        "change": -5.28,
+        "price": 39.1,
+        "turnover": 4037790064.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "3690.HK",
+        "name": "美团-W",
+        "change": 8.21,
+        "price": 67.85,
+        "turnover": 4013088240.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "6869.HK",
+        "name": "长飞光纤光缆",
+        "change": 12.64,
+        "price": 78.0,
+        "turnover": 3259984032.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      },
+      {
+        "symbol": "3308.HK",
+        "name": "中际旭创",
+        "change": 16.02,
+        "price": 597.5,
+        "turnover": 3174763568.0,
+        "currency": "HKD",
+        "time": "2026-11-27 16:08 HKT",
+        "date": "2026-11-27",
+        "market": "HK"
+      }
+    ],
+    "fetched_at": "2026-11-29 01:56:17"
+  }
+}
