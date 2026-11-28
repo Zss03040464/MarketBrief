@@ -8,7 +8,7 @@ import os
 import urllib.error
 import urllib.request
 from collections import defaultdict
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from typing import Any
 
 from src.feeds import FeedItem
@@ -133,12 +133,12 @@ def _build_rule_drafts(
     lead_topic = clusters[0] if clusters else None
     lead_news = lead_topic["items"][0].title if (lead_topic and lead_topic["items"]) else (feeds[0].title if feeds else "暂无快讯")
 
-    parts = ["【港美股盘前速览】"]
+    parts = ["【港美股日线与资讯速览】"]
     if qqq and hstech:
         parts.append(f"指数方面，纳指100 ETF({qqq.change_pct:+.2f}%)、恒生科技 ETF({hstech.change_pct:+.2f}%)；")
     if top_us and top_hk:
-        parts.append(f"重点关注标的中，{top_us.name}({top_us.change_pct:+.2f}%) 与 {top_hk.name}({top_hk.change_pct:+.2f}%) 波动相对居前。")
-    parts.append(f"当前市场焦点集中在「{lead_topic['topic'] if lead_topic else '市场动态'}」，代表性快讯：{lead_news}。")
+        parts.append(f"关注池中，{top_us.name}({top_us.change_pct:+.2f}%) 与 {top_hk.name}({top_hk.change_pct:+.2f}%) 波动相对居前。")
+    parts.append(f"本次采集资讯主要涉及「{lead_topic['topic'] if lead_topic else '市场动态'}」，代表性快讯：{lead_news}。")
     morning_copy = "".join(parts)
 
     cn_matched = next((f for f in feeds if f.source == "华尔街见闻" and f.matched_symbols), None)
@@ -147,7 +147,7 @@ def _build_rule_drafts(
         q_obj = next((q for q in valid_q if q.symbol == sym), None)
         q_desc = f"{q_obj.name}({q_obj.symbol}) 最新变动 {q_obj.change_pct:+.2f}%，" if q_obj else ""
         event_copy = (
-            f"【焦点事件整理】{q_desc}消息面出现新动态：{cn_matched.title}。"
+            f"【焦点事件整理】{q_desc}相关快讯（不代表涨跌原因）：{cn_matched.title}。"
             f"该事件归类为「{cn_matched.topic}」，建议结合盘面成交变化与后续公告持续跟踪（客观信息整理，不构成投资建议）。"
         )
     else:
@@ -181,8 +181,8 @@ def build_briefing_outputs(
     offline: bool = False,
     run_date: str | None = None,
 ) -> dict[str, Any]:
-    date_str = run_date or datetime.now().strftime("%Y-%m-%d")
-    now_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    date_str = run_date or datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
+    now_str = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
     clusters = cluster_hot_topics(quotes, feeds, max_topics=4)
 
     drafts = None if offline else _call_llm_drafts(benchmarks, quotes, clusters)
@@ -193,7 +193,7 @@ def build_briefing_outputs(
     md_lines = [
         f"# 港美股每日市场热点简报（{date_str}）",
         "",
-        f"- 生成时间：{now_str} | 模式：{mode}",
+        f"- 生成时间（北京时间）：{now_str} | 模式：{mode}",
         "",
         "## 一、大盘基准概览",
         "| 市场 | 代码 | 名称 | 最新价 | 日涨跌 | 近5日 |",
@@ -203,32 +203,32 @@ def build_briefing_outputs(
         if b.ok:
             md_lines.append(f"| {b.market} | {b.symbol} | {b.name} | {b.last_price} {b.currency} | {b.change_pct:+.2f}% | {b.return_5d:+.2f}% |")
 
-    md_lines.extend(["", "## 二、今日市场热点主线"])
+    md_lines.extend(["", "## 二、近48小时资讯主题"])
     for c in clusters:
         rel_str = "、".join(f"{r['name']}({r['change_pct']:+.2f}%)" for r in c["related_quotes"]) or "大盘/行业联动"
         md_lines.append(f"### {c['topic']}（{c['count']} 条快讯 · 关联：{rel_str}）")
         for it in c["items"][:4]:
-            md_lines.append(f"- `{it.time_str}` [{it.source}/{it.channel_label}] {it.title}")
+            md_lines.append(f"- `{it.time_str}` [{it.source}/{it.channel_label}] {it.title}" + (f"（{it.link}）" if it.link else ""))
 
     md_lines.extend(
         [
             "",
             "## 三、重点关注标的盘面",
-            "| 市场 | 标的 | 板块 | 最新价 | 日涨跌 | 近5日 | 量比(10D) |",
-            "| :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
+            "| 市场 | 标的 | 板块 | 最新价 | 日涨跌 | 近5日 | 量比(10D) | 数据日期 |",
+            "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
         ]
     )
     for q in sorted([x for x in quotes if x.ok], key=lambda x: abs(x.change_pct), reverse=True):
         md_lines.append(
             f"| {q.market} | {q.name}({q.symbol}) | {q.sector} | {q.last_price} {q.currency} | "
-            f"{q.change_pct:+.2f}% | {q.return_5d:+.2f}% | {q.vol_ratio:.2f}x |"
+            f"{q.change_pct:+.2f}% | {q.return_5d:+.2f}% | " + (f"{q.vol_ratio:.2f}x" if q.volume_valid else "—") + f" | {q.trade_date or '未核验'} {q.session_label} |"
         )
 
     md_lines.extend(
         [
             "",
             "## 四、运营素材初稿（发布前请人工核对口径）",
-            f"- **盘前早报摘要稿**：{drafts['morning_copy']}",
+            f"- **盘前参考摘要稿**：{drafts['morning_copy']}",
             f"- **焦点事件快讯稿**：{drafts['event_copy']}",
         ]
     )
@@ -269,11 +269,37 @@ def _render_logilens_workbench(
         cls = "up" if b.change_pct >= 0 else "down"
         return (
             f'<div>'
-            f'<span>{html.escape(b.name)} · {html.escape(b.symbol)}</span>'
+            f'<span>{html.escape(b.name)} · {html.escape(b.symbol)}<br>{html.escape(b.trade_date or "日期未知")}</span>'
             f'<strong class="{cls}">{b.change_pct:+.2f}%</strong>'
             f'</div>'
         )
 
+    def source_link(f):
+        if f.link.startswith("https://"):
+            return f'<a href="{html.escape(f.link, quote=True)}" target="_blank" rel="noopener noreferrer">查看原文</a>'
+        return '<small>原文地址缺失</small>'
+
+    valid_count = sum(q.ok for q in benchmarks + quotes)
+    total_count = len(benchmarks) + len(quotes)
+    source_status = f"行情 {valid_count}/{total_count} · 资讯 {len(feeds)} 条"
+    source_note = "采集结果（非实时）" if valid_count == total_count and feeds else "部分数据缺失，请核验"
+    candidates = []
+    for f in feeds:
+        related = [q for q in quotes if q.ok and q.symbol in f.matched_symbols]
+        movement = max((abs(q.change_pct) for q in related), default=0)
+        score = (3 if f.importance >= 2 else 0) + (2 if related else 0) + (2 if movement >= 3 else 0) + (1 if f.link else 0)
+        if score >= 3:
+            candidates.append((score, f, related))
+    candidates.sort(key=lambda x: (x[0], x[1].ts), reverse=True)
+    event_cards = []
+    for score, f, related in candidates[:5]:
+        market = "；".join(f"{q.name} {q.change_pct:+.2f}%（{q.trade_date or '日期未知'}）" for q in related) or "关注池内暂无关联行情"
+        event_cards.append(
+            f'<article class="topic-card"><div class="topic-head"><h3>{html.escape(f.title)}</h3><small>选题优先级 {score}/8</small></div>'
+            f'<p>事件信息：{html.escape(f.summary[:300])}</p><p>行情参考：{html.escape(market)}；仅按提及关联，不推断因果。</p>'
+            f'<p>核验：{html.escape(f.source)} · {html.escape(f.time_str)} 北京时间 · {source_link(f)}</p>'
+            '<small>建议：先核实原文与交易日期，再决定是否制作快讯或解读。</small></article>'
+        )
     cluster_cards = []
     for c in clusters:
         chips = "".join(
@@ -285,7 +311,7 @@ def _render_logilens_workbench(
             f'<li class="topic-news-li">'
             f'<span class="li-time">{html.escape(it.time_str)}</span>'
             f'<span class="li-ch">{html.escape(it.channel_label)}</span>'
-            f'<span class="li-title">{html.escape(it.title)}</span>'
+            f'<span class="li-title">{html.escape(it.title)} · {source_link(it)}</span>'
             f'</li>'
             for it in c["items"][:4]
         )
@@ -307,9 +333,9 @@ def _render_logilens_workbench(
         quote_rows.append(
             f'<tr class="quote-row" data-market="{html.escape(q.market)}" data-symbol="{html.escape(q.symbol)}" onclick="selectSymbol(\'{html.escape(q.symbol)}\')">'
             f'<td><div class="q-name">{flag}{html.escape(q.name)}</div><div class="q-sub">{html.escape(q.symbol)} · {html.escape(q.sector)}</div></td>'
-            f'<td class="num">{q.last_price}<div class="q-sub">{html.escape(q.currency)}</div></td>'
+            f'<td class="num">{q.last_price}<div class="q-sub">{html.escape(q.currency)} · {html.escape(q.trade_date or "日期未知")}<br>{html.escape(q.session_label)}</div></td>'
             f'<td class="num {cls}"><strong>{q.change_pct:+.2f}%</strong><div class="q-sub">5日 {q.return_5d:+.1f}%</div></td>'
-            f'<td>{spark}</td>'
+            f'<td>{spark}<small>量比 {format(q.vol_ratio, ".2f") if q.volume_valid else "—"}</small></td>'
             f'</tr>'
         )
 
@@ -324,7 +350,7 @@ def _render_logilens_workbench(
             f'<span class="li-ch">{html.escape(f.source)} · {html.escape(f.channel_label)}</span>'
             f'<span class="topic-pill">{html.escape(f.topic)}</span>{imp_tag}{sym_tags}</div>'
             f'<div class="feed-title">{html.escape(f.title)}</div>'
-            f'<div class="feed-body">{html.escape(f.summary)}</div>'
+            f'<div class="feed-body">{html.escape(f.summary)} · {source_link(f)}</div>'
             f'</div>'
         )
 
@@ -496,12 +522,12 @@ def _render_logilens_workbench(
         <button class="nav-item" onclick="switchView('brief', this)">简报与素材</button>
         <button class="nav-item" onclick="switchView('feeds', this)">快讯检索库</button>
       </nav>
-      <div class="sidebar-footer">
+      <div style="padding:12px"><a href="./history/" style="color:#c5e4e6;font-size:13px">历史简报</a></div><div class="sidebar-footer">
         <div class="source-status">
-          <i></i>
+          <i style="background:{("#5eb7aa" if valid_count == total_count and feeds else "#d9a451")}"></i>
           <span>
-            <strong>资讯与行情已同步</strong>
-            <small>{len(feeds)} 条去重快讯</small>
+            <strong>{source_note}</strong>
+            <small>{source_status}</small>
           </span>
         </div>
       </div>
@@ -516,7 +542,7 @@ def _render_logilens_workbench(
         <div class="topbar-actions">
           <span>日期：{html.escape(date_str)}</span>
           <span class="divider"></span>
-          <span>更新：{html.escape(now_str)}</span>
+          <span>更新（北京时间）：{html.escape(now_str)}</span>
         </div>
       </header>
 
@@ -524,15 +550,18 @@ def _render_logilens_workbench(
         <div class="metric-strip">
           {_fmt_bench(qqq, "纳指100 ETF")}
           {_fmt_bench(hstech, "恒生科技 ETF")}
-          <div><span>今日聚合快讯</span><strong>{len(feeds)}</strong></div>
+          <div><span>近48小时聚合快讯</span><strong>{len(feeds)}</strong></div>
           <div><span>显著波动标的 (≥3%)</span><strong>{notable_count}</strong></div>
         </div>
 
         <div id="view-overview" class="view-pane is-active">
+          <div class="section-head"><h2>运营选题候选</h2><small>重点 +3、关联标的 +2、涨跌≥3% +2、原文地址 +1；非投资评级</small></div>
+          <div class="topic-stack" style="margin-bottom:18px;">{"".join(event_cards) or "暂未发现符合规则的选题"}</div>
+          <p class="q-sub">行情来自 Yahoo Finance 日线，非实时或盘前盘后报价；港美股交易日可能不同。量比仅在日线确认收盘且有成交量时展示。资讯取最近48小时接口返回样本，非全量。</p>
           <div class="overview-grid">
             <div>
               <div class="section-head">
-                <h2>今日市场热点主线</h2>
+                <h2>近48小时资讯主题</h2>
                 <button class="pill-btn" id="clear-sym-btn" style="display:none;" onclick="selectSymbol(null)">清除标的筛选</button>
               </div>
               <div class="topic-stack">{"".join(cluster_cards)}</div>
@@ -540,7 +569,7 @@ def _render_logilens_workbench(
 
             <div>
               <div class="section-head">
-                <h2>核心标的盘面（15日走势）</h2>
+                <h2>关注池异动（非全市场 · 15日走势）</h2>
                 <div class="filter-group" id="market-filters">
                   <button class="pill-btn active" onclick="filterMarket('ALL', this)">全部</button>
                   <button class="pill-btn" onclick="filterMarket('US', this)">美股</button>
@@ -576,21 +605,21 @@ def _render_logilens_workbench(
             <div>
               <div class="copy-card">
                 <div class="section-head" style="margin-bottom:4px;">
-                  <h2>盘前早报摘要稿</h2>
+                  <h2>盘前参考摘要稿</h2>
                   <button class="pill-btn" onclick="copyById('copy-morning', this)">复制</button>
                 </div>
-                <p id="copy-morning">{html.escape(drafts["morning_copy"])}</p>
+                <p id="copy-morning" contenteditable="true" role="textbox" aria-label="编辑早报">{html.escape(drafts["morning_copy"])}</p>
               </div>
               <div class="copy-card">
                 <div class="section-head" style="margin-bottom:4px;">
                   <h2>焦点事件快讯稿</h2>
                   <button class="pill-btn" onclick="copyById('copy-event', this)">复制</button>
                 </div>
-                <p id="copy-event">{html.escape(drafts["event_copy"])}</p>
+                <p id="copy-event" contenteditable="true" role="textbox" aria-label="编辑快讯">{html.escape(drafts["event_copy"])}</p>
               </div>
               <div class="copy-card" style="background:#f7f9fa;">
                 <small style="color:var(--muted); line-height:1.6; display:block;">
-                  提示：以上文案为基于当日公开快讯自动整理的初稿，正式发布前请人工核对涨跌幅统计时间口径并确认表达客观。
+                  提示：可直接编辑两份初稿（刷新后不保留）。发布前需人工核对原文、交易日期和表达；不构成投资建议。<br><label><input type="checkbox"> 已核对行情日期</label><br><label><input type="checkbox"> 已核对原文及客观表述</label>
                 </small>
               </div>
             </div>
@@ -599,14 +628,14 @@ def _render_logilens_workbench(
 
         <div id="view-feeds" class="view-pane">
           <div class="section-head">
-            <h2>实时快讯检索库</h2>
+            <h2>近48小时快讯检索库</h2>
             <div class="filter-group" id="feed-filters">
               <input class="search-input" id="feed-search" type="text" placeholder="搜索标的、事件或关键词..." oninput="applyFeedFilter()" />
               <button class="pill-btn active" onclick="setFeedCh('ALL', this)">全部</button>
               <button class="pill-btn" onclick="setFeedCh('美股', this)">美股</button>
               <button class="pill-btn" onclick="setFeedCh('港股', this)">港股</button>
               <button class="pill-btn" onclick="setFeedCh('宏观', this)">宏观</button>
-              <button class="pill-btn" onclick="setFeedCh('IMP', this)">重点</button>
+              <button class="pill-btn" onclick="setFeedCh('IMP', this)">重点</button><button class="pill-btn" onclick="selectSymbol(null)">清除标的</button><button class="pill-btn" onclick="setFeedCh('海外', this)">海外</button>
             </div>
           </div>
           <div class="feed-list" id="feed-list">{"".join(feed_rows)}</div>

@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+from difflib import SequenceMatcher
+from email.utils import parsedate_to_datetime
 import re
 import urllib.error
 import urllib.parse
@@ -60,10 +62,12 @@ def extract_clean_title(title: str, content: str) -> str:
 
 def classify_topic(text: str, topic_keywords: dict[str, list[str]]) -> str:
     lower = text.lower()
-    for topic, words in topic_keywords.items():
-        if any(w.lower() in lower for w in words):
-            return topic
-    return "市场快讯"
+    def contains(w):
+        w = w.lower()
+        return bool(re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", lower)) if w.isascii() else w in lower
+    scores = [(sum(1 if w.lower() in {"ai","ipo","etf"} else 2 for w in set(words) if contains(w)), topic) for topic, words in topic_keywords.items()]
+    score, topic = max(scores, default=(0, "市场快讯"))
+    return topic if score else "市场快讯"
 
 
 def match_tickers(text: str, watchlist: list[dict[str, Any]]) -> list[str]:
@@ -86,15 +90,17 @@ def match_tickers(text: str, watchlist: list[dict[str, Any]]) -> list[str]:
 
 
 def deduplicate_feeds(items: list[FeedItem]) -> list[FeedItem]:
-    seen: set[str] = set()
-    out: list[FeedItem] = []
-    for item in items:
-        norm_title = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", item.title.lower())[:34]
-        norm_body = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", item.summary.lower())[:34]
-        key = norm_body or norm_title
-        if not key or key in seen:
+    def norm(text):
+        return re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", text.lower())
+    out = []
+    for item in sorted(items, key=lambda f: (f.importance, f.ts), reverse=True):
+        title, body = norm(item.title), norm(item.summary)
+        if not title:
             continue
-        seen.add(key)
+        if any(title == norm(old.title) or (body and body == norm(old.summary))
+               or (len(title) >= 20 and len(norm(old.title)) >= 20
+                   and SequenceMatcher(None, title, norm(old.title)).ratio() >= .92) for old in out):
+            continue
         out.append(item)
     return out
 
@@ -106,6 +112,7 @@ def fetch_all_feeds(
 ) -> list[FeedItem]:
     """Fetch Chinese live news from WallstreetCN + overseas headlines from Yahoo RSS."""
     collected: list[FeedItem] = []
+    cutoff = int((datetime.now(timezone.utc) - timedelta(hours=48)).timestamp())
 
     # 1. WallstreetCN 3 channels (primary Chinese financial feed)
     for ch_id, ch_label in WSCN_CHANNELS:
@@ -121,6 +128,8 @@ def fetch_all_feeds(
                     continue
                 title = extract_clean_title(raw.get("title") or "", body)
                 ts = int(raw.get("display_time") or 0)
+                if ts < cutoff:
+                    continue
                 time_str = datetime.fromtimestamp(ts, tz=BJ_TZ).strftime("%m-%d %H:%M") if ts else "--:--"
                 imp = int(raw.get("score") or 1)
                 full_text = f"{title} {body}"
@@ -134,7 +143,7 @@ def fetch_all_feeds(
                         importance=imp,
                         title=title,
                         summary=body,
-                        link="",
+                        link=(raw.get("uri") if isinstance(raw.get("uri"), str) and raw["uri"].startswith("https://") else f"https://wallstreetcn.com/livenews/{raw['id']}" if str(raw.get("id", "")).isdigit() else ""),
                         matched_symbols=match_tickers(full_text, watchlist),
                         topic=classify_topic(full_text, topic_keywords),
                     )
@@ -143,7 +152,7 @@ def fetch_all_feeds(
             continue
 
     # 2. Yahoo Finance RSS (supplemental overseas headlines)
-    top_symbols = [t["symbol"] for t in watchlist[:8]]
+    top_symbols = [t["symbol"] for t in watchlist if t["market"] == "US"][:12]
     rss_url = f"https://feeds.finance.yahoo.com/rss/2.0/headline?s={urllib.parse.quote(','.join(top_symbols), safe=',')}&region=US&lang=en-US"
     try:
         req = urllib.request.Request(rss_url, headers={"User-Agent": USER_AGENT})
@@ -155,14 +164,21 @@ def fetch_all_feeds(
             link = (entry.findtext("link") or "").strip()
             if not title:
                 continue
+            try:
+                published = parsedate_to_datetime(entry.findtext("pubDate") or "")
+                ts = int(published.timestamp()) if published.tzinfo else 0
+            except (ValueError, TypeError, OverflowError):
+                ts = 0
+            if ts < cutoff:
+                continue
             full_text = f"{title} {summary}"
             collected.append(
                 FeedItem(
                     id=f"yf-{idx}",
                     source="Yahoo Finance",
                     channel_label="海外",
-                    time_str="海外",
-                    ts=0,
+                    time_str=datetime.fromtimestamp(ts, tz=BJ_TZ).strftime("%m-%d %H:%M"),
+                    ts=ts,
                     importance=1,
                     title=title,
                     summary=summary[:240] if summary else title,

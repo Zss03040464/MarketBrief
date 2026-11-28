@@ -45,6 +45,34 @@ class MarketBriefTests(unittest.TestCase):
         self.assertIn("美团三季度营收超预期", out["markdown"])
         self.assertIn("MarketBrief", out["html"])
 
+    def test_topic_word_boundary(self):
+        self.assertEqual(classify_topic("A ship near Yemen reported an attack", {"AI": ["ai"]}), "市场快讯")
+        self.assertEqual(classify_topic("AI芯片", {"AI": ["ai", "芯片"]}), "AI")
+        self.assertEqual(classify_topic("发布财报营收", {"科技": ["发布"], "财报": ["财报", "营收"]}), "财报")
+
+    def test_distinct_news_with_shared_prefix(self):
+        items = [
+            FeedItem("1","来源","美股","01:00",100,1,"第一条公告","相同背景" * 12 + "利润增长", "", [], "市场快讯"),
+            FeedItem("2","来源","美股","01:01",101,1,"第二条公告","相同背景" * 12 + "利润下滑", "", [], "市场快讯"),
+        ]
+        self.assertEqual(len(deduplicate_feeds(items)), 2)
+
+    def test_missing_data_status(self):
+        q = QuoteSnapshot("X","X","US","测试","USD",0,0,0,0,[],False,ok=False)
+        out = build_briefing_outputs([], [q], [], offline=True)
+        self.assertIn("部分数据缺失", out["html"])
+        self.assertIn("行情 0/1", out["html"])
+        self.assertNotIn("资讯与行情已同步", out["html"])
+
+    def test_evidence_and_date(self):
+        q = QuoteSnapshot("NVDA","英伟达","US","芯片","USD",100,4,5,1.2,[98,100],True,trade_date="2026-11-27",session_label="日线收盘",volume_valid=True)
+        f = FeedItem("1","来源","美股","11-28 01:00",100,2,"英伟达发布财报","财报摘要","https://example.com/news",["NVDA"],"财报")
+        out = build_briefing_outputs([], [q], [f], offline=True)
+        self.assertIn("https://example.com/news", out["html"])
+        self.assertIn("2026-11-27", out["html"])
+        self.assertIn("不推断因果", out["html"])
+        self.assertIn("选题优先级 8/8", out["html"])
+
 
 if __name__ == "__main__":
     unittest.main()

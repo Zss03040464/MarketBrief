@@ -3,6 +3,9 @@
 from __future__ import annotations
 
 import json
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+from concurrent.futures import ThreadPoolExecutor
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -28,6 +31,9 @@ class QuoteSnapshot:
     is_notable: bool
     ok: bool = True
     error: str = ""
+    trade_date: str = ""
+    session_label: str = "未核验"
+    volume_valid: bool = False
 
 
 def _http_get(url: str, timeout: int = 12) -> bytes:
@@ -38,8 +44,8 @@ def _http_get(url: str, timeout: int = 12) -> bytes:
 
 def fetch_quotes(items: list[dict[str, Any]], alert_change_pct: float = 3.0, timeout: int = 12) -> list[QuoteSnapshot]:
     """Fetch 1-month daily prices & volumes from Yahoo Finance without heavy technical indicators."""
-    results: list[QuoteSnapshot] = []
-    for item in items:
+    def fetch_one(item):
+        results = []
         symbol = item["symbol"]
         name = item.get("name", symbol)
         market = item.get("market", "US")
@@ -59,12 +65,15 @@ def fetch_quotes(items: list[dict[str, Any]], alert_change_pct: float = 3.0, tim
             raw_close = quote.get("close") or []
             raw_vol = quote.get("volume") or []
 
+            dates = node.get("timestamp") or []
+            last_ts = 0
             closes: list[float] = []
             volumes: list[int] = []
             for i, c in enumerate(raw_close):
                 if c is None:
                     continue
                 closes.append(float(c))
+                last_ts = dates[i] if i < len(dates) else 0
                 volumes.append(int(raw_vol[i]) if i < len(raw_vol) and raw_vol[i] is not None else 0)
 
             if len(closes) < 2:
@@ -81,7 +90,14 @@ def fetch_quotes(items: list[dict[str, Any]], alert_change_pct: float = 3.0, tim
             prev_vols = [v for v in volumes[:-1][-10:] if v > 0]
             last_vol = volumes[-1]
             avg_vol = sum(prev_vols) / len(prev_vols) if prev_vols else 0.0
-            vol_ratio = (last_vol / avg_vol) if (avg_vol > 0 and last_vol > 0) else 1.0
+            tz = ZoneInfo("America/New_York" if market == "US" else "Asia/Hong_Kong")
+            now = datetime.now(tz)
+            trade_date = datetime.fromtimestamp(last_ts, tz).date() if last_ts else None
+            end = ((meta.get("currentTradingPeriod") or {}).get("regular") or {}).get("end")
+            complete = bool(trade_date and (trade_date < now.date() or
+                            (trade_date == now.date() and end and datetime.now(timezone.utc).timestamp() >= end)))
+            volume_valid = bool(complete and avg_vol > 0 and last_vol > 0)
+            vol_ratio = last_vol / avg_vol if volume_valid else 0.0
 
             results.append(
                 QuoteSnapshot(
@@ -96,6 +112,9 @@ def fetch_quotes(items: list[dict[str, Any]], alert_change_pct: float = 3.0, tim
                     vol_ratio=round(vol_ratio, 2),
                     sparkline_15d=[round(x, 2) for x in closes[-15:]],
                     is_notable=abs(change_pct) >= alert_change_pct,
+                    trade_date=str(trade_date) if trade_date else "",
+                    session_label="日线收盘" if complete else "日线未确认收盘",
+                    volume_valid=volume_valid,
                 )
             )
         except (urllib.error.URLError, TimeoutError, ValueError, KeyError, json.JSONDecodeError) as exc:
@@ -116,4 +135,6 @@ def fetch_quotes(items: list[dict[str, Any]], alert_change_pct: float = 3.0, tim
                     error=str(exc),
                 )
             )
-    return results
+        return results[0]
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        return list(pool.map(fetch_one, items))

@@ -2,7 +2,7 @@ name: MarketBrief Daily Run
 
 on:
   schedule:
-    # 交易日北京时间 08:30（港股盘前）与 20:30（美股盘前）自动更新
+    # 工作日北京时间 08:30（港股盘前）与 20:30（美股盘前）自动更新
     - cron: "30 0,12 * * 1-5"
   workflow_dispatch:
 
@@ -31,7 +31,8 @@ jobs:
           cp output/index.html docs/index.html
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/index.html
+          python scripts/archive.py
+          git add docs/index.html docs/history
           if git diff --cached --quiet; then
             echo "No changes to docs/index.html"
           else
