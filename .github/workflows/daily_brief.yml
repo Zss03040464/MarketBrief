@@ -2,8 +2,12 @@ name: MarketBrief Daily Run
 
 on:
   schedule:
+    # 交易日北京时间 08:30（港股盘前）与 20:30（美股盘前）自动更新
     - cron: "30 0,12 * * 1-5"
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build-brief:
@@ -21,6 +25,20 @@ jobs:
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
         run: python run_brief.py
+      - name: Publish updated workbench to docs/index.html
+        run: |
+          mkdir -p docs
+          cp output/index.html docs/index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/index.html
+          if git diff --cached --quiet; then
+            echo "No changes to docs/index.html"
+          else
+            git commit -m "chore: auto-update daily market brief"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
