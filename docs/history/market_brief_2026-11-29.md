@@ -1,17 +1,17 @@
 # 港美股每日市场热点简报（2026-11-29）
 
-- 生成时间（北京时间）：2026-11-29 01:57:00 | 模式：rule
+- 生成时间（北京时间）：2026-11-29 02:52:12 | 模式：rule
 
 ## 一、大盘基准概览
-| 市场 | 代码 | 名称 | 最新价 | 日涨跌 | 近5日 |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| US | QQQ | 纳指100 ETF | 650.99 USD | +2.69% | +0.92% |
-| US | SPY | 标普500 ETF | 728.32 USD | +1.62% | +1.74% |
-| HK | 2800.HK | 盈富基金 | 22.84 HKD | +1.96% | +1.33% |
-| HK | 3033.HK | 恒生科技 ETF | 3.56 HKD | +6.26% | +3.66% |
+| 市场 | 代码 | 名称 | 最新价 | 日涨跌 | 近5日 | 数据日期 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| US | QQQ | 纳指100 ETF | 650.99 USD | +2.69% | +0.92% | 2026-11-27 |
+| US | SPY | 标普500 ETF | 728.32 USD | +1.62% | +1.74% | 2026-11-27 |
+| HK | 2800.HK | 盈富基金 | 22.84 HKD | +1.96% | +1.33% | 2026-11-27 |
+| HK | 3033.HK | 恒生科技 ETF | 3.56 HKD | +6.26% | +3.66% | 2026-11-27 |
 
 ## 二、近48小时资讯主题
-### AI算力与科技产品（12 条快讯 · 关联：特斯拉(+5.22%)、亚马逊(+3.96%)、英伟达(+0.80%)、谷歌(+0.68%)）
+### AI算力与科技产品（12 条快讯 · 关联：特斯拉(+5.22%)、英伟达(+0.80%)、谷歌(+0.68%)）
 - `11-28 15:10` [华尔街见闻/美股] 马斯克称谷歌有意从SpaceX租用更多算力（https://wallstreetcn.com/livenews/3207332）
 - `11-28 13:36` [华尔街见闻/美股] 赶在民主党州长上任前，得州紧急“解冻”1800多个数据中心项目，开发商争分夺秒抢许可（https://wallstreetcn.com/livenews/3207322）
 - `11-28 21:34` [华尔街见闻/美股] 美国消费者“黑色星期五”线上消费达到创纪录的131亿美元（https://wallstreetcn.com/livenews/3207377）
@@ -24,10 +24,9 @@
 - `11-28 19:36` [华尔街见闻/宏观] 泰国总理称预计明年底前完成与欧盟自由贸易协定谈判（https://wallstreetcn.com/livenews/3207364）
 - `11-28 04:15` [华尔街见闻/美股] 加拿大将向受关税重创的软木行业追加数十亿援助（https://wallstreetcn.com/livenews/3207261）
 - `11-28 03:05` [华尔街见闻/港股] 美国国债价格下跌，股市上涨削弱避险需求（https://wallstreetcn.com/livenews/3207258）
-### 财报与业绩（3 条快讯 · 关联：亚马逊(+3.96%)、Meta(+3.13%)、礼来(+0.01%)）
+### 财报与业绩（2 条快讯 · 关联：亚马逊(+3.96%)、Meta(+3.13%)）
 - `11-28 15:19` [华尔街见闻/美股] 何小鹏：机器人交付后首年预计实现良好盈利（https://wallstreetcn.com/livenews/3207336）
 - `11-29 01:09` [Yahoo Finance/海外] Does Retailer Deals Change The Bull Case For Meta (META)?（https://finance.yahoo.com/markets/stocks/articles/does-retailer-deals-change-bull-170936205.html?.tsrc=rss）
-- `11-29 01:02` [Yahoo Finance/海外] Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?（https://www.fool.com/coverage/better-buy/2026/11/28/eli-lilly-vs-pfizer-which-healthcare-stock-is-a-better-buy-for-2027/?.tsrc=rss）
 
 ## 三、重点关注标的盘面
 | 市场 | 标的 | 板块 | 最新价 | 日涨跌 | 近5日 | 量比(10D) | 数据日期 |
@@ -64,23 +63,32 @@
 - **焦点事件快讯稿**：【焦点事件整理】特斯拉(TSLA) 最新变动 +5.22%，相关快讯（不代表涨跌原因）：挪威主权财富基金将再次投票反对马斯克万亿美元薪酬方案。该事件归类为「市场快讯」，建议结合盘面成交变化与后续公告持续跟踪（客观信息整理，不构成投资建议）。
 
 ## 五、运营选题（规则评分，非投资评级）
-- 8/9 · 挪威主权财富基金将再次投票反对马斯克万亿美元薪酬方案
+- 6/9 · 挪威主权财富基金将再次投票反对马斯克万亿美元薪酬方案
+  - 行情参考：TSLA +5.22% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
   - 华尔街见闻 · 11-28 18:22 · https://wallstreetcn.com/livenews/3207350
-- 8/9 · 马斯克：Grok Bot目标是让你搭建出一整套完整的公司体系
+- 6/9 · 马斯克：Grok Bot目标是让你搭建出一整套完整的公司体系
+  - 行情参考：TSLA +5.22% · 2026-11-27 · 同日资讯晚于行情快照（不代表因果）
   - 华尔街见闻 · 11-28 10:28 · https://wallstreetcn.com/livenews/3207307
-- 5/9 · Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?
+- 4/9 · 赶在民主党州长上任前，得州紧急“解冻”1800多个数据中心项目，开发商争分夺秒抢许可
+  - 华尔街见闻 · 11-28 13:36 · https://wallstreetcn.com/livenews/3207322
+- 4/9 · 闪迪收涨16%，创7月份以来最大单日涨幅
+  - 华尔街见闻 · 11-28 02:05 · https://wallstreetcn.com/livenews/3207237
+- 3/9 · Nvidia's $950 billion comeback hides a 2028 retirement test
+  - 行情参考：NVDA +0.80% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
+  - Yahoo Finance · 11-29 02:33 · https://www.thestreet.com/investing/nvidias-950-billion-comeback-hides-a-2028-retirement-test?.tsrc=rss
+- 3/9 · Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance
+  - 行情参考：NVDA +0.80% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
+  - Yahoo Finance · 11-29 02:31 · https://www.fool.com/investing/2026/11/28/jensen-huang-s-return-as-ceo-doesn-t-fix-all-of-nvidia-s-problems-but-it-gives-it-a-fighting-chance/?.tsrc=rss
+- 3/9 · Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal
+  - 行情参考：NVDA +0.80% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
+  - Yahoo Finance · 11-29 01:33 · https://finance.yahoo.com/technology/ai/articles/jensen-back-5-ai-stocks-173347195.html?.tsrc=rss
+- 3/9 · Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?
+  - 行情参考：TSLA +5.22% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
   - Yahoo Finance · 11-29 01:33 · https://247wallst.com/investing/2026/11/28/tesla-stock-price-prediction-is-a-30-rally-possible-in-2027/?.tsrc=rss
-- 5/9 · Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?
+- 3/9 · Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?
+  - 行情参考：AVGO +3.82% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
   - Yahoo Finance · 11-29 01:32 · https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss
-- 5/9 · Does Retailer Deals Change The Bull Case For Meta (META)?
+- 3/9 · Does Retailer Deals Change The Bull Case For Meta (META)?
+  - 行情参考：AMZN +3.96% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
+  - 行情参考：META +3.13% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
   - Yahoo Finance · 11-29 01:09 · https://finance.yahoo.com/markets/stocks/articles/does-retailer-deals-change-bull-170936205.html?.tsrc=rss
-- 5/9 · Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?
-  - Yahoo Finance · 11-29 01:06 · https://www.tikr.com/blog/meta-soars-12-in-a-week-as-talks-with-amazon-could-reopen-its-store-to-muse-time-to-buy?ref=yahoofinance&tlnk=yf-261128-mx523wcq&.tsrc=rss
-- 5/9 · Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?
-  - Yahoo Finance · 11-29 01:05 · https://www.fool.com/investing/2026/11/28/tech-stock-sell-off-down-13-is-amazon-a-buy-now/?.tsrc=rss
-- 5/9 · 国家能源局主要负责人会见伊朗能源部部长
-  - 华尔街见闻 · 11-28 19:08 · https://wallstreetcn.com/livenews/3207359
-- 5/9 · 快手治理网络视听节目不良传播行为：累计处置违规视频65万余条
-  - 华尔街见闻 · 11-28 16:10 · https://wallstreetcn.com/livenews/3207340
-- 5/9 · 马斯克称谷歌有意从SpaceX租用更多算力
-  - 华尔街见闻 · 11-28 15:10 · https://wallstreetcn.com/livenews/3207332

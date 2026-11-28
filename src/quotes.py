@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import math
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 from concurrent.futures import ThreadPoolExecutor
@@ -34,6 +35,8 @@ class QuoteSnapshot:
     trade_date: str = ""
     session_label: str = "未核验"
     volume_valid: bool = False
+    observed_ts: int = 0
+    return_5d_valid: bool = True
 
 
 def _http_get(url: str, timeout: int = 12) -> bytes:
@@ -70,7 +73,7 @@ def fetch_quotes(items: list[dict[str, Any]], alert_change_pct: float = 3.0, tim
             closes: list[float] = []
             volumes: list[int] = []
             for i, c in enumerate(raw_close):
-                if c is None:
+                if c is None or not math.isfinite(float(c)) or float(c) <= 0:
                     continue
                 closes.append(float(c))
                 last_ts = dates[i] if i < len(dates) else 0
@@ -94,9 +97,16 @@ def fetch_quotes(items: list[dict[str, Any]], alert_change_pct: float = 3.0, tim
             now = datetime.now(tz)
             trade_date = datetime.fromtimestamp(last_ts, tz).date() if last_ts else None
             end = ((meta.get("currentTradingPeriod") or {}).get("regular") or {}).get("end")
+            regular = ((meta.get("currentTradingPeriod") or {}).get("regular") or {})
+            regular_start = regular.get("start")
+            same_session = bool(trade_date and regular_start and
+                datetime.fromtimestamp(regular_start, tz).date() == trade_date)
             complete = bool(trade_date and (trade_date < now.date() or
-                            (trade_date == now.date() and end and datetime.now(timezone.utc).timestamp() >= end)))
-            volume_valid = bool(complete and avg_vol > 0 and last_vol > 0)
+                            (same_session and end and datetime.now(timezone.utc).timestamp() >= end)))
+            observed_ts = int(meta.get("regularMarketTime") or 0)
+            if not trade_date or not observed_ts or datetime.fromtimestamp(observed_ts, tz).date() != trade_date:
+                observed_ts = 0
+            volume_valid = bool(complete and len(prev_vols) == 10 and avg_vol > 0 and last_vol > 0)
             vol_ratio = last_vol / avg_vol if volume_valid else 0.0
 
             results.append(
@@ -115,9 +125,11 @@ def fetch_quotes(items: list[dict[str, Any]], alert_change_pct: float = 3.0, tim
                     trade_date=str(trade_date) if trade_date else "",
                     session_label="日线收盘" if complete else "日线未确认收盘",
                     volume_valid=volume_valid,
+                    observed_ts=observed_ts,
+                    return_5d_valid=len(closes) >= 6,
                 )
             )
-        except (urllib.error.URLError, TimeoutError, ValueError, KeyError, json.JSONDecodeError) as exc:
+        except (OSError, ValueError, TypeError, KeyError, IndexError, AttributeError, OverflowError) as exc:
             results.append(
                 QuoteSnapshot(
                     symbol=symbol,

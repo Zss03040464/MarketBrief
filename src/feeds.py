@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import hashlib
 from email.utils import parsedate_to_datetime
 import re
 import urllib.error
@@ -90,7 +91,7 @@ def match_tickers(text: str, watchlist: list[dict[str, Any]]) -> list[str]:
 
 def deduplicate_feeds(items: list[FeedItem]) -> list[FeedItem]:
     def norm(text):
-        return re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", text.lower())
+        return re.sub(r"[^a-z0-9+−.%\u4e00-\u9fff-]+", "", text.lower().replace("％","%"))
     out = []
     for item in sorted(items, key=lambda f: (f.importance, f.ts), reverse=True):
         title, body = norm(item.title), norm(item.summary)
@@ -111,7 +112,8 @@ def fetch_all_feeds(
     """Fetch Chinese live news from WallstreetCN + overseas headlines from Yahoo RSS."""
     collected: list[FeedItem] = []
     health = health if health is not None else {}
-    cutoff = int((datetime.now(timezone.utc) - timedelta(hours=48)).timestamp())
+    now_ts = int(datetime.now(timezone.utc).timestamp())
+    cutoff = now_ts - 48 * 3600
 
     # 1. WallstreetCN 3 channels (primary Chinese financial feed)
     for ch_id, ch_label in WSCN_CHANNELS:
@@ -131,7 +133,7 @@ def fetch_all_feeds(
                     continue
                 title = extract_clean_title(raw.get("title") or "", body)
                 ts = int(raw.get("display_time") or 0)
-                if ts < cutoff:
+                if ts < cutoff or ts > now_ts + 300:
                     continue
                 time_str = datetime.fromtimestamp(ts, tz=BJ_TZ).strftime("%m-%d %H:%M") if ts else "--:--"
                 imp = int(raw.get("score") or 1)
@@ -175,12 +177,12 @@ def fetch_all_feeds(
                 ts = int(published.timestamp()) if published.tzinfo else 0
             except (ValueError, TypeError, OverflowError):
                 ts = 0
-            if ts < cutoff:
+            if ts < cutoff or ts > now_ts + 300:
                 continue
             full_text = f"{title} {summary}"
             collected.append(
                 FeedItem(
-                    id=f"yf-{idx}",
+                    id="yf-"+hashlib.sha256((link or title).encode()).hexdigest()[:16],
                     source="Yahoo Finance",
                     channel_label="海外",
                     time_str=datetime.fromtimestamp(ts, tz=BJ_TZ).strftime("%m-%d %H:%M"),

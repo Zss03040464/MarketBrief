@@ -1,6 +1,8 @@
 import unittest
 from src.research import parse_movers, parse_calendar, event_groups, render_console, attach_discovery_symbols, merge_rank_cache, rank_index
 from src.feeds import FeedItem
+from src.editorial import timing_relation, annotate_quote, comparable_headlines
+from datetime import datetime, timezone
 
 class ResearchTests(unittest.TestCase):
     def test_movers_liquidity_and_timestamp(self):
@@ -32,7 +34,23 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(item.matched_symbols,["XYZ"])
         event=event_groups([item],[],research)[0]
         self.assertEqual(event["related"][0]["source"],"东方财富榜单快照")
-        self.assertEqual(event["score"],8)
+        self.assertEqual(event["score"],7)
+        self.assertEqual(event["related"][0]["movement_points"],1)
+
+    def test_market_timing_excludes_later_news(self):
+        news=int(datetime(2026,11,28,10,tzinfo=timezone.utc).timestamp())
+        row={"market":"US","date":"2026-11-27","change":8}
+        out=annotate_quote(row,news)
+        self.assertEqual(out["timing"],"after")
+        self.assertEqual(out["movement_points"],0)
+        close=int(datetime(2026,11,27,18,tzinfo=timezone.utc).timestamp())
+        self.assertEqual(annotate_quote(dict(row,observed_ts=close),close-60)["movement_points"],2)
+        self.assertEqual(annotate_quote(dict(row,observed_ts=close),close+60)["movement_points"],0)
+
+    def test_headline_direction_conflicts(self):
+        self.assertFalse(comparable_headlines("英伟达季度营收同比增长30%", "英伟达季度营收同比下降30%"))
+        self.assertFalse(comparable_headlines("股价上涨+3%", "股价上涨-3%"))
+        self.assertTrue(comparable_headlines("公司营收增长30%", "该公司营收增长30%"))
 
     def test_cache_is_not_fresh_evidence(self):
         old={"market":"US","rank":"涨幅","ok":True,"rows":[{"symbol":"XYZ"}],"fetched_at":"2026-11-27"}

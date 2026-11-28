@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+from dataclasses import asdict
 from pathlib import Path
 
 from src.briefing import build_briefing_outputs
@@ -48,10 +49,10 @@ def main() -> int:
     if any(not q.ok for q in benchmarks+quotes):
         health["行情缺失标的"] = "、".join(q.symbol for q in benchmarks+quotes if not q.ok)
     for rank in research["ranks"]:
-        health[f"东方财富/{rank['market']}/{rank['rank']}"] = "成功" if rank["ok"] else "获取失败 · 使用上次成功快照" if rank.get("cached") else "获取失败"
+        health[f"东方财富/{rank['market']}/{rank['rank']}"] = ("成功 · " + rank.get("endpoint","源站") + " · " + str(rank.get("fetched_at","")) if rank["ok"] else "获取失败 · 使用上次成功快照" if rank.get("cached") else "获取失败")
     for day in research["calendar"]:
         health[f"Nasdaq 财报/{day['date']}"] = "成功" if day["ok"] else "获取失败"
-    outputs["summary_json"].update(events=events, research=research, health=health)
+    outputs["summary_json"].update(events=events, research=research, health=health, benchmarks=[asdict(q) for q in benchmarks], quotes=[asdict(q) for q in quotes])
     (out_dir / "research.html").write_text(render_console(research, events, health, outputs["summary_json"]["generated_at"]),encoding="utf-8")
 
     md_path = out_dir / f"market_brief_{date_str}.md"

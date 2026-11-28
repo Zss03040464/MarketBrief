@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29 01:57:00",
+  "generated_at": "2026-11-29 02:52:12",
   "mode": "rule",
   "topics": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "topic": "财报与业绩",
-      "count": 3
+      "count": 2
     }
   ],
   "drafts": {
@@ -30,7 +30,34 @@
       "title": "挪威主权财富基金将再次投票反对马斯克万亿美元薪酬方案",
       "topic": "市场快讯",
       "summary": "挪威规模达2.2万亿美元的主权财富基金表示，在特斯拉公司下周（12月3日）召开的年度股东大会上，将投票反对隆·马斯克的2025年薪酬方案。该基金是全球最大的基金，其指出，需要提高总薪酬的透明度，并表示“董事会应确保所有福利都有明确的商业理由”。今年的投票是对马斯克2025年薪酬方案的非约束性表决，该方案被广泛认为是史上规模最大的企业高管薪酬方案，最终可能在未来十年内给马斯克带来价值高达1万亿美元的股票薪酬。（彭博）",
-      "score": 8,
+      "score": 6,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 3,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 2,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795861367,
       "symbols": [
         "TSLA"
@@ -39,12 +66,22 @@
         {
           "symbol": "TSLA",
           "name": "特斯拉",
+          "market": "US",
           "change": 5.22,
           "date": "2026-11-27",
+          "observed_ts": 1795802400,
           "source": "Yahoo Finance 日线",
           "ranks": [
             "成交额"
-          ]
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": 5.22,
+            "difference_pp": 0.0
+          },
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
         }
       ],
       "evidence": [
@@ -52,6 +89,7 @@
           "title": "挪威主权财富基金将再次投票反对马斯克万亿美元薪酬方案",
           "source": "华尔街见闻",
           "time": "11-28 18:22",
+          "ts": 1795861367,
           "url": "https://wallstreetcn.com/livenews/3207350"
         }
       ]
@@ -61,7 +99,34 @@
       "title": "马斯克：Grok Bot目标是让你搭建出一整套完整的公司体系",
       "topic": "市场快讯",
       "summary": "马斯克：在使用Grok Bots时，重要的是像人类公司一样创建具有专门角色的Bot。然后你可以让一个管理器Bot来监督和协调它们的工作。就像人类员工一样，如果你给单个Bot分配大量工作，它就会开始顾此失彼。Grok Bot的目标，是让你搭建出一整套完整的公司体系。",
-      "score": 8,
+      "score": 6,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 3,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 2,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795832925,
       "symbols": [
         "TSLA"
@@ -70,12 +135,22 @@
         {
           "symbol": "TSLA",
           "name": "特斯拉",
+          "market": "US",
           "change": 5.22,
           "date": "2026-11-27",
+          "observed_ts": 1795802400,
           "source": "Yahoo Finance 日线",
           "ranks": [
             "成交额"
-          ]
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": 5.22,
+            "difference_pp": 0.0
+          },
+          "timing": "after",
+          "timing_label": "同日资讯晚于行情快照",
+          "movement_points": 0
         }
       ],
       "evidence": [
@@ -83,272 +158,8 @@
           "title": "马斯克：Grok Bot目标是让你搭建出一整套完整的公司体系",
           "source": "华尔街见闻",
           "time": "11-28 10:28",
+          "ts": 1795832925,
           "url": "https://wallstreetcn.com/livenews/3207307"
-        }
-      ]
-    },
-    {
-      "id": "4f7993d2767d7c",
-      "title": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
-      "topic": "市场快讯",
-      "summary": "Elon Musk promises the grind is over, yet Tesla shares keep sliding while the valuation stays sky-high. Robotaxis, Megapacks and Optimus all promise growth, but one hurdle could decide whether 2027 delivers the payoff.",
-      "score": 5,
-      "ts": 1795887206,
-      "symbols": [
-        "TSLA"
-      ],
-      "related": [
-        {
-          "symbol": "TSLA",
-          "name": "特斯拉",
-          "change": 5.22,
-          "date": "2026-11-27",
-          "source": "Yahoo Finance 日线",
-          "ranks": [
-            "成交额"
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
-          "source": "Yahoo Finance",
-          "time": "11-29 01:33",
-          "url": "https://247wallst.com/investing/2026/11/28/tesla-stock-price-prediction-is-a-30-rally-possible-in-2027/?.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "id": "394353c91ccbfe",
-      "title": "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
-      "topic": "市场快讯",
-      "summary": "Broadcom's networking dominance and Intel's costly foundry pivot pull in opposite directions, and the numbers behind each make the choice sharper than it looks.",
-      "score": 5,
-      "ts": 1795887122,
-      "symbols": [
-        "AVGO"
-      ],
-      "related": [
-        {
-          "symbol": "AVGO",
-          "name": "博通",
-          "change": 3.82,
-          "date": "2026-11-27",
-          "source": "Yahoo Finance 日线",
-          "ranks": []
-        }
-      ],
-      "evidence": [
-        {
-          "title": "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
-          "source": "Yahoo Finance",
-          "time": "11-29 01:32",
-          "url": "https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "id": "96d259e2c47a95",
-      "title": "Does Retailer Deals Change The Bull Case For Meta (META)?",
-      "topic": "财报与业绩",
-      "summary": "JD Sports Fashion plc recently announced a partnership with Meta Platforms to plug its Muse AI shopping agent into JD’s UK ecommerce, letting users discover, compare and buy products directly through Muse’s personalised assistants. The roll",
-      "score": 5,
-      "ts": 1795885776,
-      "symbols": [
-        "AMZN",
-        "META"
-      ],
-      "related": [
-        {
-          "symbol": "AMZN",
-          "name": "亚马逊",
-          "change": 3.96,
-          "date": "2026-11-27",
-          "source": "Yahoo Finance 日线",
-          "ranks": []
-        },
-        {
-          "symbol": "META",
-          "name": "Meta",
-          "change": 3.13,
-          "date": "2026-11-27",
-          "source": "Yahoo Finance 日线",
-          "ranks": []
-        }
-      ],
-      "evidence": [
-        {
-          "title": "Does Retailer Deals Change The Bull Case For Meta (META)?",
-          "source": "Yahoo Finance",
-          "time": "11-29 01:09",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/does-retailer-deals-change-bull-170936205.html?.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "id": "3e9c39f263808c",
-      "title": "Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?",
-      "topic": "市场快讯",
-      "summary": "Key TakeawaysThe stock rose 12% in the past week as Amazon reportedly held talks to let the company’s Muse agent back into its store. A deal would show that Muse has grown too big for Amazon to keep out.",
-      "score": 5,
-      "ts": 1795885565,
-      "symbols": [
-        "AMZN",
-        "META"
-      ],
-      "related": [
-        {
-          "symbol": "AMZN",
-          "name": "亚马逊",
-          "change": 3.96,
-          "date": "2026-11-27",
-          "source": "Yahoo Finance 日线",
-          "ranks": []
-        },
-        {
-          "symbol": "META",
-          "name": "Meta",
-          "change": 3.13,
-          "date": "2026-11-27",
-          "source": "Yahoo Finance 日线",
-          "ranks": []
-        }
-      ],
-      "evidence": [
-        {
-          "title": "Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?",
-          "source": "Yahoo Finance",
-          "time": "11-29 01:06",
-          "url": "https://www.tikr.com/blog/meta-soars-12-in-a-week-as-talks-with-amazon-could-reopen-its-store-to-muse-time-to-buy?ref=yahoofinance&tlnk=yf-261128-mx523wcq&.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "id": "34d2e78efdca36",
-      "title": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
-      "topic": "AI算力与科技产品",
-      "summary": "Amazon's $220 billion AI spending plan looks less risky when you see the cloud business and the $578 billion backlog behind it.",
-      "score": 5,
-      "ts": 1795885502,
-      "symbols": [
-        "AMZN"
-      ],
-      "related": [
-        {
-          "symbol": "AMZN",
-          "name": "亚马逊",
-          "change": 3.96,
-          "date": "2026-11-27",
-          "source": "Yahoo Finance 日线",
-          "ranks": []
-        }
-      ],
-      "evidence": [
-        {
-          "title": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
-          "source": "Yahoo Finance",
-          "time": "11-29 01:05",
-          "url": "https://www.fool.com/investing/2026/11/28/tech-stock-sell-off-down-13-is-amazon-a-buy-now/?.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "id": "a1e7a178d1822e",
-      "title": "国家能源局主要负责人会见伊朗能源部部长",
-      "topic": "市场快讯",
-      "summary": "11月26日，中国国家能源局局长王宏志在青岛会见伊朗能源部部长阿巴斯·阿里阿巴迪，双方就电力、可再生能源、金砖机制等领域合作交换意见。",
-      "score": 5,
-      "ts": 1795864131,
-      "symbols": [
-        "9988.HK"
-      ],
-      "related": [
-        {
-          "symbol": "9988.HK",
-          "name": "阿里巴巴-W",
-          "change": 7.03,
-          "date": "2026-11-27",
-          "source": "Yahoo Finance 日线",
-          "ranks": [
-            "成交额"
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "国家能源局主要负责人会见伊朗能源部部长",
-          "source": "华尔街见闻",
-          "time": "11-28 19:08",
-          "url": "https://wallstreetcn.com/livenews/3207359"
-        }
-      ]
-    },
-    {
-      "id": "8278acc6eef697",
-      "title": "快手治理网络视听节目不良传播行为：累计处置违规视频65万余条",
-      "topic": "市场快讯",
-      "summary": "快手安全中心发布关于开展网络视听节目传播生态治理的公告。为进一步落实平台主体责任，维护健康网络视听节目传播生态，根据国家广播电视总局和北京市广播电视局的工作部署，快手开展网络视听节目传播生态治理专项工作，重点打击传播侵权盗版影视节目及违规有害内容等网络视听不良传播行为，累计处置违规视频65万余条，处置违规账号3900余个，维护良好的内容传播秩序。（快手黑板报）",
-      "score": 5,
-      "ts": 1795853404,
-      "symbols": [
-        "1024.HK"
-      ],
-      "related": [
-        {
-          "symbol": "1024.HK",
-          "name": "快手-W",
-          "change": 6.83,
-          "date": "2026-11-27",
-          "source": "Yahoo Finance 日线",
-          "ranks": []
-        }
-      ],
-      "evidence": [
-        {
-          "title": "快手治理网络视听节目不良传播行为：累计处置违规视频65万余条",
-          "source": "华尔街见闻",
-          "time": "11-28 16:10",
-          "url": "https://wallstreetcn.com/livenews/3207340"
-        }
-      ]
-    },
-    {
-      "id": "ccf59d51ff136c",
-      "title": "马斯克称谷歌有意从SpaceX租用更多算力",
-      "topic": "AI算力与科技产品",
-      "summary": "埃隆·马斯克周六在社交平台X上发帖称，Alphabet旗下谷歌公司有意从太空探索技术公司（SpaceX）租用更多计算能力，但他未提供更多细节。",
-      "score": 5,
-      "ts": 1795849828,
-      "symbols": [
-        "GOOGL",
-        "TSLA"
-      ],
-      "related": [
-        {
-          "symbol": "GOOGL",
-          "name": "谷歌",
-          "change": 0.68,
-          "date": "2026-11-27",
-          "source": "Yahoo Finance 日线",
-          "ranks": []
-        },
-        {
-          "symbol": "TSLA",
-          "name": "特斯拉",
-          "change": 5.22,
-          "date": "2026-11-27",
-          "source": "Yahoo Finance 日线",
-          "ranks": [
-            "成交额"
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "马斯克称谷歌有意从SpaceX租用更多算力",
-          "source": "华尔街见闻",
-          "time": "11-28 15:10",
-          "url": "https://wallstreetcn.com/livenews/3207332"
         }
       ]
     },
@@ -358,6 +169,33 @@
       "topic": "AI算力与科技产品",
       "summary": "据英国《金融时报》，得克萨斯州突然重启此前暂停的数据中心项目审批，超过1800个项目重新获得推进机会。随着民主党籍新州长吉娜·希诺霍萨（Gina Hinojosa）明年1月即将上任，且其已承诺收紧数据中心建设，开发商正争分夺秒，试图赶在新政府上台前拿到审批许可。今年8月，应时任州长格雷格·阿博特（Greg Abbott）办公室要求，得州暂停了新数据中心项目的审批。当时，涉及新增电力需求的申请规模达到474吉瓦。暂停措施此后进一步延长。如今，随着得州电力可靠性委员会（ERCOT）完成有关数据中心对当地社区影响的信息收集，阿博特办公室确认，项目审批可以重新推进。开发商正加快申请，希望赶在希诺霍萨明",
       "score": 4,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 3,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795844212,
       "symbols": [],
       "related": [],
@@ -366,6 +204,7 @@
           "title": "赶在民主党州长上任前，得州紧急“解冻”1800多个数据中心项目，开发商争分夺秒抢许可",
           "source": "华尔街见闻",
           "time": "11-28 13:36",
+          "ts": 1795844212,
           "url": "https://wallstreetcn.com/livenews/3207322"
         }
       ]
@@ -376,6 +215,33 @@
       "topic": "市场快讯",
       "summary": "闪迪收涨16%，创7月份以来最大单日涨幅。",
       "score": 4,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 3,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795802703,
       "symbols": [],
       "related": [],
@@ -384,7 +250,146 @@
           "title": "闪迪收涨16%，创7月份以来最大单日涨幅",
           "source": "华尔街见闻",
           "time": "11-28 02:05",
+          "ts": 1795802703,
           "url": "https://wallstreetcn.com/livenews/3207237"
+        }
+      ]
+    },
+    {
+      "id": "247e1098116c88",
+      "title": "Nvidia's $950 billion comeback hides a 2028 retirement test",
+      "topic": "市场快讯",
+      "summary": "Millions of retirement savers benefited from Nvidia’s rebound, but the next big test is still ahead.",
+      "score": 3,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 2,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "ts": 1795890780,
+      "symbols": [
+        "NVDA"
+      ],
+      "related": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US",
+          "change": 0.8,
+          "date": "2026-11-27",
+          "observed_ts": 1795802400,
+          "source": "Yahoo Finance 日线",
+          "ranks": [
+            "成交额"
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": 0.8,
+            "difference_pp": 0.0
+          },
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        }
+      ],
+      "evidence": [
+        {
+          "title": "Nvidia's $950 billion comeback hides a 2028 retirement test",
+          "source": "Yahoo Finance",
+          "time": "11-29 02:33",
+          "ts": 1795890780,
+          "url": "https://www.thestreet.com/investing/nvidias-950-billion-comeback-hides-a-2028-retirement-test?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "id": "40fef48ee2f07d",
+      "title": "Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance",
+      "topic": "市场快讯",
+      "summary": "Huang's reinstatement is great news for the chipmaker, but issues remain.",
+      "score": 3,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 2,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "ts": 1795890662,
+      "symbols": [
+        "NVDA"
+      ],
+      "related": [
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "market": "US",
+          "change": 0.8,
+          "date": "2026-11-27",
+          "observed_ts": 1795802400,
+          "source": "Yahoo Finance 日线",
+          "ranks": [
+            "成交额"
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": 0.8,
+            "difference_pp": 0.0
+          },
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        }
+      ],
+      "evidence": [
+        {
+          "title": "Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance",
+          "source": "Yahoo Finance",
+          "time": "11-29 02:31",
+          "ts": 1795890662,
+          "url": "https://www.fool.com/investing/2026/11/28/jensen-huang-s-return-as-ceo-doesn-t-fix-all-of-nvidia-s-problems-but-it-gives-it-a-fighting-chance/?.tsrc=rss"
         }
       ]
     },
@@ -394,6 +399,33 @@
       "topic": "AI算力与科技产品",
       "summary": "Jensen Huang’s return turned November 23 into a relief rally for the AI trade. The chipmaker he co-founded announced his reinstatement as chief executive, president, and director, reversing its leadership upheaval. Its shares finished 31.48",
       "score": 3,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 2,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795887227,
       "symbols": [
         "NVDA"
@@ -402,12 +434,22 @@
         {
           "symbol": "NVDA",
           "name": "英伟达",
+          "market": "US",
           "change": 0.8,
           "date": "2026-11-27",
+          "observed_ts": 1795802400,
           "source": "Yahoo Finance 日线",
           "ranks": [
             "成交额"
-          ]
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": 0.8,
+            "difference_pp": 0.0
+          },
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
         }
       ],
       "evidence": [
@@ -415,67 +457,521 @@
           "title": "Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal",
           "source": "Yahoo Finance",
           "time": "11-29 01:33",
+          "ts": 1795887227,
           "url": "https://finance.yahoo.com/technology/ai/articles/jensen-back-5-ai-stocks-173347195.html?.tsrc=rss"
         }
       ]
     },
     {
-      "id": "925fe78a435314",
-      "title": "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
-      "topic": "财报与业绩",
-      "summary": "Eli Lilly's 45.5% revenue jump and Pfizer's 9.3x forward P/E frame a sharp contrast, with valuation doing much of the talking.",
+      "id": "4f7993d2767d7c",
+      "title": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
+      "topic": "市场快讯",
+      "summary": "Elon Musk promises the grind is over, yet Tesla shares keep sliding while the valuation stays sky-high. Robotaxis, Megapacks and Optimus all promise growth, but one hurdle could decide whether 2027 delivers the payoff.",
       "score": 3,
-      "ts": 1795885322,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 2,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "ts": 1795887206,
       "symbols": [
-        "LLY"
+        "TSLA"
       ],
       "related": [
         {
-          "symbol": "LLY",
-          "name": "礼来",
-          "change": 0.01,
+          "symbol": "TSLA",
+          "name": "特斯拉",
+          "market": "US",
+          "change": 5.22,
           "date": "2026-11-27",
+          "observed_ts": 1795802400,
           "source": "Yahoo Finance 日线",
-          "ranks": []
+          "ranks": [
+            "成交额"
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": 5.22,
+            "difference_pp": 0.0
+          },
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
         }
       ],
       "evidence": [
         {
-          "title": "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
+          "title": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
           "source": "Yahoo Finance",
-          "time": "11-29 01:02",
-          "url": "https://www.fool.com/coverage/better-buy/2026/11/28/eli-lilly-vs-pfizer-which-healthcare-stock-is-a-better-buy-for-2027/?.tsrc=rss"
+          "time": "11-29 01:33",
+          "ts": 1795887206,
+          "url": "https://247wallst.com/investing/2026/11/28/tesla-stock-price-prediction-is-a-30-rally-possible-in-2027/?.tsrc=rss"
         }
       ]
     },
     {
-      "id": "6f06e00b5ac957",
-      "title": "What Nvidia Investors Should Watch During Jensen Huang's Senate Hearing",
+      "id": "394353c91ccbfe",
+      "title": "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
       "topic": "市场快讯",
-      "summary": "Jensen Huang's testimony is about export controls, not just one executive. Here is what an owner of the stock can listen for.",
+      "summary": "Broadcom's networking dominance and Intel's costly foundry pivot pull in opposite directions, and the numbers behind each make the choice sharper than it looks.",
       "score": 3,
-      "ts": 1795884906,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 2,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "ts": 1795887122,
       "symbols": [
-        "NVDA"
+        "AVGO"
       ],
       "related": [
         {
-          "symbol": "NVDA",
-          "name": "英伟达",
-          "change": 0.8,
+          "symbol": "AVGO",
+          "name": "博通",
+          "market": "US",
+          "change": 3.82,
           "date": "2026-11-27",
+          "observed_ts": 1795802401,
           "source": "Yahoo Finance 日线",
-          "ranks": [
-            "成交额"
-          ]
+          "ranks": [],
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
         }
       ],
       "evidence": [
         {
-          "title": "What Nvidia Investors Should Watch During Jensen Huang's Senate Hearing",
+          "title": "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
           "source": "Yahoo Finance",
-          "time": "11-29 00:55",
-          "url": "https://www.fool.com/investing/2026/11/28/what-nvidia-investors-should-watch-during-jensen-huang-s-senate-hearing/?.tsrc=rss"
+          "time": "11-29 01:32",
+          "ts": 1795887122,
+          "url": "https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "id": "96d259e2c47a95",
+      "title": "Does Retailer Deals Change The Bull Case For Meta (META)?",
+      "topic": "财报与业绩",
+      "summary": "JD Sports Fashion plc recently announced a partnership with Meta Platforms to plug its Muse AI shopping agent into JD’s UK ecommerce, letting users discover, compare and buy products directly through Muse’s personalised assistants. The roll",
+      "score": 3,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 2,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "ts": 1795885776,
+      "symbols": [
+        "AMZN",
+        "META"
+      ],
+      "related": [
+        {
+          "symbol": "AMZN",
+          "name": "亚马逊",
+          "market": "US",
+          "change": 3.96,
+          "date": "2026-11-27",
+          "observed_ts": 1795802401,
+          "source": "Yahoo Finance 日线",
+          "ranks": [],
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        },
+        {
+          "symbol": "META",
+          "name": "Meta",
+          "market": "US",
+          "change": 3.13,
+          "date": "2026-11-27",
+          "observed_ts": 1795802401,
+          "source": "Yahoo Finance 日线",
+          "ranks": [],
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        }
+      ],
+      "evidence": [
+        {
+          "title": "Does Retailer Deals Change The Bull Case For Meta (META)?",
+          "source": "Yahoo Finance",
+          "time": "11-29 01:09",
+          "ts": 1795885776,
+          "url": "https://finance.yahoo.com/markets/stocks/articles/does-retailer-deals-change-bull-170936205.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "id": "a1e7a178d1822e",
+      "title": "国家能源局主要负责人会见伊朗能源部部长",
+      "topic": "市场快讯",
+      "summary": "11月26日，中国国家能源局局长王宏志在青岛会见伊朗能源部部长阿巴斯·阿里阿巴迪，双方就电力、可再生能源、金砖机制等领域合作交换意见。",
+      "score": 3,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 2,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "ts": 1795864131,
+      "symbols": [
+        "9988.HK"
+      ],
+      "related": [
+        {
+          "symbol": "9988.HK",
+          "name": "阿里巴巴-W",
+          "market": "HK",
+          "change": 7.03,
+          "date": "2026-11-27",
+          "observed_ts": 1795766937,
+          "source": "Yahoo Finance 日线",
+          "ranks": [
+            "成交额"
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": 7.03,
+            "difference_pp": 0.0
+          },
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        }
+      ],
+      "evidence": [
+        {
+          "title": "国家能源局主要负责人会见伊朗能源部部长",
+          "source": "华尔街见闻",
+          "time": "11-28 19:08",
+          "ts": 1795864131,
+          "url": "https://wallstreetcn.com/livenews/3207359"
+        }
+      ]
+    },
+    {
+      "id": "8278acc6eef697",
+      "title": "快手治理网络视听节目不良传播行为：累计处置违规视频65万余条",
+      "topic": "市场快讯",
+      "summary": "快手安全中心发布关于开展网络视听节目传播生态治理的公告。为进一步落实平台主体责任，维护健康网络视听节目传播生态，根据国家广播电视总局和北京市广播电视局的工作部署，快手开展网络视听节目传播生态治理专项工作，重点打击传播侵权盗版影视节目及违规有害内容等网络视听不良传播行为，累计处置违规视频65万余条，处置违规账号3900余个，维护良好的内容传播秩序。（快手黑板报）",
+      "score": 3,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 2,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "ts": 1795853404,
+      "symbols": [
+        "1024.HK"
+      ],
+      "related": [
+        {
+          "symbol": "1024.HK",
+          "name": "快手-W",
+          "market": "HK",
+          "change": 6.83,
+          "date": "2026-11-27",
+          "observed_ts": 1795766936,
+          "source": "Yahoo Finance 日线",
+          "ranks": [],
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        }
+      ],
+      "evidence": [
+        {
+          "title": "快手治理网络视听节目不良传播行为：累计处置违规视频65万余条",
+          "source": "华尔街见闻",
+          "time": "11-28 16:10",
+          "ts": 1795853404,
+          "url": "https://wallstreetcn.com/livenews/3207340"
+        }
+      ]
+    },
+    {
+      "id": "ccf59d51ff136c",
+      "title": "马斯克称谷歌有意从SpaceX租用更多算力",
+      "topic": "AI算力与科技产品",
+      "summary": "埃隆·马斯克周六在社交平台X上发帖称，Alphabet旗下谷歌公司有意从太空探索技术公司（SpaceX）租用更多计算能力，但他未提供更多细节。",
+      "score": 3,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 2,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "ts": 1795849828,
+      "symbols": [
+        "GOOGL",
+        "TSLA"
+      ],
+      "related": [
+        {
+          "symbol": "GOOGL",
+          "name": "谷歌",
+          "market": "US",
+          "change": 0.68,
+          "date": "2026-11-27",
+          "observed_ts": 1795802401,
+          "source": "Yahoo Finance 日线",
+          "ranks": [],
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        },
+        {
+          "symbol": "TSLA",
+          "name": "特斯拉",
+          "market": "US",
+          "change": 5.22,
+          "date": "2026-11-27",
+          "observed_ts": 1795802400,
+          "source": "Yahoo Finance 日线",
+          "ranks": [
+            "成交额"
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": 5.22,
+            "difference_pp": 0.0
+          },
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        }
+      ],
+      "evidence": [
+        {
+          "title": "马斯克称谷歌有意从SpaceX租用更多算力",
+          "source": "华尔街见闻",
+          "time": "11-28 15:10",
+          "ts": 1795849828,
+          "url": "https://wallstreetcn.com/livenews/3207332"
+        }
+      ]
+    },
+    {
+      "id": "d8be33546a6903",
+      "title": "Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding",
+      "topic": "市场快讯",
+      "summary": "It’s better to beat low expectations than fall short of high ones.",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "ts": 1795890002,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding",
+          "source": "Yahoo Finance",
+          "time": "11-29 02:20",
+          "ts": 1795890002,
+          "url": "https://www.fool.com/investing/2026/11/28/disney-s-beat-expectations-home-depot-s-new-ceo-and-the-defense-company-behind-the-grounding/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "id": "924fd5c179abc6",
+      "title": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
+      "topic": "AI算力与科技产品",
+      "summary": "The sell-off has dragged down two leaders with years of growth still ahead.",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "ts": 1795890002,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
+          "source": "Yahoo Finance",
+          "time": "11-29 02:20",
+          "ts": 1795890002,
+          "url": "https://www.fool.com/investing/2026/11/28/2-stocks-to-buy-in-the-ai-chip-stock-sell-off-and-hold-for-5-years/?.tsrc=rss"
         }
       ]
     },
@@ -485,6 +981,33 @@
       "topic": "市场快讯",
       "summary": "Ignore the short-term noise and build your portfolio for the long term.",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795887302,
       "symbols": [],
       "related": [],
@@ -493,6 +1016,7 @@
           "title": "4 ETFs I'm Holding for the Next 20 Years -- Even If the Market Crashes",
           "source": "Yahoo Finance",
           "time": "11-29 01:35",
+          "ts": 1795887302,
           "url": "https://www.fool.com/investing/2026/11/28/4-etfs-holding-for-next-20-years-even-if-market-crashes/?.tsrc=rss"
         }
       ]
@@ -503,6 +1027,33 @@
       "topic": "市场快讯",
       "summary": "南非财政部27日发布声明，对国际信用评级机构标准普尔上调南非信用评级表示欢迎，认为此举反映南非财政状况持续改善及结构性改革取得进展。标普27日将南非长期外币主权信用评级从BB上调至BB+，长期本币主权信用评级从BB+上调至BBB-，短期本币评级从B上调至A-3，评级展望为稳定。标普还预计，南非2026年实际经济增长率为1.3%，2027年升至1.4%。（新华社）",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795874223,
       "symbols": [],
       "related": [],
@@ -511,6 +1062,7 @@
           "title": "南非欢迎标普上调其信用评级",
           "source": "华尔街见闻",
           "time": "11-28 21:57",
+          "ts": 1795874223,
           "url": "https://wallstreetcn.com/livenews/3207379"
         }
       ]
@@ -521,6 +1073,33 @@
       "topic": "市场快讯",
       "summary": "据上证报，11月28日，香港财经事务及库务局副局长陈浩濂在第八届粤港澳大湾区金融发展论坛上致辞时表示，在黄金与大宗商品领域，香港正进行全链条战略布局。香港正全速推进2028年内将黄金仓储容量拓展至超越2000吨的目标，并将于明年首季正式启用“香港黄金中央清算系统”。香港将于今年内公布以人民币计价、实物交收的黄金期货合约细节。（上证报）",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795873751,
       "symbols": [],
       "related": [],
@@ -529,6 +1108,7 @@
           "title": "香港：将于明年首季正式启用“香港黄金中央清算系统”",
           "source": "华尔街见闻",
           "time": "11-28 21:49",
+          "ts": 1795873751,
           "url": "https://wallstreetcn.com/livenews/3207378"
         }
       ]
@@ -539,6 +1119,33 @@
       "topic": "AI算力与科技产品",
       "summary": "Adobe Analytics：美国消费者在“黑色星期五”当天的线上消费达到创纪录的131亿美元，同比增长11.1%，高于Adobe最初预测的129亿美元（同比增长9.2%）。 黑色星期五的增长速度将超过网络星期一（预测：151亿美元，同比增长6.2%）。 昨日上午10点至下午2点的消费高峰时段，每分钟的在线消费额约为1400万美元。 折扣将在整个周末和网络星期一期间保持高位。 昨日电子产品折扣率达到峰值29%，其次是玩具28%、服装24%、电视24%、电脑23%。 昨日，美国零售网站的人工智能流量（以消费者点击链接衡量）同比增长100%。 昨日，个人护理产品的线上销售额（与2026年10月的",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795872856,
       "symbols": [],
       "related": [],
@@ -547,6 +1154,7 @@
           "title": "美国消费者“黑色星期五”线上消费达到创纪录的131亿美元",
           "source": "华尔街见闻",
           "time": "11-28 21:34",
+          "ts": 1795872856,
           "url": "https://wallstreetcn.com/livenews/3207377"
         }
       ]
@@ -557,6 +1165,33 @@
       "topic": "市场快讯",
       "summary": "日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%。涨价时间恰逢日本政府计划明年4月开始下调食品消费税税率。据共同社28日报道，计划涨价的企业包括明治控股有限公司。这家日本主要食品生产商计划上调34种奶酪、黄油和油脂产品价格，涨幅从大约3%至9%。另外，24款冰激凌的价格将上涨大约5%至12%。可果美公司计划提高409种产品的价格，包括番茄酱等酱料类，最大涨幅为13.1%。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795872672,
       "symbols": [],
       "related": [],
@@ -565,6 +1200,7 @@
           "title": "日本多家食品企业拟涨价 最高涨20%",
           "source": "华尔街见闻",
           "time": "11-28 21:31",
+          "ts": 1795872672,
           "url": "https://wallstreetcn.com/livenews/3207376"
         }
       ]
@@ -575,6 +1211,33 @@
       "topic": "资金回购与评级",
       "summary": "11月28日，香港财经事务及库务局副局长陈浩濂在第八届粤港澳大湾区金融发展论坛上致辞时表示，香港资本市场正是大湾区科创与先进制造业企业接轨国际资本、实现全球化布局的最佳跳板。2025年香港首次公开招股IPO的集资总额排名全球第一。2026年前10个月，已有共121只新股在港上市，IPO总额约4039亿港元，按年上升超过八成，排名全球第二、亚洲第一。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795871950,
       "symbols": [],
       "related": [],
@@ -583,6 +1246,7 @@
           "title": "香港：吸引更多大湾区龙头企业在港设立企业财资中心",
           "source": "华尔街见闻",
           "time": "11-28 21:19",
+          "ts": 1795871950,
           "url": "https://wallstreetcn.com/livenews/3207374"
         }
       ]
@@ -593,6 +1257,33 @@
       "topic": "市场快讯",
       "summary": "11月28日，澳门金管局行政管理委员会主席黄善文在第八届粤港澳大湾区金融发展论坛上致辞时表示，澳门金管局以债券市场和投资基金等新金融业态为切入点，致力培育特色金融业的发展。在债券市场方面，澳门实现了从无到有的跨越式增长。截至今年9月底，在澳门发行或挂牌上市的债券累计规模接近1.2万亿等值澳门元。（上证报）",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795870821,
       "symbols": [],
       "related": [],
@@ -601,6 +1292,7 @@
           "title": "澳门金管局：截至今年9月底，发行或挂牌上市债券累计近1.2万亿等值澳门元",
           "source": "华尔街见闻",
           "time": "11-28 21:00",
+          "ts": 1795870821,
           "url": "https://wallstreetcn.com/livenews/3207372"
         }
       ]
@@ -611,6 +1303,33 @@
       "topic": "市场快讯",
       "summary": "11月26日，中国国家能源局副局长汪剑波在青岛会见世界能源理事会董事会主席阿德南·阿敏，双方就加强中国与世界能源理事会合作等议题开展交流。 汪剑波介绍了中国能源发展和转型成效，表示中方愿与世界能源理事会保持常态化沟通对接，支持世界能源理事会持续完善自身机制建设、更好发挥多边平台作用。 阿德南·阿敏充分肯定中国能源转型成果，表示愿持续深化同中方的交流互鉴，积极支持中国推进绿色低碳转型。 中国国家能源局国际司负责同志参加会见。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795870407,
       "symbols": [],
       "related": [],
@@ -619,6 +1338,7 @@
           "title": "国家能源局负责人会见世界能源理事会董事会主席",
           "source": "华尔街见闻",
           "time": "11-28 20:53",
+          "ts": 1795870407,
           "url": "https://wallstreetcn.com/livenews/3207371"
         }
       ]
@@ -629,6 +1349,33 @@
       "topic": "市场快讯",
       "summary": "从农业农村部了解到，当前全国冬小麦播种进入扫尾阶段，冬前田间管理有序展开。受超强厄尔尼诺影响，今年冬季我国气温总体偏高、寒潮频次偏多，冷暖起伏大、阶段性低温雨雪冰冻风险突出，给粮食生产带来不利影响。目前，农业农村部已发布《应对超强厄尔尼诺强化农业防灾减灾技术意见》，指导各地抢抓冬前窗口期，提前研判、主动应对，千方百计培育冬前壮苗；分区域分类型推进冬春田管，落实落细高产栽培技术措施，全力夯实明年夏粮生产基础。（央视）",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795869908,
       "symbols": [],
       "related": [],
@@ -637,6 +1384,7 @@
           "title": "农业农村部：加强小麦冬春田管，全力夯实明年夏粮生产基础",
           "source": "华尔街见闻",
           "time": "11-28 20:45",
+          "ts": 1795869908,
           "url": "https://wallstreetcn.com/livenews/3207370"
         }
       ]
@@ -647,6 +1395,33 @@
       "topic": "资金回购与评级",
       "summary": "印度市场监管机构正在考虑建立一个专门的交易平台，旨在加强对即将进行首次公开募股（IPO）的公司股票的“灰市交易”的管控。印度证券交易委员会（SEBI）主席图欣·坎塔·潘迪（Tuhin Kanta Pandey）周六在一次会议上表示，该机构正在研究设立一个独立交易平台的提案，并即将发布一份征求意见稿。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795869499,
       "symbols": [],
       "related": [],
@@ -655,6 +1430,7 @@
           "title": "印度考虑设立一个针对IPO前股票的交易平台，以遏制“灰市交易”",
           "source": "华尔街见闻",
           "time": "11-28 20:38",
+          "ts": 1795869499,
           "url": "https://wallstreetcn.com/livenews/3207369"
         }
       ]
@@ -665,6 +1441,33 @@
       "topic": "市场快讯",
       "summary": "美国联邦监管机构周五关闭了总部位于印第安纳州的联合富达银行（United Fidelity Bank），此前监管机构认定该行可能已无法履行其债务义务。 美国联邦存款保险公司（FDIC）表示，第一公民银行（First Citizens）已同意承接联合富达银行的全部存款与资产。 联合富达银行的关闭是美国两年来（2024年4月共和国第一银行（Republic First Bank）被关闭以来）最大规模的银行倒闭事件，FDIC估计此举将使存款保险基金（Deposit Insurance Fund）耗资18.3亿美元。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795868950,
       "symbols": [],
       "related": [],
@@ -673,6 +1476,7 @@
           "title": "联合富达银行被关闭，成美国两年来最大规模银行倒闭事件",
           "source": "华尔街见闻",
           "time": "11-28 20:29",
+          "ts": 1795868950,
           "url": "https://wallstreetcn.com/livenews/3207368"
         }
       ]
@@ -683,6 +1487,33 @@
       "topic": "AI算力与科技产品",
       "summary": "苏州光通信产业基地二期启动活动11月28日在苏州工业园区举行。今年4月，总投资50亿元的苏州光通信产业基地项目落户苏州工业园区，目前已建成投用，今年将实现新增产值超150亿元。今天启动的基地二期，计划总投资150亿元，将进一步拓展产业承载空间，聚焦光通信、光传感、光计算等细分赛道，落地一批核心器件、芯片封装测试及终端设备等关键环节优质项目，达产后可实现年产值300亿元。同时，一批产业链、供应链企业也将在基地周边落地配套项目，实现集群发展。 (苏州日报)",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795868562,
       "symbols": [],
       "related": [],
@@ -691,6 +1522,7 @@
           "title": "苏州光通信产业基地二期启动，计划总投资150亿元",
           "source": "华尔街见闻",
           "time": "11-28 20:22",
+          "ts": 1795868562,
           "url": "https://wallstreetcn.com/livenews/3207367"
         }
       ]
@@ -701,6 +1533,33 @@
       "topic": "市场快讯",
       "summary": "一家国际法庭周六驳回了阿根廷提出的采取临时措施、叫停英国授权在福克兰群岛（Falkland Islands，阿方称“马岛”）附近进行石油钻探的请求。 国际海洋法法庭（International Tribunal for the Law of the Sea）作出的这一裁决，令布宜诺斯艾利斯方面旨在挑战这一争议领土周边经济活动的最新努力受挫。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795867719,
       "symbols": [],
       "related": [],
@@ -709,6 +1568,7 @@
           "title": "国际法庭驳回阿根廷关于叫停英国在马岛附近石油开采活动的请求",
           "source": "华尔街见闻",
           "time": "11-28 20:08",
+          "ts": 1795867719,
           "url": "https://wallstreetcn.com/livenews/3207366"
         }
       ]
@@ -719,6 +1579,33 @@
       "topic": "AI算力与科技产品",
       "summary": "记者11月28日从深交所科交中心获悉，在第二十八届中国国际高新技术成果交易会（简称“高交会”）期间，深交所科交中心携多项科技成果转化服务举措亮相，并发布了《行业潜在技术需求和应用场景清单》，进一步推动科技创新与产业需求精准对接。深交所科交中心发布的《行业潜在技术需求和应用场景清单》基于公开披露信息，利用人工智能技术挖掘行业潜在技术需求，覆盖人工智能软件与模型应用、生物技术与疫苗、氢能技术及装备等42个行业赛道，为高校院所科研团队、科技企业及成果转化机构提供应用场景和产学研合作参考，助力科研成果与产业需求有效衔接。 (上证报)",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795866626,
       "symbols": [],
       "related": [],
@@ -727,6 +1614,7 @@
           "title": "深交所科交中心发布《行业潜在技术需求和应用场景清单》",
           "source": "华尔街见闻",
           "time": "11-28 19:50",
+          "ts": 1795866626,
           "url": "https://wallstreetcn.com/livenews/3207365"
         }
       ]
@@ -737,6 +1625,33 @@
       "topic": "宏观利率与政策",
       "summary": "泰国总理阿努廷表示，泰国预计将在2027年底前完成与欧盟的自由贸易协定谈判。他还提到，近期与美国贸易谈判的顺利达成，促使其他合作伙伴也纷纷寻求与泰国建立贸易协定。阿努廷表示，如果这一目标得以实现，在欧洲的许多泰国企业将能够以更低的成本从泰国采购原材料。他补充说，这些企业目前面临着20%的进口关税。 据欧盟贸易委员马罗什·谢夫乔维奇（Maros Sefcovic）在社交平台X上发布的消息，此前他于周五会见了泰国商业部长苏帕吉·苏通潘），双方共同评估了谈判进展，并旨在“推动谈判进入最后冲刺阶段，以达成互利共赢的结果”。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795865808,
       "symbols": [],
       "related": [],
@@ -745,6 +1660,7 @@
           "title": "泰国总理称预计明年底前完成与欧盟自由贸易协定谈判",
           "source": "华尔街见闻",
           "time": "11-28 19:36",
+          "ts": 1795865808,
           "url": "https://wallstreetcn.com/livenews/3207364"
         }
       ]
@@ -755,6 +1671,33 @@
       "topic": "AI算力与科技产品",
       "summary": "小红书薯管家发布“关于开展网络视听传播生态治理公告”：随着短视频、网络直播、网络微短剧以及AIGC生成内容等网络视听形式的快速发展，平台注意到有少数用户借影视剧、短剧、短视频和AI动画等的热度做起了“歪生意”：有的打着“全集免费看”“未删减资源”的旗号传播盗版片源，有的搬运未经审核的剧集，有的用AI随意篡改经典作品和动画形象，还有的专挑低俗、猎奇的片段剪辑传播。这些行为侵害了创作者和版权方的权益，也让不少用户，尤其是青少年，接触到不良内容。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795864709,
       "symbols": [],
       "related": [],
@@ -763,6 +1706,7 @@
           "title": "小红书：有用户借短剧、AI动画热度做“歪生意”，已处置违规信息8万条",
           "source": "华尔街见闻",
           "time": "11-28 19:18",
+          "ts": 1795864709,
           "url": "https://wallstreetcn.com/livenews/3207362"
         }
       ]
@@ -773,6 +1717,33 @@
       "topic": "市场快讯",
       "summary": "据统计，下周（11月30日至12月4日），A股将有32家上市公司迎来限售股解禁。以最新价计算，32家上市公司解禁股对应市值合计约433.07亿元。从规模上看，8股解禁市值超过10亿元。中国铀业解禁市值达201.39亿元，居于第一；京仪装备、鑫宏业、深粮控股、中机认检分列第二至第五，解禁市值均在30亿元以上。从类型上看，除深粮控股为定向增发机构配售股份，其余4股均为首发限售股份。（证券时报）",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795864284,
       "symbols": [],
       "related": [],
@@ -781,6 +1752,7 @@
           "title": "下周A股解禁市值逾430亿元",
           "source": "华尔街见闻",
           "time": "11-28 19:11",
+          "ts": 1795864284,
           "url": "https://wallstreetcn.com/livenews/3207361"
         }
       ]
@@ -791,6 +1763,33 @@
       "topic": "市场快讯",
       "summary": "11月25日，中国国家能源局局长王宏志在青岛会见格鲁吉亚副总理兼经济和可持续发展部部长玛丽亚姆·克夫利维什维利，双方就电力、可再生能源等领域合作交换意见。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795864168,
       "symbols": [],
       "related": [],
@@ -799,6 +1798,7 @@
           "title": "国家能源局主要负责人会见格鲁吉亚副总理兼经济和可持续发展部部长",
           "source": "华尔街见闻",
           "time": "11-28 19:09",
+          "ts": 1795864168,
           "url": "https://wallstreetcn.com/livenews/3207360"
         }
       ]
@@ -809,6 +1809,33 @@
       "topic": "市场快讯",
       "summary": "当地时间28日，伊朗伊斯兰革命卫队航空航天部队推出三款新型无人机。其中一款用于防空任务，另外两款为自杀式无人机，专为近距离打击敌方目标而设计。 卫队称，该三款无人机能够满足地面战术部队在防空方面的多项需求，有效应对当前近距离作战中日益增长的微型无人机威胁。（央视）",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795863700,
       "symbols": [],
       "related": [],
@@ -817,6 +1844,7 @@
           "title": "伊朗伊斯兰革命卫队推出新型无人机",
           "source": "华尔街见闻",
           "time": "11-28 19:01",
+          "ts": 1795863700,
           "url": "https://wallstreetcn.com/livenews/3207358"
         }
       ]
@@ -827,6 +1855,33 @@
       "topic": "市场快讯",
       "summary": "据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。 事实上，当前厄尔尼诺已给我国气候带来一定影响。本月上旬，随着第32号台风“查帕卡”在西北太平洋洋面生成，今年台风生成数量创下21世纪以来最高纪录。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795863625,
       "symbols": [],
       "related": [],
@@ -835,6 +1890,7 @@
           "title": "有监测记录以来最强！超强厄尔尼诺影响正加强",
           "source": "华尔街见闻",
           "time": "11-28 19:00",
+          "ts": 1795863625,
           "url": "https://wallstreetcn.com/livenews/3207357"
         }
       ]
@@ -845,6 +1901,33 @@
       "topic": "市场快讯",
       "summary": "据伊朗塔斯尼姆通讯社28日报道，伊朗海军司令伊拉尼日前表示，伊朗“不久后”将开展多项军事行动，“最终目标”是将美国逐出整个西亚地区。（新华社）",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795861401,
       "symbols": [],
       "related": [],
@@ -853,6 +1936,7 @@
           "title": "伊朗海军司令：伊军事行动最终目标是将美国逐出西亚",
           "source": "华尔街见闻",
           "time": "11-28 18:23",
+          "ts": 1795861401,
           "url": "https://wallstreetcn.com/livenews/3207351"
         }
       ]
@@ -863,6 +1947,33 @@
       "topic": "财报与业绩",
       "summary": "小鹏集团董事长、CEO何小鹏表示，机器人作为小鹏的生态产品，交付后首年预计实现良好盈利。技术上IRON已实现全身运控与视听感知打通，触觉是主要攻关难点，压力、扭力等触觉能力有望今明两年取得突破，期待明年科技日展示新进展。产品设计已兼顾海外多语言、安全、隐私合规要求，将先在国内交付，再拓展海外市场。（证券时报）",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795850368,
       "symbols": [],
       "related": [],
@@ -871,6 +1982,7 @@
           "title": "何小鹏：机器人交付后首年预计实现良好盈利",
           "source": "华尔街见闻",
           "time": "11-28 15:19",
+          "ts": 1795850368,
           "url": "https://wallstreetcn.com/livenews/3207336"
         }
       ]
@@ -881,6 +1993,33 @@
       "topic": "市场快讯",
       "summary": "乘联分会崔东树发文称，2026年1-10月汽车生产2641万台，同比降4%，收入90589亿元增1.9%，成本80809亿元增3.2%，利润2867亿元降26%，销售利润率3.2%；其中10月的汽车生产305万台，同比降8%，销售收入10154亿元降3.3%，成本9128亿元降1.3%，利润191亿元降53%，销售利润率1.9%。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795841059,
       "symbols": [],
       "related": [],
@@ -889,6 +2028,7 @@
           "title": "崔东树：1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%",
           "source": "华尔街见闻",
           "time": "11-28 12:44",
+          "ts": 1795841059,
           "url": "https://wallstreetcn.com/livenews/3207318"
         }
       ]
@@ -899,6 +2039,33 @@
       "topic": "AI算力与科技产品",
       "summary": "27日，汽车行业智能制造标准体系建设指南（2026版）征求意见稿向行业正式公开。这将有力支撑我国汽车产业迈向新一代智能制造。新指南以汽车智能制造基础共性、关键技术、应用场景、新模式创新、细分行业适配五层架构为骨架，聚焦智能装备互联、工艺管理智能化、高质量数据集、工业大模型与具身智能、物流与供应链协同等重点方向。（央视新闻）",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795827581,
       "symbols": [],
       "related": [],
@@ -907,6 +2074,7 @@
           "title": "我国加快构建汽车行业智能制造标准体系",
           "source": "华尔街见闻",
           "time": "11-28 08:59",
+          "ts": 1795827581,
           "url": "https://wallstreetcn.com/livenews/3207297"
         }
       ]
@@ -917,6 +2085,33 @@
       "topic": "市场快讯",
       "summary": "以色列正直党领导人加迪·埃森科特11月27日发表声明，指责以色列看守政府总理内塔尼亚胡领导的利库德集团拖延组阁谈判，企图推动新一轮选举。埃森科特在声明中称，利库德集团在谈判中不愿妥协，并且在超过两周的时间里拒绝拿出具体方案。他表示，当前已到关键抉择时刻，但只要利库德愿意调整方向，对话的大门仍然敞开。（央视）",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795817854,
       "symbols": [],
       "related": [],
@@ -925,6 +2120,7 @@
           "title": "以色列正直党领导人指责总理内塔尼亚胡领导的利库德集团拖延组阁谈判，企图推动新一轮选举",
           "source": "华尔街见闻",
           "time": "11-28 06:17",
+          "ts": 1795817854,
           "url": "https://wallstreetcn.com/livenews/3207284"
         }
       ]
@@ -935,6 +2131,33 @@
       "topic": "市场快讯",
       "summary": "周五（11月27日）纽约尾盘，巴西雷亚尔兑美元涨1.96%，报5.5499雷亚尔，本周持续上扬、累计涨幅6.57%；日线图上，11月23日跌至6.0058雷亚尔——逼近2025年4月9日盘中最低位6.0962雷亚尔、2024年12月18日底部6.3156雷亚尔，随后持续反弹。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795817387,
       "symbols": [],
       "related": [],
@@ -943,6 +2166,7 @@
           "title": "巴西雷亚尔创2020年以来最大单周涨幅",
           "source": "华尔街见闻",
           "time": "11-28 06:09",
+          "ts": 1795817387,
           "url": "https://wallstreetcn.com/livenews/3207282"
         }
       ]
@@ -953,6 +2177,33 @@
       "topic": "市场快讯",
       "summary": "周五（11月27日）纽约尾盘，标普500股指期货最终涨1.71%，道指期货涨1.31%，纳斯达克100股指期货涨2.5%。 罗素2000股指期货涨1.45%。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795817012,
       "symbols": [],
       "related": [],
@@ -961,6 +2212,7 @@
           "title": "周五（11月27日）纽约尾盘，标普500股指期货最终涨1.71%，道指期货涨1.31%，纳斯达克100股指期货涨2.5%",
           "source": "华尔街见闻",
           "time": "11-28 06:03",
+          "ts": 1795817012,
           "url": "https://wallstreetcn.com/livenews/3207281"
         }
       ]
@@ -971,6 +2223,33 @@
       "topic": "市场快讯",
       "summary": "周五（11月27日）纽约尾盘，现货黄金涨2.43%，报3653.53美元/盎司，本周累计上涨3.25%，整体呈现出V形反转行情，11月25日美股早盘曾跌至3426.77美元。 COMEX黄金期货累涨3.87%，报3681.10美元/盎司。 现货白银涨5.32%，报43.7545美元/盎司，本周累涨6.30%，11月25日美股早盘曾跌至38.2115美元。 COMEX白银期货累涨5.84%，报43.985美元/盎司。 COMEX铜期货累涨0.71%，报5.6120美元/磅。 现货铂金涨3.25%，报1329.88美元/盎司，本周累涨2.1%；现货钯金涨2.33%，报894.01美元/盎司，本周累",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795816973,
       "symbols": [],
       "related": [],
@@ -979,6 +2258,7 @@
           "title": "国际金价周五涨超2.4%，本周现货白银涨6.3%",
           "source": "华尔街见闻",
           "time": "11-28 06:02",
+          "ts": 1795816973,
           "url": "https://wallstreetcn.com/livenews/3207280"
         }
       ]
@@ -989,6 +2269,33 @@
       "topic": "市场快讯",
       "summary": "伊朗革命卫队海军称，两艘油轮在霍尔木兹海峡附近“未经授权的航线”上触雷。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795816498,
       "symbols": [],
       "related": [],
@@ -997,6 +2304,7 @@
           "title": "伊朗革命卫队海军称，两艘油轮在霍尔木兹海峡附近“未经授权的航线”上触雷",
           "source": "华尔街见闻",
           "time": "11-28 05:54",
+          "ts": 1795816498,
           "url": "https://wallstreetcn.com/livenews/3207279"
         }
       ]
@@ -1007,6 +2315,33 @@
       "topic": "市场快讯",
       "summary": "明晟公司MSCI新兴市场股票指数涨2%，发展中国家外汇指数涨0.3%。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795815999,
       "symbols": [],
       "related": [],
@@ -1015,6 +2350,7 @@
           "title": "明晟公司MSCI新兴市场股票指数涨2%，发展中国家外汇指数涨0.3%",
           "source": "华尔街见闻",
           "time": "11-28 05:46",
+          "ts": 1795815999,
           "url": "https://wallstreetcn.com/livenews/3207278"
         }
       ]
@@ -1025,6 +2361,33 @@
       "topic": "市场快讯",
       "summary": "美国无线频谱公司Anterix正考虑大规模地出售手中900兆赫频谱，而正在拓展卫星直连终端业务的SpaceX，已经表明对这一频段感兴趣。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795815866,
       "symbols": [],
       "related": [],
@@ -1033,6 +2396,7 @@
           "title": "Anterix考虑大规模出售900MHz频谱，SpaceX已表达收购兴趣",
           "source": "华尔街见闻",
           "time": "11-28 05:44",
+          "ts": 1795815866,
           "url": "https://wallstreetcn.com/livenews/3207277"
         }
       ]
@@ -1043,6 +2407,33 @@
       "topic": "市场快讯",
       "summary": "富时A50期指连续夜盘收跌0.09%，报13051点。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795814113,
       "symbols": [],
       "related": [],
@@ -1051,6 +2442,7 @@
           "title": "富时A50期指连续夜盘收跌0.09%，报13051点",
           "source": "华尔街见闻",
           "time": "11-28 05:15",
+          "ts": 1795814113,
           "url": "https://wallstreetcn.com/livenews/3207274"
         }
       ]
@@ -1061,6 +2453,33 @@
       "topic": "市场快讯",
       "summary": "俄罗斯总统普京27日在新型核动力潜艇“彼尔姆”号入列升旗仪式上表示，该核潜艇将加入俄太平洋舰队并执行战斗值班任务。“彼尔姆”号入列升旗仪式当天在俄西北部阿尔汉格尔斯克州北德文斯克市举行。普京发表讲话称，“彼尔姆”号是俄海军过去6年间接收的第5艘“亚森-M”级核潜艇。他说，俄罗斯是世界上少数有能力建造此类先进核潜艇的国家之一，这类核潜艇属于具备全球战略意义的武器装备。（新华社）",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795813899,
       "symbols": [],
       "related": [],
@@ -1069,6 +2488,7 @@
           "title": "普京：俄新型核潜艇“彼尔姆”号将加入太平洋舰队",
           "source": "华尔街见闻",
           "time": "11-28 05:11",
+          "ts": 1795813899,
           "url": "https://wallstreetcn.com/livenews/3207272"
         }
       ]
@@ -1079,6 +2499,33 @@
       "topic": "市场快讯",
       "summary": "加拿大标普/TSX综合指数收涨1.2%，报34839.87点，本周累计上涨4.97%。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795813535,
       "symbols": [],
       "related": [],
@@ -1087,6 +2534,7 @@
           "title": "加拿大标普/TSX综合指数收涨1.2%，报34839.87点，本周累计上涨4.97%",
           "source": "华尔街见闻",
           "time": "11-28 05:05",
+          "ts": 1795813535,
           "url": "https://wallstreetcn.com/livenews/3207268"
         }
       ]
@@ -1097,6 +2545,33 @@
       "topic": "市场快讯",
       "summary": "美军中央司令部27日发布消息说，美军战机26日在阿曼湾对一艘“试图突破美海军封锁”的散装货船发动打击，使其丧失航行能力。 (新华社)",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795812642,
       "symbols": [],
       "related": [],
@@ -1105,6 +2580,7 @@
           "title": "美军称在阿曼湾击中一艘货船使其丧失航行能力",
           "source": "华尔街见闻",
           "time": "11-28 04:50",
+          "ts": 1795812642,
           "url": "https://wallstreetcn.com/livenews/3207267"
         }
       ]
@@ -1115,6 +2591,33 @@
       "topic": "AI算力与科技产品",
       "summary": "俄总统特别代表德米特里耶夫：德国和英国的能源系统实际上已被摧毁。 德国放弃了核能发电，从而实际上扼杀了其发展人工智能的潜力。 在英国，人均发电量比1970年还少。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795811379,
       "symbols": [],
       "related": [],
@@ -1123,6 +2626,7 @@
           "title": "俄总统特别代表德米特里耶夫：德国和英国的能源系统实际上已被摧毁",
           "source": "华尔街见闻",
           "time": "11-28 04:29",
+          "ts": 1795811379,
           "url": "https://wallstreetcn.com/livenews/3207265"
         }
       ]
@@ -1133,6 +2637,33 @@
       "topic": "市场快讯",
       "summary": "俄罗斯总统普京：我们将继续加强俄罗斯在世界海洋中的地位。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795811038,
       "symbols": [],
       "related": [],
@@ -1141,6 +2672,7 @@
           "title": "俄罗斯总统普京：我们将继续加强俄罗斯在世界海洋中的地位",
           "source": "华尔街见闻",
           "time": "11-28 04:23",
+          "ts": 1795811038,
           "url": "https://wallstreetcn.com/livenews/3207264"
         }
       ]
@@ -1151,6 +2683,33 @@
       "topic": "宏观利率与政策",
       "summary": "加拿大公布了一项援助其软木生产商的计划，该行业是受美国总统唐纳德·特朗普关税政策重创的多个行业之一。 加拿大联邦能源与自然资源部长蒂姆·霍奇森（Tim Hodgson）近日表示，虽然省级政府对资源行业负有主要责任，但“鉴于挑战的规模，我们认为采取协调一致的方法将对全国林业有所帮助”。该计划和资金规模构成了“联邦政府对林业有史以来最大的承诺”。他于周五在不列颠哥伦比亚省鲍威尔里弗（Powell River）宣布了这项国家林业战略的详情。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795810509,
       "symbols": [],
       "related": [],
@@ -1159,6 +2718,7 @@
           "title": "加拿大将向受关税重创的软木行业追加数十亿援助",
           "source": "华尔街见闻",
           "time": "11-28 04:15",
+          "ts": 1795810509,
           "url": "https://wallstreetcn.com/livenews/3207261"
         }
       ]
@@ -1169,6 +2729,33 @@
       "topic": "AI算力与科技产品",
       "summary": "人工智能（AI）交易遭遇动荡，加之利率上升刺激避险资产需求，美元势将创下两年来最长的月度连涨纪录。 周五（11月27日）纽约尾盘，ICE美元指数涨0.25%，报104.035点，亚太尾盘以来持续走高，本周累计上涨0.22%，11月份迄今累计上涨2.12%，11月2-10日大致持平，之后持续走高、23日纽约中午达到104.530点。 彭博美元指数涨0.08%，报1246.48点，本周累涨0.22%，11月份迄今累涨1.93%，有望连续第三个月走高，整体持续走高，交投区间为1216.91-1248.40点。 美元兑其他G10货币均上涨，包括日元和瑞郎。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795808614,
       "symbols": [],
       "related": [],
@@ -1177,6 +2764,7 @@
           "title": "AI股票遭抛售之际，彭博美元指数有望创2024年以来最长月度连涨纪录",
           "source": "华尔街见闻",
           "time": "11-28 03:43",
+          "ts": 1795808614,
           "url": "https://wallstreetcn.com/livenews/3207255"
         }
       ]
@@ -1187,6 +2775,33 @@
       "topic": "市场快讯",
       "summary": "WTI 1月原油期货收跌0.60美元，跌幅0.72%，报83.08美元/桶。 布伦特1月原油期货收跌1.13美元，跌幅1.17%，报95.44美元/桶。 NYMEX 1月天然气期货收报3.4910美元/百万英热单位。 NYMEX 12月汽油期货收报3.7145美元/加仑，NYMEX 12月取暖油期货收报2.4439美元/加仑。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795807852,
       "symbols": [],
       "related": [],
@@ -1195,6 +2810,7 @@
           "title": "WTI 1月原油期货收跌0.60美元，跌幅0.72%，报83.08美元/桶",
           "source": "华尔街见闻",
           "time": "11-28 03:30",
+          "ts": 1795807852,
           "url": "https://wallstreetcn.com/livenews/3207254"
         }
       ]
@@ -1205,6 +2821,33 @@
       "topic": "宏观利率与政策",
       "summary": "周五（11月27日）纽约尾盘，美国10年期基准国债收益率涨7.55个基点，报4.9296%，本周累计下跌1.42个基点，交投于4.9797%-4.7987%区间。 两年期美债收益率涨6.21个基点，报4.7036%，本周累涨5.68个基点，交投于4.5754%-4.7302%区间；30年期美债收益率累跌0.84个基点，报5.3213%。 02/10年期美债收益率利差累跌6.879个基点，报+22.385个基点，11月23-25日持续扩大跌幅。 10年期通胀保值国债（TIPS）收益率累跌0.5个基点，至2.7721%；两年期TIPS收益率累涨11.34个基点，至2.6538%；30年期TIPS收",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795806353,
       "symbols": [],
       "related": [],
@@ -1213,6 +2856,7 @@
           "title": "美国国债价格下跌，股市上涨削弱避险需求",
           "source": "华尔街见闻",
           "time": "11-28 03:05",
+          "ts": 1795806353,
           "url": "https://wallstreetcn.com/livenews/3207258"
         }
       ]
@@ -1223,6 +2867,33 @@
       "topic": "中概与港股动态",
       "summary": "恒生指数主连夜盘收涨0.47%，报22802点。 恒生科技指数主连夜盘收涨0.71%，报3673点。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795806038,
       "symbols": [],
       "related": [],
@@ -1231,6 +2902,7 @@
           "title": "恒生指数主连夜盘收涨0.47%，报22802点",
           "source": "华尔街见闻",
           "time": "11-28 03:00",
+          "ts": 1795806038,
           "url": "https://wallstreetcn.com/livenews/3207250"
         }
       ]
@@ -1241,6 +2913,33 @@
       "topic": "资金回购与评级",
       "summary": "周五（11月27日），新兴市场ETF收涨3.01%，纳斯达克100 ETF涨2.69%，黄金ETF涨2.12%，大豆基金涨2.08%，罗素2000指数ETF涨1.83%，标普500 ETF涨1.62%，农产品基金涨1.56%，道指ETF涨1.26%，巴克莱美国可转债ETF、美国房地产ETF、做多美元指数至多涨0.74%；日元做多收跌0.19%，欧元做多跌0.39%，美国布伦特油价基金跌0.79%，美国国债20+年ETF跌1.18%，恐慌指数做多跌7.93%。 2026年迄今，布油基金累涨108.09%，大豆基金涨21.32%，罗素2000指数ETF、地产ETF分别涨11.98%、11.85%，",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795804026,
       "symbols": [],
       "related": [],
@@ -1249,6 +2948,7 @@
           "title": "新兴市场ETF收涨3%，与纳指ETF、黄金ETF领跑美股大类资产类ETF",
           "source": "华尔街见闻",
           "time": "11-28 02:27",
+          "ts": 1795804026,
           "url": "https://wallstreetcn.com/livenews/3207244"
         }
       ]
@@ -1259,6 +2959,33 @@
       "topic": "AI算力与科技产品",
       "summary": "周五（11月27日），美股行业ETF全线上涨，半导体ETF收涨4.17%，全球科技股指数ETF涨2.88%，科技行业ETF涨2.8%，网络股指数ETF涨2.51%。 2026年迄今，能源业ETF累计上涨40.67%，生物科技指数ETF涨30.24%，半导体ETF涨22.19%，网络股指数ETF跌4.6%表现最差。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795803416,
       "symbols": [],
       "related": [],
@@ -1267,6 +2994,7 @@
           "title": "周五（11月27日），美股行业ETF全线上涨，半导体ETF收涨4.17%，全球科技股指数ETF涨2.88%，科技行业ETF涨2.8%…",
           "source": "华尔街见闻",
           "time": "11-28 02:16",
+          "ts": 1795803416,
           "url": "https://wallstreetcn.com/livenews/3207240"
         }
       ]
@@ -1277,6 +3005,33 @@
       "topic": "市场快讯",
       "summary": "委内瑞拉代总统Rodriguez：预计年底石油产量130万桶/日。 将针对巴拿马撤销签证要求。",
       "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
       "ts": 1795802952,
       "symbols": [],
       "related": [],
@@ -1285,6 +3040,7 @@
           "title": "委内瑞拉代总统Rodriguez：预计年底石油产量130万桶/日",
           "source": "华尔街见闻",
           "time": "11-28 02:09",
+          "ts": 1795802952,
           "url": "https://wallstreetcn.com/livenews/3207238"
         }
       ]
@@ -1308,7 +3064,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "POM",
@@ -1319,7 +3076,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "MNDR",
@@ -1330,7 +3088,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "AEHL",
@@ -1341,7 +3100,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "KIDZ",
@@ -1352,7 +3112,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "AMOD",
@@ -1363,7 +3124,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "DOGZ",
@@ -1374,7 +3136,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "PDC",
@@ -1385,7 +3148,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "RETO",
@@ -1396,7 +3160,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "UFG",
@@ -1407,10 +3172,12 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           }
         ],
-        "fetched_at": "2026-11-29 01:56:57"
+        "fetched_at": "2026-11-29 02:52:09",
+        "endpoint": "push2.eastmoney.com"
       },
       {
         "market": "US",
@@ -1428,7 +3195,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "SNDQ",
@@ -1439,7 +3207,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "COHQ",
@@ -1450,7 +3219,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "AXTQ",
@@ -1461,7 +3231,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "ANTY",
@@ -1472,7 +3243,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "ANS",
@@ -1483,7 +3255,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "ANDD",
@@ -1494,7 +3267,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "ANTZ",
@@ -1505,7 +3279,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "GDXD",
@@ -1516,7 +3291,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "NIVF",
@@ -1527,10 +3303,12 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           }
         ],
-        "fetched_at": "2026-11-29 01:56:57"
+        "fetched_at": "2026-11-29 02:52:09",
+        "endpoint": "push2.eastmoney.com"
       },
       {
         "market": "US",
@@ -1548,7 +3326,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "NVDA",
@@ -1559,7 +3338,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "QQQ",
@@ -1570,7 +3350,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "MU",
@@ -1581,7 +3362,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "ANT",
@@ -1592,7 +3374,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "TSLA",
@@ -1603,7 +3386,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "SOXL",
@@ -1614,7 +3398,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "AMD",
@@ -1625,7 +3410,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "AAPL",
@@ -1636,7 +3422,8 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           },
           {
             "symbol": "SNDK",
@@ -1647,10 +3434,12 @@
             "currency": "USD",
             "time": "2026-11-27 13:00 EST",
             "date": "2026-11-27",
-            "market": "US"
+            "market": "US",
+            "observed_ts": 1795802400
           }
         ],
-        "fetched_at": "2026-11-29 01:56:57"
+        "fetched_at": "2026-11-29 02:52:09",
+        "endpoint": "push2.eastmoney.com"
       },
       {
         "market": "HK",
@@ -1668,7 +3457,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "2670.HK",
@@ -1679,7 +3469,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "2570.HK",
@@ -1690,7 +3481,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "1956.HK",
@@ -1701,7 +3493,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "9630.HK",
@@ -1712,7 +3505,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766938
           },
           {
             "symbol": "1705.HK",
@@ -1723,7 +3517,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "0136.HK",
@@ -1734,7 +3529,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766936
           },
           {
             "symbol": "9903.HK",
@@ -1745,7 +3541,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766938
           },
           {
             "symbol": "1191.HK",
@@ -1756,7 +3553,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "1377.HK",
@@ -1767,10 +3565,12 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           }
         ],
-        "fetched_at": "2026-11-29 01:56:57"
+        "fetched_at": "2026-11-29 02:52:09",
+        "endpoint": "push2.eastmoney.com"
       },
       {
         "market": "HK",
@@ -1788,7 +3588,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "2723.HK",
@@ -1799,7 +3600,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "9900.HK",
@@ -1810,7 +3612,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "0113.HK",
@@ -1821,7 +3624,8 @@
             "currency": "HKD",
             "time": "2026-11-27 15:59 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766350
           },
           {
             "symbol": "2272.HK",
@@ -1832,7 +3636,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "2206.HK",
@@ -1843,7 +3648,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "0341.HK",
@@ -1854,7 +3660,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766936
           },
           {
             "symbol": "1626.HK",
@@ -1865,10 +3672,12 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           }
         ],
-        "fetched_at": "2026-11-29 01:56:57"
+        "fetched_at": "2026-11-29 02:52:09",
+        "endpoint": "push2.eastmoney.com"
       },
       {
         "market": "HK",
@@ -1886,7 +3695,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766936
           },
           {
             "symbol": "0700.HK",
@@ -1897,7 +3707,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766936
           },
           {
             "symbol": "9988.HK",
@@ -1908,7 +3719,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766938
           },
           {
             "symbol": "1347.HK",
@@ -1919,7 +3731,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "2513.HK",
@@ -1930,7 +3743,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "1810.HK",
@@ -1941,7 +3755,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "1088.HK",
@@ -1952,7 +3767,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766936
           },
           {
             "symbol": "3690.HK",
@@ -1963,7 +3779,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "6869.HK",
@@ -1974,7 +3791,8 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           },
           {
             "symbol": "3308.HK",
@@ -1985,10 +3803,12 @@
             "currency": "HKD",
             "time": "2026-11-27 16:08 HKT",
             "date": "2026-11-27",
-            "market": "HK"
+            "market": "HK",
+            "observed_ts": 1795766937
           }
         ],
-        "fetched_at": "2026-11-29 01:56:57"
+        "fetched_at": "2026-11-29 02:52:09",
+        "endpoint": "push2.eastmoney.com"
       }
     ],
     "calendar": [
@@ -2924,16 +4744,1100 @@
     "华尔街见闻/宏观": "成功 · 20 条有效样本",
     "Yahoo Finance RSS": "成功 · 10 条有效样本",
     "Yahoo Finance 行情": "30/30 成功",
-    "东方财富/US/涨幅": "成功",
-    "东方财富/US/跌幅": "成功",
-    "东方财富/US/成交额": "成功",
-    "东方财富/HK/涨幅": "成功",
-    "东方财富/HK/跌幅": "成功",
-    "东方财富/HK/成交额": "成功",
+    "东方财富/US/涨幅": "成功 · push2.eastmoney.com · 2026-11-29 02:52:09",
+    "东方财富/US/跌幅": "成功 · push2.eastmoney.com · 2026-11-29 02:52:09",
+    "东方财富/US/成交额": "成功 · push2.eastmoney.com · 2026-11-29 02:52:09",
+    "东方财富/HK/涨幅": "成功 · push2.eastmoney.com · 2026-11-29 02:52:09",
+    "东方财富/HK/跌幅": "成功 · push2.eastmoney.com · 2026-11-29 02:52:09",
+    "东方财富/HK/成交额": "成功 · push2.eastmoney.com · 2026-11-29 02:52:09",
     "Nasdaq 财报/2026-11-30": "成功",
     "Nasdaq 财报/2026-12-01": "成功",
     "Nasdaq 财报/2026-12-02": "成功",
     "Nasdaq 财报/2026-12-03": "成功",
     "Nasdaq 财报/2026-12-04": "成功"
-  }
+  },
+  "benchmarks": [
+    {
+      "symbol": "QQQ",
+      "name": "纳指100 ETF",
+      "market": "US",
+      "sector": "指数",
+      "currency": "USD",
+      "last_price": 650.99,
+      "change_pct": 2.69,
+      "return_5d": 0.92,
+      "vol_ratio": 0.54,
+      "sparkline_15d": [
+        656.1,
+        679.35,
+        674.76,
+        690.38,
+        688.17,
+        679.89,
+        661.75,
+        656.95,
+        659.51,
+        645.04,
+        608.45,
+        651.03,
+        638.1,
+        633.93,
+        650.99
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802400,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "SPY",
+      "name": "标普500 ETF",
+      "market": "US",
+      "sector": "指数",
+      "currency": "USD",
+      "last_price": 728.32,
+      "change_pct": 1.62,
+      "return_5d": 1.74,
+      "vol_ratio": 0.56,
+      "sparkline_15d": [
+        735.29,
+        752.69,
+        749.92,
+        759.81,
+        757.12,
+        754.37,
+        739.95,
+        732.44,
+        730.2,
+        715.87,
+        689.81,
+        722.29,
+        718.78,
+        716.7,
+        728.32
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802400,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "2800.HK",
+      "name": "盈富基金",
+      "market": "HK",
+      "sector": "指数",
+      "currency": "HKD",
+      "last_price": 22.84,
+      "change_pct": 1.96,
+      "return_5d": 1.33,
+      "vol_ratio": 0.72,
+      "sparkline_15d": [
+        24.58,
+        24.66,
+        24.4,
+        24.1,
+        23.72,
+        23.86,
+        23.66,
+        23.42,
+        22.94,
+        22.54,
+        22.5,
+        22.34,
+        22.12,
+        22.4,
+        22.84
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "3033.HK",
+      "name": "恒生科技 ETF",
+      "market": "HK",
+      "sector": "指数",
+      "currency": "HKD",
+      "last_price": 3.56,
+      "change_pct": 6.26,
+      "return_5d": 3.66,
+      "vol_ratio": 1.15,
+      "sparkline_15d": [
+        3.96,
+        4.0,
+        3.94,
+        3.85,
+        3.73,
+        3.72,
+        3.68,
+        3.66,
+        3.57,
+        3.44,
+        3.44,
+        3.39,
+        3.31,
+        3.35,
+        3.56
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    }
+  ],
+  "quotes": [
+    {
+      "symbol": "NVDA",
+      "name": "英伟达",
+      "market": "US",
+      "sector": "AI算力",
+      "currency": "USD",
+      "last_price": 150.49,
+      "change_pct": 0.8,
+      "return_5d": 3.09,
+      "vol_ratio": 0.4,
+      "sparkline_15d": [
+        186.64,
+        178.67,
+        168.89,
+        173.73,
+        166.19,
+        162.85,
+        156.14,
+        155.46,
+        150.96,
+        145.98,
+        125.53,
+        165.05,
+        155.38,
+        149.3,
+        150.49
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802400,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "AAPL",
+      "name": "苹果",
+      "market": "US",
+      "sector": "消费电子",
+      "currency": "USD",
+      "last_price": 358.54,
+      "change_pct": 0.83,
+      "return_5d": 2.67,
+      "vol_ratio": 0.48,
+      "sparkline_15d": [
+        342.37,
+        350.69,
+        348.51,
+        355.63,
+        354.88,
+        356.27,
+        352.78,
+        351.91,
+        352.45,
+        349.21,
+        342.56,
+        349.08,
+        354.07,
+        355.58,
+        358.54
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802401,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "TSLA",
+      "name": "特斯拉",
+      "market": "US",
+      "sector": "智能驾驶",
+      "currency": "USD",
+      "last_price": 400.0,
+      "change_pct": 5.22,
+      "return_5d": 6.83,
+      "vol_ratio": 0.82,
+      "sparkline_15d": [
+        358.22,
+        378.05,
+        379.78,
+        390.84,
+        397.45,
+        390.22,
+        379.74,
+        380.11,
+        383.72,
+        374.41,
+        345.82,
+        385.46,
+        384.68,
+        380.14,
+        400.0
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802400,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "MSFT",
+      "name": "微软",
+      "market": "US",
+      "sector": "云计算AI",
+      "currency": "USD",
+      "last_price": 492.85,
+      "change_pct": 0.6,
+      "return_5d": -1.09,
+      "vol_ratio": 0.44,
+      "sparkline_15d": [
+        530.61,
+        545.18,
+        533.16,
+        521.13,
+        523.0,
+        523.88,
+        517.99,
+        506.24,
+        508.29,
+        498.3,
+        484.52,
+        492.5,
+        496.13,
+        489.93,
+        492.85
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802401,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "META",
+      "name": "Meta",
+      "market": "US",
+      "sector": "数字广告",
+      "currency": "USD",
+      "last_price": 628.96,
+      "change_pct": 3.13,
+      "return_5d": 5.49,
+      "vol_ratio": 0.74,
+      "sparkline_15d": [
+        610.15,
+        641.37,
+        641.39,
+        628.77,
+        623.61,
+        641.69,
+        626.41,
+        618.87,
+        616.38,
+        596.22,
+        560.84,
+        597.6,
+        589.82,
+        609.89,
+        628.96
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802401,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "AMZN",
+      "name": "亚马逊",
+      "market": "US",
+      "sector": "电商与云",
+      "currency": "USD",
+      "last_price": 254.12,
+      "change_pct": 3.96,
+      "return_5d": -1.26,
+      "vol_ratio": 0.58,
+      "sparkline_15d": [
+        259.3,
+        266.93,
+        270.87,
+        266.17,
+        267.44,
+        266.66,
+        257.75,
+        257.89,
+        267.74,
+        257.37,
+        246.82,
+        255.39,
+        252.29,
+        244.43,
+        254.12
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802401,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "谷歌",
+      "market": "US",
+      "sector": "搜索与AI",
+      "currency": "USD",
+      "last_price": 274.96,
+      "change_pct": 0.68,
+      "return_5d": 0.84,
+      "vol_ratio": 0.58,
+      "sparkline_15d": [
+        284.78,
+        288.15,
+        287.38,
+        293.45,
+        298.7,
+        295.77,
+        283.72,
+        280.2,
+        282.44,
+        272.66,
+        265.29,
+        282.1,
+        279.05,
+        273.1,
+        274.96
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802401,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "market": "US",
+      "sector": "AI算力",
+      "currency": "USD",
+      "last_price": 424.54,
+      "change_pct": 4.56,
+      "return_5d": -13.22,
+      "vol_ratio": 0.44,
+      "sparkline_15d": [
+        449.04,
+        508.58,
+        515.21,
+        552.9,
+        585.3,
+        534.06,
+        504.28,
+        503.41,
+        530.14,
+        489.19,
+        424.39,
+        453.46,
+        413.27,
+        406.03,
+        424.54
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802401,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "0700.HK",
+      "name": "腾讯控股",
+      "market": "HK",
+      "sector": "互联网",
+      "currency": "HKD",
+      "last_price": 352.0,
+      "change_pct": 3.23,
+      "return_5d": 2.33,
+      "vol_ratio": 1.07,
+      "sparkline_15d": [
+        418.4,
+        417.8,
+        409.6,
+        398.8,
+        386.6,
+        390.4,
+        376.0,
+        372.8,
+        348.4,
+        344.0,
+        344.0,
+        341.6,
+        337.4,
+        341.0,
+        352.0
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "9988.HK",
+      "name": "阿里巴巴-W",
+      "market": "HK",
+      "sector": "电商与云",
+      "currency": "HKD",
+      "last_price": 88.3,
+      "change_pct": 7.03,
+      "return_5d": 5.94,
+      "vol_ratio": 0.98,
+      "sparkline_15d": [
+        104.6,
+        101.6,
+        100.6,
+        93.8,
+        90.55,
+        90.15,
+        85.45,
+        85.25,
+        80.55,
+        83.35,
+        83.05,
+        82.2,
+        81.2,
+        82.5,
+        88.3
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766937,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "3690.HK",
+      "name": "美团-W",
+      "market": "HK",
+      "sector": "本地生活",
+      "currency": "HKD",
+      "last_price": 67.85,
+      "change_pct": 8.21,
+      "return_5d": 2.03,
+      "vol_ratio": 1.33,
+      "sparkline_15d": [
+        75.15,
+        75.5,
+        72.85,
+        72.1,
+        69.8,
+        71.55,
+        70.5,
+        70.15,
+        67.55,
+        66.5,
+        66.4,
+        64.2,
+        61.45,
+        62.7,
+        67.85
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "1810.HK",
+      "name": "小米集团-W",
+      "market": "HK",
+      "sector": "消费电子",
+      "currency": "HKD",
+      "last_price": 27.8,
+      "change_pct": 4.51,
+      "return_5d": 0.58,
+      "vol_ratio": 1.21,
+      "sparkline_15d": [
+        30.1,
+        30.6,
+        30.1,
+        29.98,
+        28.86,
+        29.08,
+        29.7,
+        29.66,
+        28.52,
+        27.64,
+        27.52,
+        26.5,
+        26.56,
+        26.6,
+        27.8
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "9888.HK",
+      "name": "百度集团-SW",
+      "market": "HK",
+      "sector": "搜索与AI",
+      "currency": "HKD",
+      "last_price": 62.65,
+      "change_pct": 4.77,
+      "return_5d": -2.19,
+      "vol_ratio": 1.62,
+      "sparkline_15d": [
+        78.5,
+        79.7,
+        78.6,
+        76.8,
+        74.2,
+        75.25,
+        70.9,
+        70.2,
+        66.75,
+        64.05,
+        63.55,
+        62.4,
+        60.7,
+        59.8,
+        62.65
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "1211.HK",
+      "name": "比亚迪股份",
+      "market": "HK",
+      "sector": "新能源车",
+      "currency": "HKD",
+      "last_price": 59.0,
+      "change_pct": 3.69,
+      "return_5d": -5.37,
+      "vol_ratio": 1.97,
+      "sparkline_15d": [
+        72.45,
+        71.95,
+        69.2,
+        67.55,
+        65.0,
+        65.1,
+        64.15,
+        64.05,
+        63.2,
+        62.35,
+        61.2,
+        60.3,
+        57.95,
+        56.9,
+        59.0
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "AVGO",
+      "name": "博通",
+      "market": "US",
+      "sector": "半导体",
+      "currency": "USD",
+      "last_price": 312.34,
+      "change_pct": 3.82,
+      "return_5d": -9.9,
+      "vol_ratio": 0.49,
+      "sparkline_15d": [
+        293.69,
+        319.48,
+        331.98,
+        345.22,
+        364.36,
+        347.01,
+        333.4,
+        341.6,
+        354.05,
+        346.65,
+        304.41,
+        313.55,
+        301.08,
+        300.86,
+        312.34
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802401,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "MU",
+      "name": "美光科技",
+      "market": "US",
+      "sector": "存储",
+      "currency": "USD",
+      "last_price": 646.95,
+      "change_pct": 7.6,
+      "return_5d": -6.3,
+      "vol_ratio": 0.71,
+      "sparkline_15d": [
+        690.0,
+        733.15,
+        725.11,
+        811.3,
+        798.44,
+        778.31,
+        719.02,
+        712.42,
+        705.27,
+        690.44,
+        594.51,
+        707.7,
+        629.79,
+        601.25,
+        646.95
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802401,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "JPM",
+      "name": "摩根大通",
+      "market": "US",
+      "sector": "金融",
+      "currency": "USD",
+      "last_price": 322.96,
+      "change_pct": 1.96,
+      "return_5d": 0.86,
+      "vol_ratio": 0.48,
+      "sparkline_15d": [
+        334.49,
+        342.08,
+        342.07,
+        343.39,
+        342.82,
+        346.19,
+        338.21,
+        329.96,
+        324.11,
+        320.22,
+        310.53,
+        316.66,
+        317.1,
+        316.74,
+        322.96
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802436,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "LLY",
+      "name": "礼来",
+      "market": "US",
+      "sector": "医药",
+      "currency": "USD",
+      "last_price": 1392.38,
+      "change_pct": 0.01,
+      "return_5d": 3.05,
+      "vol_ratio": 0.61,
+      "sparkline_15d": [
+        1354.0,
+        1411.95,
+        1432.29,
+        1437.29,
+        1427.28,
+        1443.5,
+        1431.67,
+        1415.55,
+        1382.75,
+        1351.12,
+        1347.11,
+        1364.6,
+        1407.59,
+        1392.22,
+        1392.38
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802519,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "XOM",
+      "name": "埃克森美孚",
+      "market": "US",
+      "sector": "能源",
+      "currency": "USD",
+      "last_price": 160.18,
+      "change_pct": 1.33,
+      "return_5d": 0.79,
+      "vol_ratio": 0.58,
+      "sparkline_15d": [
+        165.87,
+        164.73,
+        164.47,
+        166.71,
+        169.78,
+        170.59,
+        166.87,
+        167.21,
+        160.58,
+        158.93,
+        159.99,
+        156.9,
+        158.23,
+        158.08,
+        160.18
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795802579,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "1024.HK",
+      "name": "快手-W",
+      "market": "HK",
+      "sector": "互联网",
+      "currency": "HKD",
+      "last_price": 20.96,
+      "change_pct": 6.83,
+      "return_5d": 2.64,
+      "vol_ratio": 0.89,
+      "sparkline_15d": [
+        28.82,
+        28.98,
+        28.66,
+        27.14,
+        25.92,
+        25.3,
+        24.24,
+        24.04,
+        23.04,
+        20.42,
+        20.1,
+        19.73,
+        19.52,
+        19.62,
+        20.96
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "9618.HK",
+      "name": "京东集团-SW",
+      "market": "HK",
+      "sector": "电商",
+      "currency": "HKD",
+      "last_price": 106.2,
+      "change_pct": 5.36,
+      "return_5d": 8.42,
+      "vol_ratio": 1.24,
+      "sparkline_15d": [
+        112.3,
+        112.1,
+        111.1,
+        107.7,
+        107.0,
+        108.1,
+        105.2,
+        97.65,
+        98.6,
+        97.95,
+        97.55,
+        97.05,
+        100.3,
+        100.8,
+        106.2
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "1299.HK",
+      "name": "友邦保险",
+      "market": "HK",
+      "sector": "金融",
+      "currency": "HKD",
+      "last_price": 75.05,
+      "change_pct": 1.42,
+      "return_5d": 1.15,
+      "vol_ratio": 0.67,
+      "sparkline_15d": [
+        78.55,
+        79.35,
+        78.9,
+        79.25,
+        77.75,
+        78.3,
+        77.35,
+        76.85,
+        75.55,
+        74.2,
+        74.0,
+        74.0,
+        73.4,
+        74.0,
+        75.05
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "1398.HK",
+      "name": "工商银行",
+      "market": "HK",
+      "sector": "金融",
+      "currency": "HKD",
+      "last_price": 7.62,
+      "change_pct": -2.74,
+      "return_5d": -3.3,
+      "vol_ratio": 1.53,
+      "sparkline_15d": [
+        7.99,
+        7.99,
+        7.89,
+        7.84,
+        7.92,
+        8.09,
+        8.01,
+        7.93,
+        7.86,
+        7.89,
+        7.77,
+        7.68,
+        7.66,
+        7.84,
+        7.62
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "0883.HK",
+      "name": "中国海洋石油",
+      "market": "HK",
+      "sector": "能源",
+      "currency": "HKD",
+      "last_price": 21.42,
+      "change_pct": 0.47,
+      "return_5d": -1.29,
+      "vol_ratio": 0.82,
+      "sparkline_15d": [
+        23.36,
+        22.76,
+        22.72,
+        22.84,
+        22.84,
+        23.12,
+        22.62,
+        22.28,
+        22.12,
+        21.7,
+        21.28,
+        20.86,
+        20.64,
+        21.32,
+        21.42
+      ],
+      "is_notable": false,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "1801.HK",
+      "name": "信达生物",
+      "market": "HK",
+      "sector": "医药",
+      "currency": "HKD",
+      "last_price": 87.45,
+      "change_pct": 6.19,
+      "return_5d": 9.18,
+      "vol_ratio": 1.09,
+      "sparkline_15d": [
+        86.45,
+        88.3,
+        86.8,
+        87.1,
+        84.75,
+        83.9,
+        85.8,
+        83.5,
+        85.45,
+        80.1,
+        81.5,
+        81.1,
+        81.6,
+        82.35,
+        87.45
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    },
+    {
+      "symbol": "0981.HK",
+      "name": "中芯国际",
+      "market": "HK",
+      "sector": "半导体",
+      "currency": "HKD",
+      "last_price": 53.4,
+      "change_pct": 16.39,
+      "return_5d": 8.71,
+      "vol_ratio": 2.27,
+      "sparkline_15d": [
+        46.04,
+        47.24,
+        49.0,
+        48.74,
+        48.52,
+        46.08,
+        49.2,
+        49.2,
+        50.5,
+        49.12,
+        48.74,
+        49.0,
+        45.3,
+        45.88,
+        53.4
+      ],
+      "is_notable": true,
+      "ok": true,
+      "error": "",
+      "trade_date": "2026-11-27",
+      "session_label": "日线收盘",
+      "volume_valid": true,
+      "observed_ts": 1795766936,
+      "return_5d_valid": true
+    }
+  ]
 }

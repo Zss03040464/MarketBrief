@@ -15,7 +15,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "POM",
@@ -26,7 +27,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "MNDR",
@@ -37,7 +39,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "AEHL",
@@ -48,7 +51,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "KIDZ",
@@ -59,7 +63,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "AMOD",
@@ -70,7 +75,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "DOGZ",
@@ -81,7 +87,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "PDC",
@@ -92,7 +99,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "RETO",
@@ -103,7 +111,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "UFG",
@@ -114,10 +123,12 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       }
     ],
-    "fetched_at": "2026-11-29 01:56:57"
+    "fetched_at": "2026-11-29 02:52:09",
+    "endpoint": "push2.eastmoney.com"
   },
   "US/跌幅": {
     "market": "US",
@@ -135,7 +146,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "SNDQ",
@@ -146,7 +158,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "COHQ",
@@ -157,7 +170,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "AXTQ",
@@ -168,7 +182,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "ANTY",
@@ -179,7 +194,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "ANS",
@@ -190,7 +206,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "ANDD",
@@ -201,7 +218,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "ANTZ",
@@ -212,7 +230,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "GDXD",
@@ -223,7 +242,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "NIVF",
@@ -234,10 +254,12 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       }
     ],
-    "fetched_at": "2026-11-29 01:56:57"
+    "fetched_at": "2026-11-29 02:52:09",
+    "endpoint": "push2.eastmoney.com"
   },
   "US/成交额": {
     "market": "US",
@@ -255,7 +277,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "NVDA",
@@ -266,7 +289,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "QQQ",
@@ -277,7 +301,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "MU",
@@ -288,7 +313,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "ANT",
@@ -299,7 +325,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "TSLA",
@@ -310,7 +337,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "SOXL",
@@ -321,7 +349,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "AMD",
@@ -332,7 +361,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "AAPL",
@@ -343,7 +373,8 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       },
       {
         "symbol": "SNDK",
@@ -354,10 +385,12 @@
         "currency": "USD",
         "time": "2026-11-27 13:00 EST",
         "date": "2026-11-27",
-        "market": "US"
+        "market": "US",
+        "observed_ts": 1795802400
       }
     ],
-    "fetched_at": "2026-11-29 01:56:57"
+    "fetched_at": "2026-11-29 02:52:09",
+    "endpoint": "push2.eastmoney.com"
   },
   "HK/涨幅": {
     "market": "HK",
@@ -375,7 +408,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "2670.HK",
@@ -386,7 +420,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "2570.HK",
@@ -397,7 +432,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "1956.HK",
@@ -408,7 +444,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "9630.HK",
@@ -419,7 +456,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766938
       },
       {
         "symbol": "1705.HK",
@@ -430,7 +468,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "0136.HK",
@@ -441,7 +480,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766936
       },
       {
         "symbol": "9903.HK",
@@ -452,7 +492,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766938
       },
       {
         "symbol": "1191.HK",
@@ -463,7 +504,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "1377.HK",
@@ -474,10 +516,12 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       }
     ],
-    "fetched_at": "2026-11-29 01:56:57"
+    "fetched_at": "2026-11-29 02:52:09",
+    "endpoint": "push2.eastmoney.com"
   },
   "HK/跌幅": {
     "market": "HK",
@@ -495,7 +539,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "2723.HK",
@@ -506,7 +551,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "9900.HK",
@@ -517,7 +563,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "0113.HK",
@@ -528,7 +575,8 @@
         "currency": "HKD",
         "time": "2026-11-27 15:59 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766350
       },
       {
         "symbol": "2272.HK",
@@ -539,7 +587,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "2206.HK",
@@ -550,7 +599,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "0341.HK",
@@ -561,7 +611,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766936
       },
       {
         "symbol": "1626.HK",
@@ -572,10 +623,12 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       }
     ],
-    "fetched_at": "2026-11-29 01:56:57"
+    "fetched_at": "2026-11-29 02:52:09",
+    "endpoint": "push2.eastmoney.com"
   },
   "HK/成交额": {
     "market": "HK",
@@ -593,7 +646,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766936
       },
       {
         "symbol": "0700.HK",
@@ -604,7 +658,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766936
       },
       {
         "symbol": "9988.HK",
@@ -615,7 +670,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766938
       },
       {
         "symbol": "1347.HK",
@@ -626,7 +682,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "2513.HK",
@@ -637,7 +694,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "1810.HK",
@@ -648,7 +706,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "1088.HK",
@@ -659,7 +718,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766936
       },
       {
         "symbol": "3690.HK",
@@ -670,7 +730,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "6869.HK",
@@ -681,7 +742,8 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       },
       {
         "symbol": "3308.HK",
@@ -692,9 +754,11 @@
         "currency": "HKD",
         "time": "2026-11-27 16:08 HKT",
         "date": "2026-11-27",
-        "market": "HK"
+        "market": "HK",
+        "observed_ts": 1795766937
       }
     ],
-    "fetched_at": "2026-11-29 01:56:57"
+    "fetched_at": "2026-11-29 02:52:09",
+    "endpoint": "push2.eastmoney.com"
   }
 }

@@ -197,12 +197,12 @@ def build_briefing_outputs(
         f"- 生成时间（北京时间）：{now_str} | 模式：{mode}",
         "",
         "## 一、大盘基准概览",
-        "| 市场 | 代码 | 名称 | 最新价 | 日涨跌 | 近5日 |",
-        "| :--- | :--- | :--- | :--- | :--- | :--- |",
+        "| 市场 | 代码 | 名称 | 最新价 | 日涨跌 | 近5日 | 数据日期 |",
+        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
     ]
     for b in benchmarks:
         if b.ok:
-            md_lines.append(f"| {b.market} | {b.symbol} | {b.name} | {b.last_price} {b.currency} | {b.change_pct:+.2f}% | {b.return_5d:+.2f}% |")
+            md_lines.append(f"| {b.market} | {b.symbol} | {b.name} | {b.last_price} {b.currency} | {b.change_pct:+.2f}% | {format(b.return_5d, '+.2f')+'%' if b.return_5d_valid else '—'} | {b.trade_date or '未核验'} |")
 
     md_lines.extend(["", "## 二、近48小时资讯主题"])
     for c in clusters:
@@ -222,7 +222,7 @@ def build_briefing_outputs(
     for q in sorted([x for x in quotes if x.ok], key=lambda x: abs(x.change_pct), reverse=True):
         md_lines.append(
             f"| {q.market} | {q.name}({q.symbol}) | {q.sector} | {q.last_price} {q.currency} | "
-            f"{q.change_pct:+.2f}% | {q.return_5d:+.2f}% | " + (f"{q.vol_ratio:.2f}x" if q.volume_valid else "—") + f" | {q.trade_date or '未核验'} {q.session_label} |"
+            f"{q.change_pct:+.2f}% | {format(q.return_5d, '+.2f')+'%' if q.return_5d_valid else '—'} | " + (f"{q.vol_ratio:.2f}x" if q.volume_valid else "—") + f" | {q.trade_date or '未核验'} {q.session_label} |"
         )
 
     md_lines.extend(
@@ -237,6 +237,8 @@ def build_briefing_outputs(
         md_lines += ["", "## 五、运营选题（规则评分，非投资评级）"]
         for e in events[:10]:
             md_lines.append(f"- {e['score']}/9 · {e['title']}")
+            for q in e["related"]:
+                md_lines.append(f"  - 行情参考：{q['symbol']} {q['change']:+.2f}% · {q['date']} · {q.get('timing_label','时间待核验')}（不代表因果）")
             for evidence in e["evidence"]:
                 md_lines.append(f"  - {evidence['source']} · {evidence['time']} · {evidence['url'] or '原文缺失'}")
     markdown_text = "\n".join(md_lines) + "\n"
@@ -311,9 +313,9 @@ def _render_logilens_workbench(
     if events is not None:
         event_cards = []
         for e in events[:5]:
-            rel = "；".join(f"{q['name']} {q['change']:+.2f}%（{q['date']} · {q['source']}）" for q in e["related"]) or "暂无匹配行情"
+            rel = "；".join(f"{q['name']} {q['change']:+.2f}%（{q['date']} · {q['source']} · {q.get('timing_label','时间待核验')}）" for q in e["related"]) or "暂无匹配行情"
             ev = e["evidence"][0]
-            event_cards.append(f'<article class="topic-card"><div class="topic-head"><h3>{html.escape(e["title"])}</h3><small>{e["score"]}/9 · {len(e["evidence"])} 条证据</small></div><p>{html.escape(e["summary"])}</p><p>关联行情（非因果）：{html.escape(rel)}</p><p>{html.escape(ev["source"])} · {html.escape(ev["time"])} 北京时间 · <a href="./research.html#events">查看选题与来源</a></p></article>')
+            event_cards.append(f'<article class="topic-card"><div class="topic-head"><h3>{html.escape(e["title"])}</h3><small>{e["score"]}/9 · {len(e["evidence"])} 条证据</small></div><p>{html.escape(e["summary"])}</p><p>关联行情（非因果）：{html.escape(rel)}</p><p>{html.escape(ev["source"])} · {html.escape(ev["time"])} 北京时间 · <a href="./research.html?event={html.escape(e["id"])}#events">查看选题与来源</a></p></article>')
     cluster_cards = []
     for c in clusters:
         chips = "".join(
@@ -348,7 +350,7 @@ def _render_logilens_workbench(
             f'<tr class="quote-row" data-market="{html.escape(q.market)}" data-symbol="{html.escape(q.symbol)}" onclick="selectSymbol(\'{html.escape(q.symbol)}\')">'
             f'<td><div class="q-name">{flag}{html.escape(q.name)}</div><div class="q-sub">{html.escape(q.symbol)} · {html.escape(q.sector)}</div></td>'
             f'<td class="num">{q.last_price}<div class="q-sub">{html.escape(q.currency)} · {html.escape(q.trade_date or "日期未知")}<br>{html.escape(q.session_label)}</div></td>'
-            f'<td class="num {cls}"><strong>{q.change_pct:+.2f}%</strong><div class="q-sub">5日 {q.return_5d:+.1f}%</div></td>'
+            f'<td class="num {cls}"><strong>{q.change_pct:+.2f}%</strong><div class="q-sub">5日 {format(q.return_5d, "+.1f")+"%" if q.return_5d_valid else "—"}</div></td>'
             f'<td>{spark}<small>量比 {format(q.vol_ratio, ".2f") if q.volume_valid else "—"}</small></td>'
             f'</tr>'
         )
