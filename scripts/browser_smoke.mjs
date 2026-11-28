@@ -61,6 +61,21 @@ assert.ok(await ev('Array.from(document.querySelectorAll(".event-card")).filter(
 
 await ev('document.querySelector("[data-tab=calendar]").click()');
 assert.equal(await ev('document.querySelectorAll("#panel-calendar article").length'),5);
+await ev('document.querySelector("[data-tab=sectors]").click()');
+assert.equal(await ev('document.querySelectorAll("#panel-sectors table").length'),2);
+assert.equal(await ev('document.querySelectorAll("#panel-sectors table:first-of-type tbody tr").length'),16);
+await ev('document.querySelector("[data-tab=disclosures]").click()');
+const disclosureTotal=await ev('document.querySelectorAll(".disclosure-card").length');
+assert.ok(disclosureTotal>0);
+assert.equal(await ev('document.querySelectorAll(".disclosure-card:not([hidden])").length'),Math.min(30,disclosureTotal));
+if(disclosureTotal>30){await ev('document.querySelector("#disclosure-more").click()');assert.equal(await ev('document.querySelectorAll(".disclosure-card:not([hidden])").length'),Math.min(60,disclosureTotal));}
+await ev('document.querySelector("#disclosure-watch").click()');
+assert.ok(await ev('Array.from(document.querySelectorAll(".disclosure-card:not([hidden])")).every(c=>c.dataset.watch==="1")'));
+await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:2,mobile:true});
+assert.ok(await ev('document.documentElement.scrollWidth<=window.innerWidth+2'));
+await ev('document.querySelector("[data-tab=sectors]").click()');
+assert.ok(await ev('document.documentElement.scrollWidth<=window.innerWidth+2'));
+await send('Emulation.clearDeviceMetricsOverride');
 await ev('document.querySelector("[data-tab=health]").click()');
 assert.ok(await ev('document.querySelector("#panel-health").textContent.includes("东方财富")'));
 await go('/history/');
@@ -69,5 +84,5 @@ const historyLink=await ev('document.querySelector("a[href^=day_]").getAttribute
 await go('/history/'+historyLink);
 assert.ok(await ev('document.body.textContent.includes("历史快照")&&document.body.textContent.includes("基准与关注池")'));
 assert.deepEqual(errors,[]);
-console.log('PASS: homepage link, 6 rank cards, symbol search, event import, persistent multi-draft, exact event deep link, score filters, Markdown export, 5 calendar cards, health, readable archive, zero JS exceptions');
+console.log('PASS: homepage link, 6 rank cards, symbol search, event import, persistent multi-draft, exact event deep link, score filters, Markdown export, 5 calendar cards, health, readable archive, sectors, disclosures filters, mobile width, zero JS exceptions');
 }finally{if(ws)ws.close();chrome.kill();server.close();await sleep(500);await rm(profile,{recursive:true,force:true}).catch(()=>{});}

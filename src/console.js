@@ -1,7 +1,7 @@
 const $=id=>document.getElementById(id);
 const key='marketbrief-editor-v2',oldKey='marketbrief-editor-v1';
 const ids=['title','body','source','facts','quotes','language'];
-const tabs=['discovery','events','calendar','editor','health'];
+const tabs=['discovery','sectors','disclosures','events','calendar','editor','health'];
 function show(k,update=true){
   if(!tabs.includes(k))k='discovery';
   document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!=='panel-'+k);
@@ -33,6 +33,21 @@ document.querySelectorAll('.symbol-find').forEach(b=>b.onclick=()=>{
   exactEvent='';exactSymbol=b.dataset.symbol;$('event-search').value=exactSymbol;$('event-min').value='0';filterEvents();show('events');
 });
 filterEvents();
+let disclosureLimit=30;
+function filterDisclosures(){
+  const q=$('disclosure-search').value.trim().toLowerCase(), kind=$('disclosure-kind').value, watch=$('disclosure-watch').checked;
+  let total=0,visible=0;
+  document.querySelectorAll('.disclosure-card').forEach(c=>{
+    const match=(!q||c.dataset.search.includes(q))&&(!kind||c.dataset.kind===kind)&&(!watch||c.dataset.watch==='1');
+    if(match)total++;
+    c.hidden=!match||total>disclosureLimit;
+    if(!c.hidden)visible++;
+  });
+  $('disclosure-count').textContent='显示 '+visible+' / '+total+' 条'+(total?'':' · 暂无匹配');
+  $('disclosure-more').hidden=total<=visible;
+}
+['disclosure-search','disclosure-kind','disclosure-watch'].forEach(id=>$(id).addEventListener('input',()=>{disclosureLimit=30;filterDisclosures();}));
+$('disclosure-more').onclick=()=>{disclosureLimit+=30;filterDisclosures();};filterDisclosures();
 
 const empty=()=>({title:'',body:'',source:'',facts:false,quotes:false,language:false});
 let state={active:'',drafts:{}};
@@ -92,6 +107,6 @@ document.querySelectorAll('.event-pick').forEach(b=>b.onclick=()=>{
   const evidence=Array.from(card.querySelectorAll('.source-evidence li')).map(x=>x.textContent+' '+(x.querySelector('a')?.href||''));
   const market=card.querySelector('.market-evidence')?.innerText||'';
   state.active=id;
-  restore({...empty(),title:b.dataset.eventTitle,body:b.dataset.eventSummary,source:[...evidence,'',market].join(nl)});
+  restore({...empty(),title:b.dataset.eventTitle,body:b.dataset.eventSummary,source:[...evidence,'',market,'',b.dataset.eventChecks||''].join(nl)});
   save();show('editor');
 });

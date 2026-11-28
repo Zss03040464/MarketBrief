@@ -69,3 +69,15 @@ def comparable_headlines(a, b):
     x, y = direction_facts(a), direction_facts(b)
     # Refuse to merge contradictory or missing direction clues in nonidentical headlines.
     return x == y
+
+def editorial_angle(items):
+    title=" ".join(x.title for x in items).lower()
+    if any(x.source=="港交所披露易" for x in items):
+        return {"format":"公告解读","angle":"核对公告正文及证券，再提取已披露事实。","checks":"原始PDF；披露日期；是否修订或补充。"}
+    if re.search(r"财报|业绩|营收|盈利|earnings|revenue|eps",title):
+        return {"format":"业绩解读","angle":"比较实际业绩、市场预期与指引，区分同比和环比。","checks":"报告期；币种；GAAP或非GAAP；预期来源。"}
+    if re.search(r"利率|通胀|美联储|非农|fed|inflation",title):
+        return {"format":"宏观解读","angle":"梳理数据或政策变化，区分事实与市场预期。","checks":"官方数据；前值与修正值；事件时间。"}
+    if re.search(r"回购|分红|股息|buyback|dividend",title):
+        return {"format":"公司动态","angle":"核对授权、实际执行金额和时间。","checks":"授权与执行金额；股份数；适用期间。"}
+    return {"format":"资讯快讯","angle":"写清主体、事件、时间及已知事实，再补充背景。","checks":"原文及发布时间；行情口径；避免因果推断。"}

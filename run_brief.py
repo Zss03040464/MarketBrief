@@ -7,6 +7,8 @@ import json
 from dataclasses import asdict
 from pathlib import Path
 
+from src.disclosures import fetch_disclosures, disclosure_feeds
+from src.sectors import sector_items, sector_context
 from src.briefing import build_briefing_outputs
 from src.feeds import fetch_all_feeds
 from src.quotes import fetch_quotes
@@ -33,6 +35,13 @@ def main() -> int:
     health = {}
     feeds = fetch_all_feeds(config["watchlist"], config.get("topic_keywords", {}), health=health)
     research = fetch_research()
+    sectors = fetch_quotes(sector_items(), alert_change_pct=alert_pct)
+    research['sectors'] = sector_context(sectors, quotes, benchmarks)
+    research['disclosures'] = fetch_disclosures(config['watchlist'])
+    feeds.extend(disclosure_feeds(research['disclosures']))
+    health['美股行业ETF'] = f'{sum(q.ok for q in sectors)}/{len(sectors)} 成功'
+    d=research['disclosures']
+    health['港交所披露易'] = f'成功 · {len(d["rows"])} 条有效样本' + (' · 样本不完整' if d['limited'] else '') if d['ok'] else '获取失败 · '+d.get('error','未知')
     cache_path = base_dir / "docs" / "data" / "rank_cache.json"
     try:
         previous = json.loads(cache_path.read_text(encoding="utf-8"))
@@ -66,6 +75,7 @@ def main() -> int:
     ok_q = sum(1 for q in quotes if q.ok)
     print(f"[MarketBrief] Benchmarks: {sum(1 for b in benchmarks if b.ok)}/{len(benchmarks)} | Watchlist: {ok_q}/{len(quotes)} | Feeds: {len(feeds)} | Mode: {outputs['mode']}")
     print(f"[MarketBrief] Ranking sources: {sum(x['ok'] for x in research['ranks'])}/6 | Calendar: {sum(x['ok'] for x in research['calendar'])}/{len(research['calendar'])} | Events: {len(events)}")
+    print(f"[MarketBrief] Sector ETFs: {sum(q.ok for q in sectors)}/{len(sectors)} | HKEX: {d['ok']} | Disclosure rows: {len(d['rows'])}")
     print(f"[MarketBrief] Saved:\n  - {md_path}\n  - {json_path}\n  - {html_path}")
     return 0
 

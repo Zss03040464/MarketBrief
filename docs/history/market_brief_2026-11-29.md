@@ -1,6 +1,6 @@
 # 港美股每日市场热点简报（2026-11-29）
 
-- 生成时间（北京时间）：2026-11-29 02:53:00 | 模式：rule
+- 生成时间（北京时间）：2026-11-29 03:51:35 | 模式：rule
 
 ## 一、大盘基准概览
 | 市场 | 代码 | 名称 | 最新价 | 日涨跌 | 近5日 | 数据日期 |
@@ -11,6 +11,16 @@
 | HK | 3033.HK | 恒生科技 ETF | 3.56 HKD | +6.26% | +3.66% | 2026-11-27 |
 
 ## 二、近48小时资讯主题
+### 港股公司动态（10 条快讯 · 关联：大盘/行业联动）
+- `11-27 22:48` [港交所披露易/港股] 吉宏股份：內幕消息 - 關於控股股東、實際控制人、董事長提議回購公司股份的公告（https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112702008_c.pdf）
+- `11-27 22:28` [港交所披露易/港股] 大洋集團：內幕消息(1)有關清盤呈請及和解協議之最新進展 (2)修訂供股時間表（https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701944_c.pdf）
+- `11-27 22:24` [港交所披露易/港股] 恒大汽車：(1)上市委員會有關取消上市地位之決定；(2)對取消上市地位決定之覆核權；及(3)繼續暫停買賣（https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701936_c.pdf）
+- `11-27 21:40` [港交所披露易/港股] 寶聯控股：於二零二六年十一月二十七日舉行之股東週年大會投票結果（https://www1.hkexnews.hk/listedco/listconews/gem/2026/1127/2026112701810_c.pdf）
+### 财报与业绩（4 条快讯 · 关联：亚马逊(+3.96%)、Meta(+3.13%)）
+- `11-28 15:19` [华尔街见闻/美股] 何小鹏：机器人交付后首年预计实现良好盈利（https://wallstreetcn.com/livenews/3207336）
+- `11-29 01:09` [Yahoo Finance/海外] Does Retailer Deals Change The Bull Case For Meta (META)?（https://finance.yahoo.com/markets/stocks/articles/does-retailer-deals-change-bull-170936205.html?.tsrc=rss）
+- `11-27 20:12` [港交所披露易/港股] 知行集團控股：盈利警告（https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701604_c.pdf）
+- `11-27 20:01` [港交所披露易/港股] 菊福堂生物：盈利預警（https://www1.hkexnews.hk/listedco/listconews/gem/2026/1127/2026112701566_c.pdf）
 ### AI算力与科技产品（12 条快讯 · 关联：特斯拉(+5.22%)、英伟达(+0.80%)、谷歌(+0.68%)）
 - `11-28 15:10` [华尔街见闻/美股] 马斯克称谷歌有意从SpaceX租用更多算力（https://wallstreetcn.com/livenews/3207332）
 - `11-28 13:36` [华尔街见闻/美股] 赶在民主党州长上任前，得州紧急“解冻”1800多个数据中心项目，开发商争分夺秒抢许可（https://wallstreetcn.com/livenews/3207322）
@@ -20,13 +30,6 @@
 - `11-28 21:19` [华尔街见闻/港股] 香港：吸引更多大湾区龙头企业在港设立企业财资中心（https://wallstreetcn.com/livenews/3207374）
 - `11-28 20:38` [华尔街见闻/美股] 印度考虑设立一个针对IPO前股票的交易平台，以遏制“灰市交易”（https://wallstreetcn.com/livenews/3207369）
 - `11-28 02:27` [华尔街见闻/港股] 新兴市场ETF收涨3%，与纳指ETF、黄金ETF领跑美股大类资产类ETF（https://wallstreetcn.com/livenews/3207244）
-### 宏观利率与政策（3 条快讯 · 关联：大盘/行业联动）
-- `11-28 19:36` [华尔街见闻/宏观] 泰国总理称预计明年底前完成与欧盟自由贸易协定谈判（https://wallstreetcn.com/livenews/3207364）
-- `11-28 04:15` [华尔街见闻/美股] 加拿大将向受关税重创的软木行业追加数十亿援助（https://wallstreetcn.com/livenews/3207261）
-- `11-28 03:05` [华尔街见闻/港股] 美国国债价格下跌，股市上涨削弱避险需求（https://wallstreetcn.com/livenews/3207258）
-### 财报与业绩（2 条快讯 · 关联：亚马逊(+3.96%)、Meta(+3.13%)）
-- `11-28 15:19` [华尔街见闻/美股] 何小鹏：机器人交付后首年预计实现良好盈利（https://wallstreetcn.com/livenews/3207336）
-- `11-29 01:09` [Yahoo Finance/海外] Does Retailer Deals Change The Bull Case For Meta (META)?（https://finance.yahoo.com/markets/stocks/articles/does-retailer-deals-change-bull-170936205.html?.tsrc=rss）
 
 ## 三、重点关注标的盘面
 | 市场 | 标的 | 板块 | 最新价 | 日涨跌 | 近5日 | 量比(10D) | 数据日期 |
@@ -59,7 +62,7 @@
 | US | 礼来(LLY) | 医药 | 1392.38 USD | +0.01% | +3.05% | 0.61x | 2026-11-27 日线收盘 |
 
 ## 四、运营素材初稿（发布前请人工核对口径）
-- **盘前参考摘要稿**：【港美股日线与资讯速览】指数方面，纳指100 ETF(+2.69%)、恒生科技 ETF(+6.26%)；关注池中，美光科技(+7.60%) 与 中芯国际(+16.39%) 波动相对居前。本次采集资讯主要涉及「AI算力与科技产品」，代表性快讯：马斯克称谷歌有意从SpaceX租用更多算力。
+- **盘前参考摘要稿**：【港美股日线与资讯速览】指数方面，纳指100 ETF(+2.69%)、恒生科技 ETF(+6.26%)；关注池中，美光科技(+7.60%) 与 中芯国际(+16.39%) 波动相对居前。本次采集资讯主要涉及「港股公司动态」，代表性快讯：吉宏股份：內幕消息 - 關於控股股東、實際控制人、董事長提議回購公司股份的公告。
 - **焦点事件快讯稿**：【焦点事件整理】特斯拉(TSLA) 最新变动 +5.22%，相关快讯（不代表涨跌原因）：挪威主权财富基金将再次投票反对马斯克万亿美元薪酬方案。该事件归类为「市场快讯」，建议结合盘面成交变化与后续公告持续跟踪（客观信息整理，不构成投资建议）。
 
 ## 五、运营选题（规则评分，非投资评级）
@@ -73,22 +76,15 @@
   - 华尔街见闻 · 11-28 13:36 · https://wallstreetcn.com/livenews/3207322
 - 4/9 · 闪迪收涨16%，创7月份以来最大单日涨幅
   - 华尔街见闻 · 11-28 02:05 · https://wallstreetcn.com/livenews/3207237
-- 3/9 · Nvidia's $950 billion comeback hides a 2028 retirement test
-  - 行情参考：NVDA +0.80% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
-  - Yahoo Finance · 11-29 02:33 · https://www.thestreet.com/investing/nvidias-950-billion-comeback-hides-a-2028-retirement-test?.tsrc=rss
-- 3/9 · Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance
-  - 行情参考：NVDA +0.80% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
-  - Yahoo Finance · 11-29 02:31 · https://www.fool.com/investing/2026/11/28/jensen-huang-s-return-as-ceo-doesn-t-fix-all-of-nvidia-s-problems-but-it-gives-it-a-fighting-chance/?.tsrc=rss
-- 3/9 · Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal
-  - 行情参考：NVDA +0.80% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
-  - Yahoo Finance · 11-29 01:33 · https://finance.yahoo.com/technology/ai/articles/jensen-back-5-ai-stocks-173347195.html?.tsrc=rss
-- 3/9 · Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?
-  - 行情参考：TSLA +5.22% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
-  - Yahoo Finance · 11-29 01:33 · https://247wallst.com/investing/2026/11/28/tesla-stock-price-prediction-is-a-30-rally-possible-in-2027/?.tsrc=rss
-- 3/9 · Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?
-  - 行情参考：AVGO +3.82% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
-  - Yahoo Finance · 11-29 01:32 · https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss
-- 3/9 · Does Retailer Deals Change The Bull Case For Meta (META)?
-  - 行情参考：AMZN +3.96% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
-  - 行情参考：META +3.13% · 2026-11-27 · 资讯发布在行情交易日之后（不代表因果）
-  - Yahoo Finance · 11-29 01:09 · https://finance.yahoo.com/markets/stocks/articles/does-retailer-deals-change-bull-170936205.html?.tsrc=rss
+- 4/9 · 吉宏股份：內幕消息 - 關於控股股東、實際控制人、董事長提議回購公司股份的公告
+  - 港交所披露易 · 11-27 22:48 · https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112702008_c.pdf
+- 4/9 · 大洋集團：內幕消息(1)有關清盤呈請及和解協議之最新進展 (2)修訂供股時間表
+  - 港交所披露易 · 11-27 22:28 · https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701944_c.pdf
+- 4/9 · 恒大汽車：(1)上市委員會有關取消上市地位之決定；(2)對取消上市地位決定之覆核權；及(3)繼續暫停買賣
+  - 港交所披露易 · 11-27 22:24 · https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701936_c.pdf
+- 4/9 · 寶聯控股：於二零二六年十一月二十七日舉行之股東週年大會投票結果
+  - 港交所披露易 · 11-27 21:40 · https://www1.hkexnews.hk/listedco/listconews/gem/2026/1127/2026112701810_c.pdf
+- 4/9 · 中國通號：軌道交通市場重要項目中標公告
+  - 港交所披露易 · 11-27 20:42 · https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701682_c.pdf
+- 4/9 · 知行集團控股：盈利警告
+  - 港交所披露易 · 11-27 20:12 · https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701604_c.pdf
