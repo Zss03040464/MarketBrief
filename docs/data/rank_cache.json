@@ -9,125 +9,125 @@
       {
         "symbol": "EVRL",
         "name": "Melar Acquisition Corp I-A",
-        "change": 164.59,
-        "price": 1.215,
-        "turnover": 234206966.0,
+        "change": 170.03,
+        "price": 1.24,
+        "turnover": 286744912.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404438
-      },
-      {
-        "symbol": "GOVX",
-        "name": "GeoVax Labs Inc",
-        "change": 154.91,
-        "price": 13.791,
-        "turnover": 197632013.0,
-        "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
-        "date": "2026-12-04",
-        "market": "US",
-        "observed_ts": 1796404438
-      },
-      {
-        "symbol": "SXTC",
-        "name": "苏轩堂",
-        "change": 69.35,
-        "price": 5.25,
-        "turnover": 88660802.0,
-        "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
-        "date": "2026-12-04",
-        "market": "US",
-        "observed_ts": 1796404438
-      },
-      {
-        "symbol": "JAGX",
-        "name": "Jaguar Health Inc",
-        "change": 64.0,
-        "price": 8.61,
-        "turnover": 58122255.0,
-        "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
-        "date": "2026-12-04",
-        "market": "US",
-        "observed_ts": 1796404435
-      },
-      {
-        "symbol": "EHGO",
-        "name": "一修哥",
-        "change": 60.0,
-        "price": 3.12,
-        "turnover": 120811998.0,
-        "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
-        "date": "2026-12-04",
-        "market": "US",
-        "observed_ts": 1796404438
+        "observed_ts": 1796418000
       },
       {
         "symbol": "POLA",
         "name": "Polar Power Inc",
-        "change": 58.37,
-        "price": 0.311,
-        "turnover": 99085222.0,
+        "change": 88.65,
+        "price": 0.371,
+        "turnover": 118149391.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404438
+        "observed_ts": 1796418000
+      },
+      {
+        "symbol": "EHGO",
+        "name": "一修哥",
+        "change": 76.92,
+        "price": 3.45,
+        "turnover": 142330299.0,
+        "currency": "USD",
+        "time": "2026-12-04 16:00 EST",
+        "date": "2026-12-04",
+        "market": "US",
+        "observed_ts": 1796418000
+      },
+      {
+        "symbol": "FGL",
+        "name": "Founder Group Ltd-A",
+        "change": 64.96,
+        "price": 1.93,
+        "turnover": 20155950.0,
+        "currency": "USD",
+        "time": "2026-12-04 16:00 EST",
+        "date": "2026-12-04",
+        "market": "US",
+        "observed_ts": 1796418000
+      },
+      {
+        "symbol": "JAGX",
+        "name": "Jaguar Health Inc",
+        "change": 61.52,
+        "price": 8.48,
+        "turnover": 90604793.0,
+        "currency": "USD",
+        "time": "2026-12-04 16:00 EST",
+        "date": "2026-12-04",
+        "market": "US",
+        "observed_ts": 1796418000
       },
       {
         "symbol": "SPWR",
         "name": "SunPower Inc",
-        "change": 50.22,
-        "price": 3.485,
-        "turnover": 8350296.0,
+        "change": 55.17,
+        "price": 3.6,
+        "turnover": 26351556.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404439
+        "observed_ts": 1796418000
       },
       {
-        "symbol": "ELPW",
-        "name": "亿珑能源",
-        "change": 41.57,
-        "price": 1.1,
-        "turnover": 40642642.0,
+        "symbol": "GSIW",
+        "name": "一盈证券",
+        "change": 55.16,
+        "price": 14.43,
+        "turnover": 5120557.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404439
+        "observed_ts": 1796418000
+      },
+      {
+        "symbol": "GOVX",
+        "name": "GeoVax Labs Inc",
+        "change": 53.6,
+        "price": 8.31,
+        "turnover": 298579616.0,
+        "currency": "USD",
+        "time": "2026-12-04 16:00 EST",
+        "date": "2026-12-04",
+        "market": "US",
+        "observed_ts": 1796418000
       },
       {
         "symbol": "DPU",
         "name": "Nexpu Ltd-A",
-        "change": 39.38,
-        "price": 1.14,
-        "turnover": 31323078.0,
+        "change": 49.16,
+        "price": 1.22,
+        "turnover": 34527606.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404438
+        "observed_ts": 1796418000
       },
       {
-        "symbol": "CBRZ",
-        "name": "二倍做空CBRS ETF-Tradr",
-        "change": 29.03,
-        "price": 12.245,
-        "turnover": 8392614.0,
+        "symbol": "ELPW",
+        "name": "亿珑能源",
+        "change": 36.42,
+        "price": 1.06,
+        "turnover": 47275330.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404436
+        "observed_ts": 1796418000
       }
     ],
-    "fetched_at": "2026-12-05 01:14:00",
+    "fetched_at": "2026-12-05 10:58:38",
     "endpoint": "push2.eastmoney.com"
   },
   "US/跌幅": {
@@ -140,125 +140,125 @@
       {
         "symbol": "RETO",
         "name": "瑞图生态",
-        "change": -95.53,
-        "price": 0.463,
-        "turnover": 41070773.0,
+        "change": -96.07,
+        "price": 0.408,
+        "turnover": 57092929.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404438
+        "observed_ts": 1796418000
       },
       {
         "symbol": "INV",
         "name": "Innventure Inc",
-        "change": -44.55,
-        "price": 0.153,
-        "turnover": 8686806.0,
+        "change": -52.47,
+        "price": 0.131,
+        "turnover": 13302013.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404433
+        "observed_ts": 1796418000
       },
       {
         "symbol": "JEM",
         "name": "707 Cayman Holdings Ltd",
-        "change": -37.13,
-        "price": 1.27,
-        "turnover": 28860228.0,
+        "change": -43.56,
+        "price": 1.14,
+        "turnover": 42471205.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404437
-      },
-      {
-        "symbol": "RACC",
-        "name": "Research Alliance Corp III-A",
-        "change": -34.38,
-        "price": 10.5,
-        "turnover": 34736318.0,
-        "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
-        "date": "2026-12-04",
-        "market": "US",
-        "observed_ts": 1796404437
+        "observed_ts": 1796418000
       },
       {
         "symbol": "CBRX",
         "name": "二倍做多CBRS ETF-Tradr",
-        "change": -30.37,
-        "price": 35.569,
-        "turnover": 5264768.0,
+        "change": -35.85,
+        "price": 32.77,
+        "turnover": 10262609.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404436
+        "observed_ts": 1796418000
+      },
+      {
+        "symbol": "CBRG",
+        "name": "二倍做多CBRS ETF-Leverage",
+        "change": -35.58,
+        "price": 0.67,
+        "turnover": 11816455.0,
+        "currency": "USD",
+        "time": "2026-12-04 16:00 EST",
+        "date": "2026-12-04",
+        "market": "US",
+        "observed_ts": 1796418000
+      },
+      {
+        "symbol": "RACC",
+        "name": "Research Alliance Corp III-A",
+        "change": -35.56,
+        "price": 10.31,
+        "turnover": 43796953.0,
+        "currency": "USD",
+        "time": "2026-12-04 16:00 EST",
+        "date": "2026-12-04",
+        "market": "US",
+        "observed_ts": 1796418000
+      },
+      {
+        "symbol": "WFF",
+        "name": "WF Holding Ltd",
+        "change": -31.9,
+        "price": 0.715,
+        "turnover": 5089921.0,
+        "currency": "USD",
+        "time": "2026-12-04 16:00 EST",
+        "date": "2026-12-04",
+        "market": "US",
+        "observed_ts": 1796418000
       },
       {
         "symbol": "VBIO",
         "name": "Valion Bio Inc",
         "change": -29.36,
         "price": 1.54,
-        "turnover": 22610825.0,
+        "turnover": 23125366.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404428
+        "observed_ts": 1796418000
       },
       {
-        "symbol": "CBRG",
-        "name": "二倍做多CBRS ETF-Leverage",
-        "change": -28.55,
-        "price": 0.743,
-        "turnover": 6949114.0,
+        "symbol": "AKAN",
+        "name": "Akanda Corp",
+        "change": -29.22,
+        "price": 2.18,
+        "turnover": 5256768.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404437
+        "observed_ts": 1796418000
       },
       {
-        "symbol": "FRHC",
-        "name": "Freedom Holding Corp",
-        "change": -25.97,
-        "price": 130.01,
-        "turnover": 132844416.0,
+        "symbol": "BCTX",
+        "name": "BriaCell Therapeutics Corp",
+        "change": -28.66,
+        "price": 2.29,
+        "turnover": 7101689.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404435
-      },
-      {
-        "symbol": "CWVX",
-        "name": "二倍做多CRWV ETF-Tradr",
-        "change": -22.89,
-        "price": 3.335,
-        "turnover": 14629625.0,
-        "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
-        "date": "2026-12-04",
-        "market": "US",
-        "observed_ts": 1796404438
-      },
-      {
-        "symbol": "CRWG",
-        "name": "二倍做多CRWV ETF-Leverage",
-        "change": -22.84,
-        "price": 3.935,
-        "turnover": 43196733.0,
-        "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
-        "date": "2026-12-04",
-        "market": "US",
-        "observed_ts": 1796404438
+        "observed_ts": 1796418000
       }
     ],
-    "fetched_at": "2026-12-05 01:14:00",
+    "fetched_at": "2026-12-05 10:58:38",
     "endpoint": "push2.eastmoney.com"
   },
   "US/成交额": {
@@ -271,125 +271,125 @@
       {
         "symbol": "NVDA",
         "name": "英伟达",
-        "change": -7.79,
-        "price": 138.844,
-        "turnover": 27301356800.0,
+        "change": -7.81,
+        "price": 138.81,
+        "turnover": 48065914624.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404439
-      },
-      {
-        "symbol": "QQQ",
-        "name": "纳斯达克100ETF-Invesco",
-        "change": -1.97,
-        "price": 658.93,
-        "turnover": 16061593600.0,
-        "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
-        "date": "2026-12-04",
-        "market": "US",
-        "observed_ts": 1796404439
+        "observed_ts": 1796418000
       },
       {
         "symbol": "SPY",
         "name": "标普500ETF-SPDR",
-        "change": -0.98,
-        "price": 731.965,
-        "turnover": 15045815552.0,
+        "change": -1.5,
+        "price": 728.08,
+        "turnover": 39505615616.0,
         "currency": "USD",
-        "time": "2026-12-04 12:14 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404440
+        "observed_ts": 1796418000
+      },
+      {
+        "symbol": "QQQ",
+        "name": "纳斯达克100ETF-Invesco",
+        "change": -2.64,
+        "price": 654.41,
+        "turnover": 35074447616.0,
+        "currency": "USD",
+        "time": "2026-12-04 16:00 EST",
+        "date": "2026-12-04",
+        "market": "US",
+        "observed_ts": 1796418000
       },
       {
         "symbol": "MU",
         "name": "美光科技",
-        "change": -4.03,
-        "price": 730.44,
-        "turnover": 13843552000.0,
+        "change": -4.47,
+        "price": 727.08,
+        "turnover": 26421660928.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404439
+        "observed_ts": 1796418000
       },
       {
         "symbol": "ANT",
         "name": "Anthropic",
-        "change": 1.12,
-        "price": 122.394,
-        "turnover": 12814827008.0,
+        "change": 4.1,
+        "price": 126.0,
+        "turnover": 22753644800.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404439
-      },
-      {
-        "symbol": "SOXL",
-        "name": "三倍做多半导体ETF-Direxion",
-        "change": -15.56,
-        "price": 40.211,
-        "turnover": 8915191808.0,
-        "currency": "USD",
-        "time": "2026-12-04 12:14 EST",
-        "date": "2026-12-04",
-        "market": "US",
-        "observed_ts": 1796404440
+        "observed_ts": 1796418000
       },
       {
         "symbol": "SNDK",
         "name": "闪迪",
-        "change": 2.7,
-        "price": 103.855,
-        "turnover": 8619121408.0,
+        "change": 1.33,
+        "price": 102.46,
+        "turnover": 15767465472.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404439
+        "observed_ts": 1796418000
       },
       {
         "symbol": "AMD",
         "name": "超威半导体",
-        "change": -7.78,
-        "price": 452.265,
-        "turnover": 7503532288.0,
+        "change": -8.01,
+        "price": 451.14,
+        "turnover": 15650062336.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404439
+        "observed_ts": 1796418000
+      },
+      {
+        "symbol": "SOXL",
+        "name": "三倍做多半导体ETF-Direxion",
+        "change": -19.78,
+        "price": 38.2,
+        "turnover": 13187006976.0,
+        "currency": "USD",
+        "time": "2026-12-04 16:00 EST",
+        "date": "2026-12-04",
+        "market": "US",
+        "observed_ts": 1796418000
       },
       {
         "symbol": "TSLA",
         "name": "特斯拉",
-        "change": -2.65,
-        "price": 413.51,
-        "turnover": 6105791744.0,
+        "change": -3.32,
+        "price": 410.65,
+        "turnover": 12942315776.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404439
+        "observed_ts": 1796418000
       },
       {
-        "symbol": "SPCX",
-        "name": "SpaceX",
-        "change": -4.81,
-        "price": 132.07,
-        "turnover": 5310819840.0,
+        "symbol": "MSFT",
+        "name": "微软",
+        "change": -3.66,
+        "price": 450.0,
+        "turnover": 12737904640.0,
         "currency": "USD",
-        "time": "2026-12-04 12:13 EST",
+        "time": "2026-12-04 16:00 EST",
         "date": "2026-12-04",
         "market": "US",
-        "observed_ts": 1796404439
+        "observed_ts": 1796418000
       }
     ],
-    "fetched_at": "2026-12-05 01:14:00",
+    "fetched_at": "2026-12-05 10:58:38",
     "endpoint": "push2.eastmoney.com"
   },
   "HK/涨幅": {
@@ -484,7 +484,7 @@
         "observed_ts": 1796371692
       }
     ],
-    "fetched_at": "2026-12-05 01:13:59",
+    "fetched_at": "2026-12-05 10:58:38",
     "endpoint": "push2.eastmoney.com"
   },
   "HK/跌幅": {
@@ -615,7 +615,7 @@
         "observed_ts": 1796371692
       }
     ],
-    "fetched_at": "2026-12-05 01:14:01",
+    "fetched_at": "2026-12-05 10:58:38",
     "endpoint": "push2.eastmoney.com"
   },
   "HK/成交额": {
@@ -746,7 +746,7 @@
         "observed_ts": 1796371692
       }
     ],
-    "fetched_at": "2026-12-05 01:14:01",
+    "fetched_at": "2026-12-05 10:58:39",
     "endpoint": "push2.eastmoney.com"
   }
 }
