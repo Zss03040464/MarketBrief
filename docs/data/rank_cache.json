@@ -9,125 +9,125 @@
       {
         "symbol": "SGLY",
         "name": "Compower Ltd",
-        "change": 179.41,
-        "price": 5.225,
-        "turnover": 64715543.0,
+        "change": 126.74,
+        "price": 4.24,
+        "turnover": 151179527.0,
         "currency": "USD",
-        "time": "2026-12-24 10:48 EST",
+        "time": "2026-12-24 13:00 EST",
         "date": "2026-12-24",
         "market": "US",
-        "observed_ts": 1798127333
-      },
-      {
-        "symbol": "XIFR",
-        "name": "XPLR Infrastructure LP",
-        "change": 96.64,
-        "price": 10.835,
-        "turnover": 213372847.0,
-        "currency": "USD",
-        "time": "2026-12-24 10:48 EST",
-        "date": "2026-12-24",
-        "market": "US",
-        "observed_ts": 1798127332
-      },
-      {
-        "symbol": "FOFO",
-        "name": "Hang Feng Technology Innovation",
-        "change": 77.54,
-        "price": 0.271,
-        "turnover": 97936105.0,
-        "currency": "USD",
-        "time": "2026-12-24 10:48 EST",
-        "date": "2026-12-24",
-        "market": "US",
-        "observed_ts": 1798127332
-      },
-      {
-        "symbol": "AXNX",
-        "name": "Axonex AI Group Ltd-A",
-        "change": 74.43,
-        "price": 1.571,
-        "turnover": 42147257.0,
-        "currency": "USD",
-        "time": "2026-12-24 10:48 EST",
-        "date": "2026-12-24",
-        "market": "US",
-        "observed_ts": 1798127333
+        "observed_ts": 1798135200
       },
       {
         "symbol": "CLRB",
         "name": "Cellectar Biosciences Inc",
-        "change": 68.91,
-        "price": 0.986,
-        "turnover": 94447490.0,
+        "change": 105.66,
+        "price": 1.2,
+        "turnover": 160891480.0,
         "currency": "USD",
-        "time": "2026-12-24 10:48 EST",
+        "time": "2026-12-24 13:00 EST",
         "date": "2026-12-24",
         "market": "US",
-        "observed_ts": 1798127333
+        "observed_ts": 1798135200
       },
       {
-        "symbol": "FBLG",
-        "name": "FibroBiologics Inc",
-        "change": 48.5,
-        "price": 0.03,
-        "turnover": 35866809.0,
+        "symbol": "XIFR",
+        "name": "XPLR Infrastructure LP",
+        "change": 95.64,
+        "price": 10.78,
+        "turnover": 300681552.0,
         "currency": "USD",
-        "time": "2026-12-24 10:48 EST",
+        "time": "2026-12-24 13:00 EST",
         "date": "2026-12-24",
         "market": "US",
-        "observed_ts": 1798127332
+        "observed_ts": 1798135200
       },
       {
-        "symbol": "RGP",
-        "name": "Resources Connection Inc",
-        "change": 45.63,
-        "price": 2.942,
-        "turnover": 19251023.0,
+        "symbol": "WNW",
+        "name": "知食谷",
+        "change": 82.42,
+        "price": 1.05,
+        "turnover": 111820581.0,
         "currency": "USD",
-        "time": "2026-12-24 10:48 EST",
+        "time": "2026-12-24 13:00 EST",
         "date": "2026-12-24",
         "market": "US",
-        "observed_ts": 1798127332
+        "observed_ts": 1798135200
       },
       {
-        "symbol": "JUNS",
-        "name": "Jupiter Neurosciences Inc",
-        "change": 36.05,
-        "price": 4.0,
-        "turnover": 105706367.0,
+        "symbol": "AXNX",
+        "name": "Axonex AI Group Ltd-A",
+        "change": 81.01,
+        "price": 1.63,
+        "turnover": 51116032.0,
         "currency": "USD",
-        "time": "2026-12-24 10:48 EST",
+        "time": "2026-12-24 13:00 EST",
         "date": "2026-12-24",
         "market": "US",
-        "observed_ts": 1798127332
+        "observed_ts": 1798135200
       },
       {
-        "symbol": "NUCL",
-        "name": "Eagle Nuclear Energy Corp",
-        "change": 34.71,
-        "price": 3.22,
-        "turnover": 6591940.0,
+        "symbol": "TEAD",
+        "name": "Teads Holding Co",
+        "change": 70.33,
+        "price": 0.183,
+        "turnover": 65358733.0,
         "currency": "USD",
-        "time": "2026-12-24 10:48 EST",
+        "time": "2026-12-24 13:00 EST",
         "date": "2026-12-24",
         "market": "US",
-        "observed_ts": 1798127325
+        "observed_ts": 1798135200
       },
       {
         "symbol": "TAOP",
         "name": "淘屏",
-        "change": 32.38,
-        "price": 0.236,
-        "turnover": 33935585.0,
+        "change": 64.47,
+        "price": 0.293,
+        "turnover": 38630814.0,
         "currency": "USD",
-        "time": "2026-12-24 10:48 EST",
+        "time": "2026-12-24 13:00 EST",
         "date": "2026-12-24",
         "market": "US",
-        "observed_ts": 1798127331
+        "observed_ts": 1798135200
+      },
+      {
+        "symbol": "FBLG",
+        "name": "FibroBiologics Inc",
+        "change": 58.0,
+        "price": 0.032,
+        "turnover": 42567127.0,
+        "currency": "USD",
+        "time": "2026-12-24 13:00 EST",
+        "date": "2026-12-24",
+        "market": "US",
+        "observed_ts": 1798135200
+      },
+      {
+        "symbol": "NUCL",
+        "name": "Eagle Nuclear Energy Corp",
+        "change": 48.12,
+        "price": 3.54,
+        "turnover": 28827162.0,
+        "currency": "USD",
+        "time": "2026-12-24 13:00 EST",
+        "date": "2026-12-24",
+        "market": "US",
+        "observed_ts": 1798135200
+      },
+      {
+        "symbol": "BQ",
+        "name": "波奇宠物",
+        "change": 45.54,
+        "price": 0.757,
+        "turnover": 26753717.0,
+        "currency": "USD",
+        "time": "2026-12-24 13:00 EST",
+        "date": "2026-12-24",
+        "market": "US",
+        "observed_ts": 1798135200
       }
     ],
-    "fetched_at": "2026-12-24 23:48:53",
+    "fetched_at": "2026-12-25 09:30:30",
     "endpoint": "push2.eastmoney.com"
   },
   "US/跌幅": {
@@ -376,7 +376,7 @@
         "observed_ts": 1798085329
       }
     ],
-    "fetched_at": "2026-12-24 23:48:51",
+    "fetched_at": "2026-12-25 09:30:30",
     "endpoint": "push2.eastmoney.com"
   },
   "HK/跌幅": {
@@ -483,7 +483,7 @@
         "observed_ts": 1798085329
       }
     ],
-    "fetched_at": "2026-12-24 23:48:51",
+    "fetched_at": "2026-12-25 09:30:30",
     "endpoint": "push2.eastmoney.com"
   },
   "HK/成交额": {
