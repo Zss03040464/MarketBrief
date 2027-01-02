@@ -1,6 +1,6 @@
 # 港美股每日市场热点简报（2027-01-02）
 
-- 生成时间（北京时间）：2027-01-02 00:51:57 | 模式：rule
+- 生成时间（北京时间）：2027-01-02 10:06:43 | 模式：rule
 
 ## 一、大盘基准概览
 | 市场 | 代码 | 名称 | 最新价 | 日涨跌 | 近5日 | 数据日期 |
@@ -16,18 +16,13 @@
 - `12-31 22:34` [港交所披露易/港股] RAFFLESINTERIOR：有關復牌程序的季度更新及繼續暫停買賣（https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102300_c.pdf）
 - `12-31 22:31` [港交所披露易/港股] 陸慶娛樂：(1)恢復交易進度的季度更新；及 (2)繼續暫停交易（https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102290_c.pdf）
 - `12-31 22:30` [港交所披露易/港股] 時代天使：數據安全事件（https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102278_c.pdf）
-### AI算力与科技产品（11 条快讯 · 关联：博通(-1.74%)、英伟达(-1.33%)、特斯拉(+0.63%)、谷歌(-0.28%)）
-- `01-01 10:07` [华尔街见闻/美股] 何小鹏新年致辞：2027年期望海外销量翻倍以上增长，图灵AI智驾陆续登陆欧洲、东南亚、中东等（https://wallstreetcn.com/livenews/3224572）
-- `01-01 09:02` [华尔街见闻/美股] 马斯克转发SemiAnalysis创始人帖文，否认Grok 5“蒸馏”自Anthropic模型（https://wallstreetcn.com/livenews/3224563）
-- `01-01 18:27` [华尔街见闻/美股] 李斌2027新年全员信：预计Q4纯电渗透率有望破三分之二，今年大圆柱电池量产、再建千座换电站（https://wallstreetcn.com/livenews/3224625）
-- `01-01 05:00` [华尔街见闻/港股] 标普收跌0.9%连涨四年，纳斯达克100指数四季度跌超10%（https://wallstreetcn.com/livenews/3224517）
-### 宏观利率与政策（6 条快讯 · 关联：大盘/行业联动）
-- `01-01 15:25` [华尔街见闻/美股] 美国的橱柜和浴室柜关税将提高一倍至50%（https://wallstreetcn.com/livenews/3224604）
-- `01-01 21:32` [华尔街见闻/宏观] 美国称扣押数亿美元“关联伊朗”的加密货币资产（https://wallstreetcn.com/livenews/3224643）
-- `01-01 19:57` [华尔街见闻/宏观] 印度取消柴油出口关税（https://wallstreetcn.com/livenews/3224637）
-- `01-01 07:04` [华尔街见闻/美股] 加拿大总理卡尼：关税措施完全没有道理（https://wallstreetcn.com/livenews/3224550）
-### 资金回购与评级（1 条快讯 · 关联：英伟达(-1.33%)、微软(-1.05%)、苹果(-0.78%)、特斯拉(+0.63%)）
-- `01-01 05:00` [华尔街见闻/港股] 美国科技股七巨头中，英伟达在2026年累计下跌27.41%，市值蒸发1.3万亿美元（https://wallstreetcn.com/livenews/3224520）
+### AI算力与科技产品（3 条快讯 · 关联：苹果(-0.78%)、亚马逊(-0.67%)、Meta(-0.29%)、谷歌(-0.28%)）
+- `01-02 05:06` [Yahoo Finance/海外] Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning（https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-210645981.html?.tsrc=rss）
+- `01-02 05:05` [Yahoo Finance/海外] Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks（https://www.tikr.com/blog/opinion-meta-could-benefit-from-an-ai-bust-per-dan-niles-here-are-his-other-2027-picks?ref=yahoofinance&tlnk=yf-270101-3f772mxp&.tsrc=rss）
+- `01-02 04:50` [Yahoo Finance/海外] 1 Reason to Buy Amazon Stock for the New Year（https://www.fool.com/investing/2027/01/01/1-reason-to-buy-amazon-stock-for-the-new-year/?.tsrc=rss）
+### 财报与业绩（2 条快讯 · 关联：英伟达(-1.33%)）
+- `01-02 06:53` [Yahoo Finance/海外] Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027（https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss）
+- `01-02 06:50` [Yahoo Finance/海外] Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson（https://www.tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270101-5h2mh6hg&.tsrc=rss）
 
 ## 三、重点关注标的盘面
 | 市场 | 标的 | 板块 | 最新价 | 日涨跌 | 近5日 | 量比(10D) | 数据日期 |
@@ -61,33 +56,26 @@
 
 ## 四、运营素材初稿（发布前请人工核对口径）
 - **盘前参考摘要稿**：【港美股日线与资讯速览】指数方面，纳指100 ETF(-1.06%)、恒生科技 ETF(-0.35%)；关注池中，美光科技(-2.61%) 与 百度集团-SW(-2.83%) 波动相对居前。本次采集资讯主要涉及「港股公司动态」，代表性快讯：星太鏈集團：有關解決不發表意見行動計劃 施行情況的季度最新資料 及繼續暫停買賣。
-- **焦点事件快讯稿**：【焦点事件整理】小米集团-W(1810.HK) 最新变动 +1.41%，相关快讯（不代表涨跌原因）：雷军：2026年小米汽车全年交付量超43万台。该事件归类为「市场快讯」，建议结合盘面成交变化与后续公告持续跟踪（客观信息整理，不构成投资建议）。
+- **焦点事件快讯稿**：【焦点事件整理】今日重点关注：星太鏈集團：有關解決不發表意見行動計劃 施行情況的季度最新資料 及繼續暫停買賣。建议结合相关板块盘面反应做好内容跟进（客观信息整理，不构成投资建议）。
 
 ## 五、运营选题（规则评分，非投资评级）
-- 6/9 · 雷军：2026年小米汽车全年交付量超43万台
-  - 行情参考：1810.HK +1.41% · 2026-12-31 · 资讯发布在行情交易日之后（不代表因果）
-  - 华尔街见闻 · 01-01 08:14 · https://wallstreetcn.com/livenews/3224557
-- 6/9 · 美国科技股七巨头中，英伟达在2026年累计下跌27.41%，市值蒸发1.3万亿美元
-  - 行情参考：AAPL -0.78% · 2026-12-31 · 同日资讯晚于行情快照（不代表因果）
-  - 行情参考：GOOGL -0.28% · 2026-12-31 · 同日资讯晚于行情快照（不代表因果）
-  - 行情参考：META -0.29% · 2026-12-31 · 同日资讯晚于行情快照（不代表因果）
-  - 行情参考：MSFT -1.05% · 2026-12-31 · 同日资讯晚于行情快照（不代表因果）
-  - 行情参考：NVDA -1.33% · 2026-12-31 · 同日资讯晚于行情快照（不代表因果）
-  - 行情参考：TSLA +0.63% · 2026-12-31 · 同日资讯晚于行情快照（不代表因果）
-  - 华尔街见闻 · 01-01 05:00 · https://wallstreetcn.com/livenews/3224520
-- 4/9 · 李斌2027新年全员信：预计Q4纯电渗透率有望破三分之二，今年大圆柱电池量产、再建千座换电站
-  - 华尔街见闻 · 01-01 18:27 · https://wallstreetcn.com/livenews/3224625
-- 4/9 · 中国机电产品进出口商会回应美方将《2026年网联汽车安全法案》签署成法：严重关切和坚决反对
-  - 华尔街见闻 · 01-01 16:09 · https://wallstreetcn.com/livenews/3224608
-- 4/9 · 美国的橱柜和浴室柜关税将提高一倍至50%
-  - 华尔街见闻 · 01-01 15:25 · https://wallstreetcn.com/livenews/3224604
-- 4/9 · 中汽协会：坚决反对美《2026年网联汽车安全法案》成法
-  - 华尔街见闻 · 01-01 13:35 · https://wallstreetcn.com/livenews/3224595
-- 4/9 · 北京链家研究院：2026年北京二手住宅网签量同比增长4%，年度交易规模为近五年新高
-  - 华尔街见闻 · 01-01 12:08 · https://wallstreetcn.com/livenews/3224589
-- 4/9 · 商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问
-  - 华尔街见闻 · 01-01 12:01 · https://wallstreetcn.com/livenews/3224588
-- 4/9 · 上海2026全年二手房成交突破29万套，创下近5年来新高
-  - 华尔街见闻 · 01-01 10:16 · https://wallstreetcn.com/livenews/3224574
-- 4/9 · 特朗普称对伊朗没有迫在眉睫的行动
-  - 华尔街见闻 · 01-01 09:53 · https://wallstreetcn.com/livenews/3224569
+- 4/9 · 美国总统特朗普：对伊朗的军事打击“远未结束”，B-2轰炸机已准备就绪
+  - 华尔街见闻 · 01-02 10:03 · https://wallstreetcn.com/livenews/3224763
+- 4/9 · 伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡
+  - 华尔街见闻 · 01-02 10:03 · https://wallstreetcn.com/livenews/3224762
+- 4/9 · 伊朗军方宣布对侵略者发动大规模无人机打击行动
+  - 华尔街见闻 · 01-02 09:48 · https://wallstreetcn.com/livenews/3224756
+- 4/9 · 以色列媒体称美军打击伊朗镐山
+  - 华尔街见闻 · 01-02 09:35 · https://wallstreetcn.com/livenews/3224752
+- 4/9 · 特朗普将于今晚22时召开记者会
+  - 华尔街见闻 · 01-02 09:25 · https://wallstreetcn.com/livenews/3224749
+- 4/9 · 美媒称美军对伊朗使用“炸弹之母”，为美军十年来首次使用该炸弹
+  - 华尔街见闻 · 01-02 09:23 · https://wallstreetcn.com/livenews/3224748
+- 4/9 · 伊朗对美以发动代号为“明确胜利”的首轮反击
+  - 华尔街见闻 · 01-02 08:57 · https://wallstreetcn.com/livenews/3224736
+- 4/9 · 星太鏈集團：有關解決不發表意見行動計劃 施行情況的季度最新資料 及繼續暫停買賣
+  - 港交所披露易 · 12-31 22:38 · https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102306_c.pdf
+- 4/9 · RAFFLESINTERIOR：有關復牌程序的季度更新及繼續暫停買賣
+  - 港交所披露易 · 12-31 22:34 · https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102300_c.pdf
+- 4/9 · 陸慶娛樂：(1)恢復交易進度的季度更新；及 (2)繼續暫停交易
+  - 港交所披露易 · 12-31 22:31 · https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102290_c.pdf

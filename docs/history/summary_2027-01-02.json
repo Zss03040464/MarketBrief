@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 00:51:57",
+  "generated_at": "2027-01-02 10:06:43",
   "mode": "rule",
   "topics": [
     {
@@ -9,231 +9,23 @@
     },
     {
       "topic": "AI算力与科技产品",
-      "count": 11
+      "count": 3
     },
     {
-      "topic": "宏观利率与政策",
-      "count": 6
-    },
-    {
-      "topic": "资金回购与评级",
-      "count": 1
+      "topic": "财报与业绩",
+      "count": 2
     }
   ],
   "drafts": {
     "morning_copy": "【港美股日线与资讯速览】指数方面，纳指100 ETF(-1.06%)、恒生科技 ETF(-0.35%)；关注池中，美光科技(-2.61%) 与 百度集团-SW(-2.83%) 波动相对居前。本次采集资讯主要涉及「港股公司动态」，代表性快讯：星太鏈集團：有關解決不發表意見行動計劃 施行情況的季度最新資料 及繼續暫停買賣。",
-    "event_copy": "【焦点事件整理】小米集团-W(1810.HK) 最新变动 +1.41%，相关快讯（不代表涨跌原因）：雷军：2026年小米汽车全年交付量超43万台。该事件归类为「市场快讯」，建议结合盘面成交变化与后续公告持续跟踪（客观信息整理，不构成投资建议）。"
+    "event_copy": "【焦点事件整理】今日重点关注：星太鏈集團：有關解決不發表意見行動計劃 施行情況的季度最新資料 及繼續暫停買賣。建议结合相关板块盘面反应做好内容跟进（客观信息整理，不构成投资建议）。"
   },
   "events": [
     {
-      "id": "7f0b17f2e5001b",
-      "title": "雷军：2026年小米汽车全年交付量超43万台",
+      "id": "59e01597129430",
+      "title": "美国总统特朗普：对伊朗的军事打击“远未结束”，B-2轰炸机已准备就绪",
       "topic": "市场快讯",
-      "summary": "小米创办人、董事长兼CEO雷军在微博发文称，2026年，小米汽车全年交付量超过43万台。",
-      "score": 6,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 3,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 2,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798762441,
-      "symbols": [
-        "1810.HK"
-      ],
-      "related": [
-        {
-          "symbol": "1810.HK",
-          "name": "小米集团-W",
-          "market": "HK",
-          "change": 1.41,
-          "date": "2026-12-31",
-          "observed_ts": 1798690108,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "资讯发布在行情交易日之后",
-          "movement_points": 0
-        }
-      ],
-      "evidence": [
-        {
-          "title": "雷军：2026年小米汽车全年交付量超43万台",
-          "source": "华尔街见闻",
-          "time": "01-01 08:14",
-          "ts": 1798762441,
-          "url": "https://wallstreetcn.com/livenews/3224557"
-        }
-      ]
-    },
-    {
-      "id": "f5a76277dbb7f7",
-      "title": "美国科技股七巨头中，英伟达在2026年累计下跌27.41%，市值蒸发1.3万亿美元",
-      "topic": "资金回购与评级",
-      "summary": "美国科技股七巨头中，英伟达在2026年累计下跌27.41%，市值蒸发1.3万亿美元。 特斯拉跌13.28%，谷歌母公司Alphabet跌10.02%，微软跌4.66%，Meta Platforms涨6.88%，马逊涨16.98%，苹果涨24.51%。 七巨头ETF全年累跌0.02%。 此外，AMD全年累涨117.77%，Anthropic涨74.34%，SpaceX涨12.84%。",
-      "score": 6,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 3,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 2,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798750859,
-      "symbols": [
-        "AAPL",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA",
-        "TSLA"
-      ],
-      "related": [
-        {
-          "symbol": "AAPL",
-          "name": "苹果",
-          "market": "US",
-          "change": -0.78,
-          "date": "2026-12-31",
-          "observed_ts": 1798750801,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "同日资讯晚于行情快照",
-          "movement_points": 0
-        },
-        {
-          "symbol": "GOOGL",
-          "name": "谷歌",
-          "market": "US",
-          "change": -0.28,
-          "date": "2026-12-31",
-          "observed_ts": 1798750800,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "同日资讯晚于行情快照",
-          "movement_points": 0
-        },
-        {
-          "symbol": "META",
-          "name": "Meta",
-          "market": "US",
-          "change": -0.29,
-          "date": "2026-12-31",
-          "observed_ts": 1798750801,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "同日资讯晚于行情快照",
-          "movement_points": 0
-        },
-        {
-          "symbol": "MSFT",
-          "name": "微软",
-          "market": "US",
-          "change": -1.05,
-          "date": "2026-12-31",
-          "observed_ts": 1798750801,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "同日资讯晚于行情快照",
-          "movement_points": 0
-        },
-        {
-          "symbol": "NVDA",
-          "name": "英伟达",
-          "market": "US",
-          "change": -1.33,
-          "date": "2026-12-31",
-          "observed_ts": 1798750800,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "同日资讯晚于行情快照",
-          "movement_points": 0
-        },
-        {
-          "symbol": "TSLA",
-          "name": "特斯拉",
-          "market": "US",
-          "change": 0.63,
-          "date": "2026-12-31",
-          "observed_ts": 1798750801,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "同日资讯晚于行情快照",
-          "movement_points": 0
-        }
-      ],
-      "evidence": [
-        {
-          "title": "美国科技股七巨头中，英伟达在2026年累计下跌27.41%，市值蒸发1.3万亿美元",
-          "source": "华尔街见闻",
-          "time": "01-01 05:00",
-          "ts": 1798750859,
-          "url": "https://wallstreetcn.com/livenews/3224520"
-        }
-      ]
-    },
-    {
-      "id": "acb54d40c754d4",
-      "title": "李斌2027新年全员信：预计Q4纯电渗透率有望破三分之二，今年大圆柱电池量产、再建千座换电站",
-      "topic": "AI算力与科技产品",
-      "summary": "蔚来创始人李斌发布2027年新年全员信。信中披露，2026年蔚来、乐道、萤火虫三品牌共交付404,451台，同比增长24.1%，创历史新高，下半年终端交付量和成交均价均超过主流豪华品牌。技术方面，神玑芯片公司已完成独立拆分及两轮融资，5nm智驾芯片NX9031X累计装车超50万颗；自研大圆柱电池已小规模生产，计划今年量产上车。展望2027年，李斌预计Q4纯电新车渗透率有望突破三分之二。新一年蔚来将上市第三代ES6，乐道二季度推出智能双舱中大型SUV；同时推动AI Native CBU经营六层架构全面落地，至少新建1000座换电站，并将SKY门店扩至220家以上。",
+      "summary": "美国总统特朗普1日对美国媒体说，对伊朗的军事打击“远未结束”。行动动用了B-1轰炸机，B-2轰炸机已准备就绪，如有需要随时出动。他说，打败伊朗比达成协议更容易。（新华社）",
       "score": 4,
       "score_breakdown": [
         {
@@ -267,24 +59,24 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798799273,
+      "ts": 1798855424,
       "symbols": [],
       "related": [],
       "evidence": [
         {
-          "title": "李斌2027新年全员信：预计Q4纯电渗透率有望破三分之二，今年大圆柱电池量产、再建千座换电站",
+          "title": "美国总统特朗普：对伊朗的军事打击“远未结束”，B-2轰炸机已准备就绪",
           "source": "华尔街见闻",
-          "time": "01-01 18:27",
-          "ts": 1798799273,
-          "url": "https://wallstreetcn.com/livenews/3224625"
+          "time": "01-02 10:03",
+          "ts": 1798855424,
+          "url": "https://wallstreetcn.com/livenews/3224763"
         }
       ]
     },
     {
-      "id": "cec0cda314d588",
-      "title": "中国机电产品进出口商会回应美方将《2026年网联汽车安全法案》签署成法：严重关切和坚决反对",
+      "id": "2c605e6acf3b65",
+      "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
       "topic": "市场快讯",
-      "summary": "12月30日，美方将《2026年网联汽车安全法案》签署成法。该法以“国家安全”为名，行产业保护之实，对中国网联汽车及相关软硬件企业设置系统性市场准入壁垒。中国机电商会对此表示严重关切和坚决反对。",
+      "summary": "当地时间2日凌晨，伊朗塔司尼姆通讯社报道称，伊朗前最高国家安全委员会秘书赛义德·贾利利在稍早前的美以对伊朗的空袭中死亡。赛义德·贾利利曾于2007年至2013年期间担任伊朗最高国家安全委员会秘书。曾任伊朗核问题谈判代表、伊朗外交部副部长等职务。（央视新闻）",
       "score": 4,
       "score_breakdown": [
         {
@@ -318,75 +110,24 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798790966,
+      "ts": 1798855408,
       "symbols": [],
       "related": [],
       "evidence": [
         {
-          "title": "中国机电产品进出口商会回应美方将《2026年网联汽车安全法案》签署成法：严重关切和坚决反对",
+          "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
           "source": "华尔街见闻",
-          "time": "01-01 16:09",
-          "ts": 1798790966,
-          "url": "https://wallstreetcn.com/livenews/3224608"
+          "time": "01-02 10:03",
+          "ts": 1798855408,
+          "url": "https://wallstreetcn.com/livenews/3224762"
         }
       ]
     },
     {
-      "id": "cc64469cbaab24",
-      "title": "美国的橱柜和浴室柜关税将提高一倍至50%",
-      "topic": "宏观利率与政策",
-      "summary": "美国对进口橱柜和浴室柜征收的关税定于1月1日翻倍至50%，比原定时间晚一年。某些软体木制品的关税将从25%提高到30%。",
-      "score": 4,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 3,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798788319,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "美国的橱柜和浴室柜关税将提高一倍至50%",
-          "source": "华尔街见闻",
-          "time": "01-01 15:25",
-          "ts": 1798788319,
-          "url": "https://wallstreetcn.com/livenews/3224604"
-        }
-      ]
-    },
-    {
-      "id": "7c6fe8224201ce",
-      "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+      "id": "3727e24204d75e",
+      "title": "伊朗军方宣布对侵略者发动大规模无人机打击行动",
       "topic": "市场快讯",
-      "summary": "中国汽车工业协会发布声明表示，坚决反对美国《2026年网联汽车安全法案》签署成法，坚决支持中国政府采取必要措施，维护中国汽车产业合法权益，呼吁国际同仁深化沟通协作，共同维护全球汽车产业链供应链安全稳定。（新华社）",
+      "summary": "据伊朗媒体2日报道，伊朗军方宣布对侵略者发动大规模无人机打击行动。（新华社）",
       "score": 4,
       "score_breakdown": [
         {
@@ -420,24 +161,24 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798781707,
+      "ts": 1798854527,
       "symbols": [],
       "related": [],
       "evidence": [
         {
-          "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+          "title": "伊朗军方宣布对侵略者发动大规模无人机打击行动",
           "source": "华尔街见闻",
-          "time": "01-01 13:35",
-          "ts": 1798781707,
-          "url": "https://wallstreetcn.com/livenews/3224595"
+          "time": "01-02 09:48",
+          "ts": 1798854527,
+          "url": "https://wallstreetcn.com/livenews/3224756"
         }
       ]
     },
     {
-      "id": "a0a2de275f157f",
-      "title": "北京链家研究院：2026年北京二手住宅网签量同比增长4%，年度交易规模为近五年新高",
+      "id": "5e93835dbed7ec",
+      "title": "以色列媒体称美军打击伊朗镐山",
       "topic": "市场快讯",
-      "summary": "北京链家研究院根据北京市住建委官网数据统计，2026年12月北京市二手住宅网签量为15524套，同比下降9.7%，环比增长3.9%。2026年北京市二手住宅网签量约18.1万套，与2025年相比增长4.0%，年度交易规模为近五年最高水平。北京链家研究院分析师冷会表示，综合来看，2026年二手房市场总体表现良好，交易规模创下五年新高，年内价格走势保持稳定。",
+      "summary": "以色列媒体1月2日称，美军打击了伊朗镐山。镐山位于伊朗中部伊斯法罕省纳坦兹核设施附近，被认为是伊朗最坚固的地下核设施之一。特朗普此前已多次威胁要对镐山地下核设施发动打击。（新华社）",
       "score": 4,
       "score_breakdown": [
         {
@@ -471,24 +212,24 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798776486,
+      "ts": 1798853734,
       "symbols": [],
       "related": [],
       "evidence": [
         {
-          "title": "北京链家研究院：2026年北京二手住宅网签量同比增长4%，年度交易规模为近五年新高",
+          "title": "以色列媒体称美军打击伊朗镐山",
           "source": "华尔街见闻",
-          "time": "01-01 12:08",
-          "ts": 1798776486,
-          "url": "https://wallstreetcn.com/livenews/3224589"
+          "time": "01-02 09:35",
+          "ts": 1798853734,
+          "url": "https://wallstreetcn.com/livenews/3224752"
         }
       ]
     },
     {
-      "id": "0f1c9f940dd4a1",
-      "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+      "id": "7f4d5e37c2d29f",
+      "title": "特朗普将于今晚22时召开记者会",
       "topic": "市场快讯",
-      "summary": "问：美东时间12月31日，白宫网站发布新闻稿，宣布美国总统特朗普已于12月30日签署《2026年网联汽车安全法案》，请问中方对此有何评论？ 答：我们注意到有关情况。此前中方已多次充分表达对该法案的严正立场。中方重申，美方做法是典型的单边主义、保护主义措施，严重违反世贸组织最惠国待遇、国民待遇等基本原则，性质极其恶劣。对美国国会执意推动出台相关法案我们坚决反对，将坚决采取反制措施，坚定维护国家主权、安全、发展利益，切实保护中国企业的正当权益。中方将适时公布反制措施。",
+      "summary": "美国总统特朗普：当地时间明天上午9点（北京时间今晚22:00）将举行新闻发布会。美军参谋长联席会议主席凯恩、美国国防部长赫格塞思、中央情报局局长约翰·拉特克利夫以及国家情报总监杰伊·克莱顿将出席，介绍并记录对伊朗的袭击。",
       "score": 4,
       "score_breakdown": [
         {
@@ -522,24 +263,24 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798776077,
+      "ts": 1798853136,
       "symbols": [],
       "related": [],
       "evidence": [
         {
-          "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+          "title": "特朗普将于今晚22时召开记者会",
           "source": "华尔街见闻",
-          "time": "01-01 12:01",
-          "ts": 1798776077,
-          "url": "https://wallstreetcn.com/livenews/3224588"
+          "time": "01-02 09:25",
+          "ts": 1798853136,
+          "url": "https://wallstreetcn.com/livenews/3224749"
         }
       ]
     },
     {
-      "id": "9c81c11118d157",
-      "title": "上海2026全年二手房成交突破29万套，创下近5年来新高",
+      "id": "0ea3abd951f43f",
+      "title": "美媒称美军对伊朗使用“炸弹之母”，为美军十年来首次使用该炸弹",
       "topic": "市场快讯",
-      "summary": "安居客上海统计显示，全年内累计网签292418套（含商业），比2025年多卖38303套，同比增长约15%，创下近5年来新高。其中，12月单月二手房成交24183套（含商业），已连续10个月突破2.3万套、连续3个月突破2.4万套。房价方面，国家统计局数据显示，自2026年2月以来，上海二手房价连续10个月环比上涨，并在同年9月首次实现同比回升、到11月同比涨幅扩大至3.3%。（一财）",
+      "summary": "美国媒体1日援引美军官员的话报道，美军在对伊朗军事行动中使用了被称为“炸弹之母”的GBU-43炸弹，这是美军十年来首次使用该炸弹。上一次是2017年在阿富汗，针对极端组织“伊斯兰国”的一处地下设施。炸弹是从一架美军C-130飞机上投放到伊朗伊斯兰革命卫队基地的。（新华社）",
       "score": 4,
       "score_breakdown": [
         {
@@ -573,24 +314,24 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798769817,
+      "ts": 1798852989,
       "symbols": [],
       "related": [],
       "evidence": [
         {
-          "title": "上海2026全年二手房成交突破29万套，创下近5年来新高",
+          "title": "美媒称美军对伊朗使用“炸弹之母”，为美军十年来首次使用该炸弹",
           "source": "华尔街见闻",
-          "time": "01-01 10:16",
-          "ts": 1798769817,
-          "url": "https://wallstreetcn.com/livenews/3224574"
+          "time": "01-02 09:23",
+          "ts": 1798852989,
+          "url": "https://wallstreetcn.com/livenews/3224748"
         }
       ]
     },
     {
-      "id": "7f59715386cc3c",
-      "title": "特朗普称对伊朗没有迫在眉睫的行动",
+      "id": "39f80aeb8dc194",
+      "title": "伊朗对美以发动代号为“明确胜利”的首轮反击",
       "topic": "市场快讯",
-      "summary": "当地时间2026年12月31日晚，美国总统特朗普在被媒体问及“伊朗南部多地据报发生爆炸”一事时表示，自己“尚未听说此事”，并称“没有迫在眉睫的行动”。被问及是否在筹划恢复对伊朗的打击时，特朗普称“无可奉告”。（CCTV国际时讯）",
+      "summary": "据伊朗伊斯兰共和国广播电视台2日报道，伊朗伊斯兰革命卫队当天发表声明说，革命卫队已启动代号为“明确胜利”的军事行动，对美国和以色列目标发动首轮反击。（新华社）",
       "score": 4,
       "score_breakdown": [
         {
@@ -624,169 +365,16 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798768430,
+      "ts": 1798851437,
       "symbols": [],
       "related": [],
       "evidence": [
         {
-          "title": "特朗普称对伊朗没有迫在眉睫的行动",
+          "title": "伊朗对美以发动代号为“明确胜利”的首轮反击",
           "source": "华尔街见闻",
-          "time": "01-01 09:53",
-          "ts": 1798768430,
-          "url": "https://wallstreetcn.com/livenews/3224569"
-        }
-      ]
-    },
-    {
-      "id": "61a78ed23eea73",
-      "title": "法院裁定：恒大地产集团破产",
-      "topic": "市场快讯",
-      "summary": "据广州中级人民法院公告，法院于2026年8月21日裁定受理恒大地产集团有限公司破产清算一案，并指定清算组担任管理人。经专项审计及实际清查，恒大地产不能清偿到期债务，且资产不足以清偿全部债务，无人提出重整或和解申请。依照《中华人民共和国企业破产法》相关规定，广州中院于2026年12月31日裁定，宣告恒大地产集团有限公司破产。（一财）",
-      "score": 4,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 3,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798762411,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "法院裁定：恒大地产集团破产",
-          "source": "华尔街见闻",
-          "time": "01-01 08:13",
-          "ts": 1798762411,
-          "url": "https://wallstreetcn.com/livenews/3224556"
-        }
-      ]
-    },
-    {
-      "id": "fd8ace3dc4bd53",
-      "title": "白银创历史最差年度表现",
-      "topic": "市场快讯",
-      "summary": "周四（12月31日）纽约尾盘，现货黄金涨1.49%，报3577.76美元/盎司，12月份累计下跌1.34%，四季度累计下跌13.94%，2026年累计下跌将近17.17%，（至少）创2013年以来最大年度跌幅，结束之前连续三年上涨的趋势，1月29日曾涨至5595.47美元创历史最高。 现货白银涨4.44%，报42.2793美元/盎司，12月份累跌1.68%，四季度累跌30.03%，全年累跌超41%——这是LSEG自1983年有数据记录以来最大年度跌幅，1月29日也曾涨至121.6540美元创历史最高。 COMEX铜期货涨9.97%，报6.0260美元/磅，北京时间10:00曾开启一波短线拉升行",
-      "score": 4,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 3,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798757211,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "白银创历史最差年度表现",
-          "source": "华尔街见闻",
-          "time": "01-01 06:46",
-          "ts": 1798757211,
-          "url": "https://wallstreetcn.com/livenews/3224488"
-        }
-      ]
-    },
-    {
-      "id": "fb90695357f03b",
-      "title": "标普收跌0.9%连涨四年，纳斯达克100指数四季度跌超10%",
-      "topic": "AI算力与科技产品",
-      "summary": "标普500指数收跌65.83点，跌幅0.90%，报7265.61点，12月份累计下跌1.08%连跌三个月，四季度回撤5.04%，2026年累涨6.14%，此前三年先后涨24.23%、23.31%、16.39%。 道琼斯工业平均指数收跌441.73点，跌幅0.88%，报49520.78点，12月累跌2.56%连跌两个月，四季度跌2.72%连跌两个季度，全年涨3.03%连续第四年走高。 纳斯达克综合指数（纳指）收跌236.651点，跌幅0.96%，报24493.168点，12月涨0.06%，四季度累跌8.82%，全年涨5.38%连涨四年。 纳斯达克100指数收跌290.823点，跌幅1.06%，报",
-      "score": 4,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 3,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798750816,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "标普收跌0.9%连涨四年，纳斯达克100指数四季度跌超10%",
-          "source": "华尔街见闻",
-          "time": "01-01 05:00",
-          "ts": 1798750816,
-          "url": "https://wallstreetcn.com/livenews/3224517"
+          "time": "01-02 08:57",
+          "ts": 1798851437,
+          "url": "https://wallstreetcn.com/livenews/3224736"
         }
       ]
     },
@@ -1427,10 +1015,10 @@
       ]
     },
     {
-      "id": "3266f7eba12c61",
-      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
-      "topic": "AI算力与科技产品",
-      "summary": "The upside potential from Alphabet’s AI investments could far outpace market share declines from Google Search.",
+      "id": "4fd5e8de5cabf1",
+      "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+      "topic": "市场快讯",
+      "summary": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
       "score": 3,
       "score_breakdown": [
         {
@@ -1464,20 +1052,41 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798821302,
+      "ts": 1798854061,
       "symbols": [
-        "GOOGL"
+        "MSFT",
+        "MU"
       ],
       "related": [
         {
-          "symbol": "GOOGL",
-          "name": "谷歌",
+          "symbol": "MSFT",
+          "name": "微软",
           "market": "US",
-          "change": -0.28,
+          "change": -1.05,
           "date": "2026-12-31",
-          "observed_ts": 1798750800,
+          "observed_ts": 1798750801,
           "source": "Yahoo Finance 日线",
           "ranks": [],
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        },
+        {
+          "symbol": "MU",
+          "name": "美光科技",
+          "market": "US",
+          "change": -2.61,
+          "date": "2026-12-31",
+          "observed_ts": 1798750801,
+          "source": "Yahoo Finance 日线",
+          "ranks": [
+            "成交额"
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": -2.61,
+            "difference_pp": 0.0
+          },
           "timing": "after",
           "timing_label": "资讯发布在行情交易日之后",
           "movement_points": 0
@@ -1485,19 +1094,19 @@
       ],
       "evidence": [
         {
-          "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+          "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
           "source": "Yahoo Finance",
-          "time": "01-02 00:35",
-          "ts": 1798821302,
-          "url": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/?.tsrc=rss"
+          "time": "01-02 09:41",
+          "ts": 1798854061,
+          "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/?.tsrc=rss"
         }
       ]
     },
     {
-      "id": "d5e29e8f47dc34",
-      "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
-      "topic": "AI算力与科技产品",
-      "summary": "A brutal quarter flattened nearly every major semiconductor name, yet two companies with almost nothing in common escaped. One builds AI silicon for hyperscalers, the other sells to carmakers and factories. Their paths to safety split sharp",
+      "id": "a35c2b09e921e4",
+      "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+      "topic": "市场快讯",
+      "summary": "Lisa Su bet the company on a turnaround when few believed in it, and patient shareholders got paid far beyond what the market delivered. Now a steep valuation and a quiet portfolio risk raise a harder question about what to do next.",
       "score": 3,
       "score_breakdown": [
         {
@@ -1531,16 +1140,16 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798820858,
+      "ts": 1798844869,
       "symbols": [
-        "AVGO"
+        "AMD"
       ],
       "related": [
         {
-          "symbol": "AVGO",
-          "name": "博通",
+          "symbol": "AMD",
+          "name": "AMD",
           "market": "US",
-          "change": -1.74,
+          "change": -1.41,
           "date": "2026-12-31",
           "observed_ts": 1798750801,
           "source": "Yahoo Finance 日线",
@@ -1552,19 +1161,19 @@
       ],
       "evidence": [
         {
-          "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+          "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
           "source": "Yahoo Finance",
-          "time": "01-02 00:27",
-          "ts": 1798820858,
-          "url": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/?.tsrc=rss"
+          "time": "01-02 07:07",
+          "ts": 1798844869,
+          "url": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/?.tsrc=rss"
         }
       ]
     },
     {
-      "id": "ff82e8dfaa9529",
-      "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
-      "topic": "市场快讯",
-      "summary": "Nvidia’s pricing power may be intact despite increased competition.",
+      "id": "293f519b4e03be",
+      "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+      "topic": "财报与业绩",
+      "summary": "Despite the Jensen Huang debacle and concerns over whether Nvidia violated export controls, Nvidia actually raised its forward guidance in November.",
       "score": 3,
       "score_breakdown": [
         {
@@ -1598,7 +1207,7 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798820403,
+      "ts": 1798843982,
       "symbols": [
         "NVDA"
       ],
@@ -1611,7 +1220,14 @@
           "date": "2026-12-31",
           "observed_ts": 1798750800,
           "source": "Yahoo Finance 日线",
-          "ranks": [],
+          "ranks": [
+            "成交额"
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": -1.33,
+            "difference_pp": 0.0
+          },
           "timing": "after",
           "timing_label": "资讯发布在行情交易日之后",
           "movement_points": 0
@@ -1619,19 +1235,19 @@
       ],
       "evidence": [
         {
-          "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
+          "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
           "source": "Yahoo Finance",
-          "time": "01-02 00:20",
-          "ts": 1798820403,
-          "url": "https://www.fool.com/investing/2027/01/01/elon-musk-just-delivered-fantastic-news-for-nvidia-stock-investors/?.tsrc=rss"
+          "time": "01-02 06:53",
+          "ts": 1798843982,
+          "url": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss"
         }
       ]
     },
     {
-      "id": "dc515718bc3952",
-      "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
+      "id": "794671d82fb0a7",
+      "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
       "topic": "财报与业绩",
-      "summary": "Micron closed 2026 with record sales and a sold-out 2027 order book, yet its shares sit well below their autumn peak. What is the market sensing in the company's own commentary that the headline numbers hide?",
+      "summary": "Key TakeawaysNvidia (NVDA) closed at $134. 85 on December 31.",
       "score": 3,
       "score_breakdown": [
         {
@@ -1665,141 +1281,7 @@
         "angle": "比较实际业绩、市场预期与指引，区分同比和环比。",
         "checks": "报告期；币种；GAAP或非GAAP；预期来源。"
       },
-      "ts": 1798819664,
-      "symbols": [
-        "MU"
-      ],
-      "related": [
-        {
-          "symbol": "MU",
-          "name": "美光科技",
-          "market": "US",
-          "change": -2.61,
-          "date": "2026-12-31",
-          "observed_ts": 1798750801,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "资讯发布在行情交易日之后",
-          "movement_points": 0
-        }
-      ],
-      "evidence": [
-        {
-          "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
-          "source": "Yahoo Finance",
-          "time": "01-02 00:07",
-          "ts": 1798819664,
-          "url": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/?.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "id": "56bbb5b416678c",
-      "title": "Tesla's European Comeback Could Get Another Boost",
-      "topic": "市场快讯",
-      "summary": "Don't overlook Tesla's assisted-driving progress in Europe.",
-      "score": 3,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 2,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798819501,
-      "symbols": [
-        "TSLA"
-      ],
-      "related": [
-        {
-          "symbol": "TSLA",
-          "name": "特斯拉",
-          "market": "US",
-          "change": 0.63,
-          "date": "2026-12-31",
-          "observed_ts": 1798750801,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "资讯发布在行情交易日之后",
-          "movement_points": 0
-        }
-      ],
-      "evidence": [
-        {
-          "title": "Tesla's European Comeback Could Get Another Boost",
-          "source": "Yahoo Finance",
-          "time": "01-02 00:05",
-          "ts": 1798819501,
-          "url": "https://www.fool.com/investing/2027/01/01/tesla-s-european-comeback-could-get-another-boost/?.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "id": "5ff930a2c0e82d",
-      "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year",
-      "topic": "AI算力与科技产品",
-      "summary": "Nvidia still dominates the AI headlines, yet a Houston company that hangs wire and builds substations has quietly outrun it for years. Its valuation now leaves almost no margin for error, and one delay could end the streak.",
-      "score": 3,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 2,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798819071,
+      "ts": 1798843816,
       "symbols": [
         "NVDA"
       ],
@@ -1812,7 +1294,14 @@
           "date": "2026-12-31",
           "observed_ts": 1798750800,
           "source": "Yahoo Finance 日线",
-          "ranks": [],
+          "ranks": [
+            "成交额"
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": -1.33,
+            "difference_pp": 0.0
+          },
           "timing": "after",
           "timing_label": "资讯发布在行情交易日之后",
           "movement_points": 0
@@ -1820,19 +1309,19 @@
       ],
       "evidence": [
         {
-          "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year",
+          "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
           "source": "Yahoo Finance",
-          "time": "01-01 23:57",
-          "ts": 1798819071,
-          "url": "https://247wallst.com/investing/2027/01/01/this-1-power-stock-has-beaten-nvidia-since-2021-and-just-had-its-8th-straight-up-year/?.tsrc=rss"
+          "time": "01-02 06:50",
+          "ts": 1798843816,
+          "url": "https://www.tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270101-5h2mh6hg&.tsrc=rss"
         }
       ]
     },
     {
-      "id": "655c6362208938",
-      "title": "$6K/month teaching Microsoft Excel",
+      "id": "66ca15408ff1a9",
+      "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
       "topic": "市场快讯",
-      "summary": "how does this simple excel practice page make over $6K/month?",
+      "summary": "Steve Ballmer was 24 when he left Stanford's business school for a $50,000 job at Microsoft, then about 30 people. His parents did not know what software was. Here is the deal he took, the dinner that kept him there, what the stake is worth",
       "score": 3,
       "score_breakdown": [
         {
@@ -1866,7 +1355,7 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798817646,
+      "ts": 1798842180,
       "symbols": [
         "MSFT"
       ],
@@ -1887,19 +1376,19 @@
       ],
       "evidence": [
         {
-          "title": "$6K/month teaching Microsoft Excel",
+          "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
           "source": "Yahoo Finance",
-          "time": "01-01 23:34",
-          "ts": 1798817646,
-          "url": "https://starterstory.videonest.co/videos/1787633/6k-month-teaching-microsoft-excel-iX2hC3YLw3?.tsrc=rss"
+          "time": "01-02 06:23",
+          "ts": 1798842180,
+          "url": "https://247wallst.com/investing/2027/01/01/steve-ballmer-was-24-in-1980-when-he-told-his-parents-he-was-leaving-stanford-for-a-software-company-his-father-asked-what-software-was-his-microsoft-stake-is-now-worth-about-150-billion/?.tsrc=rss"
         }
       ]
     },
     {
-      "id": "cefccf59f3a7e2",
-      "title": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia",
+      "id": "288c3c794b3772",
+      "title": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
       "topic": "市场快讯",
-      "summary": "Key TakeawaysGavin Baker says Grok 5 is underappreciated, and he expects SpaceX to keep more of its computing power for itself as a result. That’s good news for Nvidia either way: SpaceX builds on its chips, and so do CoreWeave and Nebius, ",
+      "summary": "Key TakeawaysModerna (MRNA) closed at $255. 01 on December 31 after gaining approximately 765% in 2026.",
       "score": 3,
       "score_breakdown": [
         {
@@ -1933,18 +1422,18 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798816835,
+      "ts": 1798839334,
       "symbols": [
-        "NVDA"
+        "LLY"
       ],
       "related": [
         {
-          "symbol": "NVDA",
-          "name": "英伟达",
+          "symbol": "LLY",
+          "name": "礼来",
           "market": "US",
-          "change": -1.33,
+          "change": -0.93,
           "date": "2026-12-31",
-          "observed_ts": 1798750800,
+          "observed_ts": 1798750816,
           "source": "Yahoo Finance 日线",
           "ranks": [],
           "timing": "after",
@@ -1954,19 +1443,19 @@
       ],
       "evidence": [
         {
-          "title": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia",
+          "title": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
           "source": "Yahoo Finance",
-          "time": "01-01 23:20",
-          "ts": 1798816835,
-          "url": "https://www.tikr.com/blog/grok-5-feels-underappreciated-by-the-market-per-gavin-baker-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-234c7v8m&.tsrc=rss"
+          "time": "01-02 05:35",
+          "ts": 1798839334,
+          "url": "https://www.tikr.com/blog/moderna-is-going-to-be-the-most-valuable-drug-company-in-the-world-per-steve-weiss-eli-lilly-stands-in-the-way?ref=yahoofinance&tlnk=yf-270101-j26829xc&.tsrc=rss"
         }
       ]
     },
     {
-      "id": "4c535966ad827e",
-      "title": "比亚迪参与试点中国汽车上下游产业链自然相关风险管理TNFD项目",
-      "topic": "市场快讯",
-      "summary": "近日，中国自然向好联盟（CNPA）正式发布《中国汽车上下游产业链自然相关风险管理TNFD项目白皮书》。该项目由CNPA高端制造和供应链工作组发起，中信特钢、舍弗勒、比亚迪三家企业参与试点，绿维易新（上海）生态科技有限公司提供技术支持，旨在探索TNFD框架在中国汽车产业链中的实践应用，为汽车制造及上下游企业开展自然相关风险管理提供参考。",
+      "id": "a9238042a06f20",
+      "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+      "topic": "AI算力与科技产品",
+      "summary": "Apple Inc. has delivered a strong share price run over the past few years, and with the stock closing at US$337.33 most recently, the question for you is whether that price still lines up with the cash the business is expected to generate. ",
       "score": 3,
       "score_breakdown": [
         {
@@ -2000,74 +1489,7 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798812936,
-      "symbols": [
-        "1211.HK"
-      ],
-      "related": [
-        {
-          "symbol": "1211.HK",
-          "name": "比亚迪股份",
-          "market": "HK",
-          "change": 1.01,
-          "date": "2026-12-31",
-          "observed_ts": 1798690108,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "资讯发布在行情交易日之后",
-          "movement_points": 0
-        }
-      ],
-      "evidence": [
-        {
-          "title": "比亚迪参与试点中国汽车上下游产业链自然相关风险管理TNFD项目",
-          "source": "华尔街见闻",
-          "time": "01-01 22:15",
-          "ts": 1798812936,
-          "url": "https://wallstreetcn.com/livenews/3224646"
-        }
-      ]
-    },
-    {
-      "id": "a4aff3a5efcdfb",
-      "title": "黑客加紧开发漏洞利用工具，研究人员警告全球3.5亿部iPhone恐面临安全威胁",
-      "topic": "市场快讯",
-      "summary": "当地时间12月31日，移动安全公司iVerify和浏览器安全公司Report URI的研究人员警告，黑客正加紧开发一套漏洞利用工具，全球数亿部iPhone的安全或将受到威胁。两家公司向路透社提供的调查结果显示，一伙身份不明的黑客尝试将近期发现的两个漏洞串联起来，反复测试、改进恶意代码。研究人员将这套漏洞利用工具包命名为“d0wnp0ur”。一旦得手，黑客就有可能通过窃取网络流量数据，绕过密码、短信验证码乃至安全密钥等身份验证手段，直接登录受害者的账户。iVerify估计，全球仍有多达3.5亿部iPhone尚未升级至最新版iOS 27.3，相当于每3部在用的iPhone中就有1部可能受到d0wn",
-      "score": 3,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 2,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798779105,
+      "ts": 1798837605,
       "symbols": [
         "AAPL"
       ],
@@ -2080,27 +1502,34 @@
           "date": "2026-12-31",
           "observed_ts": 1798750801,
           "source": "Yahoo Finance 日线",
-          "ranks": [],
+          "ranks": [
+            "成交额"
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": -0.78,
+            "difference_pp": 0.0
+          },
           "timing": "after",
-          "timing_label": "同日资讯晚于行情快照",
+          "timing_label": "资讯发布在行情交易日之后",
           "movement_points": 0
         }
       ],
       "evidence": [
         {
-          "title": "黑客加紧开发漏洞利用工具，研究人员警告全球3.5亿部iPhone恐面临安全威胁",
-          "source": "华尔街见闻",
-          "time": "01-01 12:51",
-          "ts": 1798779105,
-          "url": "https://wallstreetcn.com/livenews/3224594"
+          "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+          "source": "Yahoo Finance",
+          "time": "01-02 05:06",
+          "ts": 1798837605,
+          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-210645981.html?.tsrc=rss"
         }
       ]
     },
     {
-      "id": "227b933ed6207c",
-      "title": "微信官宣新功能：公众号评论区能发语音了",
-      "topic": "市场快讯",
-      "summary": "1月1日，微信派发文宣布新功能：公众号评论区能发语音了。从页面显示来看，微信公众号文章底部的留言输入框新增了麦克风图标，与表情、图片功能并列。语音留言除了可以点击收听，还支持转文字。",
+      "id": "6626cddb41b67f",
+      "title": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
+      "topic": "AI算力与科技产品",
+      "summary": "Key TakeawaysDan Niles named Meta Platforms (META), Alphabet (GOOGL), Apple (AAPL), Amazon (AMZN), and three-month Treasury bills as his top picks for 2027. Niles believes Meta could benefit from lower AI infrastructure costs while AI agent",
       "score": 3,
       "score_breakdown": [
         {
@@ -2134,18 +1563,141 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798772753,
+      "ts": 1798837501,
       "symbols": [
-        "0700.HK"
+        "AAPL",
+        "AMZN",
+        "GOOGL",
+        "META"
       ],
       "related": [
         {
-          "symbol": "0700.HK",
-          "name": "腾讯控股",
-          "market": "HK",
-          "change": -1.08,
+          "symbol": "AAPL",
+          "name": "苹果",
+          "market": "US",
+          "change": -0.78,
           "date": "2026-12-31",
-          "observed_ts": 1798690108,
+          "observed_ts": 1798750801,
+          "source": "Yahoo Finance 日线",
+          "ranks": [
+            "成交额"
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": -0.78,
+            "difference_pp": 0.0
+          },
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        },
+        {
+          "symbol": "AMZN",
+          "name": "亚马逊",
+          "market": "US",
+          "change": -0.67,
+          "date": "2026-12-31",
+          "observed_ts": 1798750801,
+          "source": "Yahoo Finance 日线",
+          "ranks": [],
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "谷歌",
+          "market": "US",
+          "change": -0.28,
+          "date": "2026-12-31",
+          "observed_ts": 1798750800,
+          "source": "Yahoo Finance 日线",
+          "ranks": [],
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        },
+        {
+          "symbol": "META",
+          "name": "Meta",
+          "market": "US",
+          "change": -0.29,
+          "date": "2026-12-31",
+          "observed_ts": 1798750801,
+          "source": "Yahoo Finance 日线",
+          "ranks": [
+            "成交额"
+          ],
+          "comparison": {
+            "source": "东方财富",
+            "change": -0.29,
+            "difference_pp": 0.0
+          },
+          "timing": "after",
+          "timing_label": "资讯发布在行情交易日之后",
+          "movement_points": 0
+        }
+      ],
+      "evidence": [
+        {
+          "title": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
+          "source": "Yahoo Finance",
+          "time": "01-02 05:05",
+          "ts": 1798837501,
+          "url": "https://www.tikr.com/blog/opinion-meta-could-benefit-from-an-ai-bust-per-dan-niles-here-are-his-other-2027-picks?ref=yahoofinance&tlnk=yf-270101-3f772mxp&.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "id": "976da7b6bfb02e",
+      "title": "1 Reason to Buy Amazon Stock for the New Year",
+      "topic": "AI算力与科技产品",
+      "summary": "Shoppers are starting to let AI agents buy for them, and Amazon is positioning itself to benefit.",
+      "score": 3,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 2,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798836601,
+      "symbols": [
+        "AMZN"
+      ],
+      "related": [
+        {
+          "symbol": "AMZN",
+          "name": "亚马逊",
+          "market": "US",
+          "change": -0.67,
+          "date": "2026-12-31",
+          "observed_ts": 1798750801,
           "source": "Yahoo Finance 日线",
           "ranks": [],
           "timing": "after",
@@ -2155,299 +1707,19 @@
       ],
       "evidence": [
         {
-          "title": "微信官宣新功能：公众号评论区能发语音了",
-          "source": "华尔街见闻",
-          "time": "01-01 11:05",
-          "ts": 1798772753,
-          "url": "https://wallstreetcn.com/livenews/3224579"
-        }
-      ]
-    },
-    {
-      "id": "5af47df830a3b5",
-      "title": "何小鹏新年致辞：2027年期望海外销量翻倍以上增长，图灵AI智驾陆续登陆欧洲、东南亚、中东等",
-      "topic": "AI算力与科技产品",
-      "summary": "小鹏汽车董事长何小鹏发微博称，2026年小鹏汽车已进入全球85个国家和地区，12月交付量再创新高，连续2个月超6万台，单月、季度及全年交付量均创历史新高；机器人IRON已下线，Robotaxi也在广州正式面向公众开放。2027年，小鹏将推出更多面向全球市场的新车型，期望海外销量实现翻倍以上增长，同时推动图灵AI智驾陆续在欧洲、东南亚、中东等更多国家和地区开放。此外，小鹏机器人将走进汽车门店、机场等日常场景，公司也将围绕图灵芯片、第二代VLA等物理AI技术与更多全球合作伙伴开展开放合作。",
-      "score": 3,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 2,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798769244,
-      "symbols": [
-        "TSLA"
-      ],
-      "related": [
-        {
-          "symbol": "TSLA",
-          "name": "特斯拉",
-          "market": "US",
-          "change": 0.63,
-          "date": "2026-12-31",
-          "observed_ts": 1798750801,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "同日资讯晚于行情快照",
-          "movement_points": 0
-        }
-      ],
-      "evidence": [
-        {
-          "title": "何小鹏新年致辞：2027年期望海外销量翻倍以上增长，图灵AI智驾陆续登陆欧洲、东南亚、中东等",
-          "source": "华尔街见闻",
-          "time": "01-01 10:07",
-          "ts": 1798769244,
-          "url": "https://wallstreetcn.com/livenews/3224572"
-        }
-      ]
-    },
-    {
-      "id": "9b336dd16712a4",
-      "title": "马斯克转发SemiAnalysis创始人帖文，否认Grok 5“蒸馏”自Anthropic模型",
-      "topic": "AI算力与科技产品",
-      "summary": "针对外界关于xAI旗下大模型Grok 5“蒸馏”自Anthropic模型的传闻，知名半导体与AI研究机构SemiAnalysis创始人Dylan Patel在社交平台发文反驳称，Grok 5显然并非蒸馏产物。Patel指出，Grok 5在GDPx基准测试各领域的得分分布与Anthropic截然不同，实际交互体验也存在明显差异；此外，团队所做的失效模式分析显示，两者的出错逻辑大相径庭。埃隆·马斯克随后转发该帖文并回应“确实如此”。",
-      "score": 3,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 2,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798765369,
-      "symbols": [
-        "TSLA"
-      ],
-      "related": [
-        {
-          "symbol": "TSLA",
-          "name": "特斯拉",
-          "market": "US",
-          "change": 0.63,
-          "date": "2026-12-31",
-          "observed_ts": 1798750801,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "同日资讯晚于行情快照",
-          "movement_points": 0
-        }
-      ],
-      "evidence": [
-        {
-          "title": "马斯克转发SemiAnalysis创始人帖文，否认Grok 5“蒸馏”自Anthropic模型",
-          "source": "华尔街见闻",
-          "time": "01-01 09:02",
-          "ts": 1798765369,
-          "url": "https://wallstreetcn.com/livenews/3224563"
-        }
-      ]
-    },
-    {
-      "id": "3eb822fe6d69ea",
-      "title": "2026年莫德纳涨约765%，在标普、纳指100成分股中领跑，耐克连跌五年",
-      "topic": "市场快讯",
-      "summary": "2026年，标普500指数的所有成分股中，莫德纳累计上涨764.73%，Okta、戴尔科技、闪迪至少涨182%，派拓网络、Fortinet、美光科技、Bloom能源至少涨超136%表现第八，AMD涨117.77%，希捷科技涨118.9%，惠与HPE涨105.8%，西部数据涨101.18%，迈威尔科技涨83.37%表现靠前。 奈飞累计下跌33.51%跌幅靠前，网红券商Robinhood跌38.14%，Adobe跌42.34%，Salesforce跌42.23%连跌三年，美国雅宝跌41.88%，甲骨文跌42.31%，第一太阳能跌43.71%，耐克跌47.11%连跌五年，波士顿科学跌51.86%，R",
-      "score": 3,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 2,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798757591,
-      "symbols": [
-        "AMD",
-        "MU",
-        "NVDA"
-      ],
-      "related": [
-        {
-          "symbol": "AMD",
-          "name": "AMD",
-          "market": "US",
-          "change": -1.41,
-          "date": "2026-12-31",
-          "observed_ts": 1798750801,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "同日资讯晚于行情快照",
-          "movement_points": 0
-        },
-        {
-          "symbol": "MU",
-          "name": "美光科技",
-          "market": "US",
-          "change": -2.61,
-          "date": "2026-12-31",
-          "observed_ts": 1798750801,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "同日资讯晚于行情快照",
-          "movement_points": 0
-        },
-        {
-          "symbol": "NVDA",
-          "name": "英伟达",
-          "market": "US",
-          "change": -1.33,
-          "date": "2026-12-31",
-          "observed_ts": 1798750800,
-          "source": "Yahoo Finance 日线",
-          "ranks": [],
-          "timing": "after",
-          "timing_label": "同日资讯晚于行情快照",
-          "movement_points": 0
-        }
-      ],
-      "evidence": [
-        {
-          "title": "2026年莫德纳涨约765%，在标普、纳指100成分股中领跑，耐克连跌五年",
-          "source": "华尔街见闻",
-          "time": "01-01 06:53",
-          "ts": 1798757591,
-          "url": "https://wallstreetcn.com/livenews/3224549"
-        }
-      ]
-    },
-    {
-      "id": "8ba372ce8052e9",
-      "title": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
-      "topic": "AI算力与科技产品",
-      "summary": "History has an uncanny ability to forecast the future on Wall Street.",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798820762,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
+          "title": "1 Reason to Buy Amazon Stock for the New Year",
           "source": "Yahoo Finance",
-          "time": "01-02 00:26",
-          "ts": 1798820762,
-          "url": "https://www.fool.com/investing/2027/01/01/wall-street-entering-2027-with-15-trillion-bubble-not-ai-bursting-before-our-eyes/?.tsrc=rss"
+          "time": "01-02 04:50",
+          "ts": 1798836601,
+          "url": "https://www.fool.com/investing/2027/01/01/1-reason-to-buy-amazon-stock-for-the-new-year/?.tsrc=rss"
         }
       ]
     },
     {
-      "id": "f3940179f068fa",
-      "title": "Lucid Lost 75% in 2026. Its Q4 Delivery Report Is 2027’s First Test",
+      "id": "8641f0d3dce256",
+      "title": "京沪二手房成交量创近5年新高",
       "topic": "市场快讯",
-      "summary": "Key TakeawaysLucid stock fell 74. 7% in 2026, far worse than Rivian’s 34.",
+      "summary": "北京链家研究院提供的数据显示，2026年北京市二手住宅网签量约18.1万套，与2025年相比增长4.0%，年度交易规模为近五年最高水平。北京链家研究院分析师冷会称，2026年度北京二手住宅市场热度总体较高，月均网签量约1.5万套，绝大多数月份网签量都高于去年同期，部分月份达到近五年同期最高水平。年内价格走势总体平稳，12月成交均价与年初时基本持平，止跌回稳态势整体延续。",
       "score": 1,
       "score_breakdown": [
         {
@@ -2481,2056 +1753,1138 @@
         "angle": "写清主体、事件、时间及已知事实，再补充背景。",
         "checks": "原文及发布时间；行情口径；避免因果推断。"
       },
-      "ts": 1798819692,
+      "ts": 1798855093,
       "symbols": [],
       "related": [],
       "evidence": [
         {
-          "title": "Lucid Lost 75% in 2026. Its Q4 Delivery Report Is 2027’s First Test",
+          "title": "京沪二手房成交量创近5年新高",
+          "source": "华尔街见闻",
+          "time": "01-02 09:58",
+          "ts": 1798855093,
+          "url": "https://wallstreetcn.com/livenews/3224761"
+        }
+      ]
+    },
+    {
+      "id": "fae34c85f9feb7",
+      "title": "伊朗敦促地区邻国切勿向美以提供任何形式的协助",
+      "topic": "市场快讯",
+      "summary": "伊朗外交部1月2日发表声明，敦促地区邻国切勿向美以提供任何形式的协助，并阻止美以利用它们的领土或设施对伊朗采取敌对行动。（新华社）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798854954,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "伊朗敦促地区邻国切勿向美以提供任何形式的协助",
+          "source": "华尔街见闻",
+          "time": "01-02 09:55",
+          "ts": 1798854954,
+          "url": "https://wallstreetcn.com/livenews/3224760"
+        }
+      ]
+    },
+    {
+      "id": "f8cc668995e1b1",
+      "title": "沙特称拦截5枚伊朗弹道导弹",
+      "topic": "市场快讯",
+      "summary": "沙特阿拉伯国防部2日凌晨说，沙特拦截并摧毁5枚伊朗射向沙特海尔季市的弹道导弹。（新华社）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798854925,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "沙特称拦截5枚伊朗弹道导弹",
+          "source": "华尔街见闻",
+          "time": "01-02 09:55",
+          "ts": 1798854925,
+          "url": "https://wallstreetcn.com/livenews/3224759"
+        }
+      ]
+    },
+    {
+      "id": "ad7f939673c3cc",
+      "title": "当地时间1月2日凌晨，阿联酋防空系统再次监测到针对该国的导弹威胁",
+      "topic": "市场快讯",
+      "summary": "当地时间1月2日凌晨，阿联酋防空系统再次监测到针对该国的导弹威胁。（央视新闻）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798854623,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "当地时间1月2日凌晨，阿联酋防空系统再次监测到针对该国的导弹威胁",
+          "source": "华尔街见闻",
+          "time": "01-02 09:50",
+          "ts": 1798854623,
+          "url": "https://wallstreetcn.com/livenews/3224758"
+        }
+      ]
+    },
+    {
+      "id": "fe588750cc2181",
+      "title": "C929稳步推进详细设计，迎来国家评审转段",
+      "topic": "市场快讯",
+      "summary": "从中国商飞获悉，C929稳步推进详细设计，迎来国家评审转段。C929宽体客机为290座级，航程可达12000公里，基本型客机为282—440座，可以广泛满足全球国际间、区域间航空客运市场需求。据了解，2026年，国产商用飞机运营取得新进展，累计完成25万次起降、44万飞行小时。（央视新闻）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798854587,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "C929稳步推进详细设计，迎来国家评审转段",
+          "source": "华尔街见闻",
+          "time": "01-02 09:49",
+          "ts": 1798854587,
+          "url": "https://wallstreetcn.com/livenews/3224757"
+        }
+      ]
+    },
+    {
+      "id": "f27ce29e15dacc",
+      "title": "伊朗东阿塞拜疆省居民区遭空袭 多人遇难",
+      "topic": "市场快讯",
+      "summary": "伊朗东阿塞拜疆省方面表示，当地一个居民区遭到空袭，造成多名居民遇难，另有多人受伤。（央视新闻）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798854174,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "伊朗东阿塞拜疆省居民区遭空袭 多人遇难",
+          "source": "华尔街见闻",
+          "time": "01-02 09:42",
+          "ts": 1798854174,
+          "url": "https://wallstreetcn.com/livenews/3224755"
+        }
+      ]
+    },
+    {
+      "id": "8e5a8900f21911",
+      "title": "伊朗媒体：美以袭击造成伊朗大不里士多人伤亡",
+      "topic": "市场快讯",
+      "summary": "伊朗迈赫尔通讯社1月2日援引东阿塞拜疆省官员消息报道称，美以袭击已造成西北部城市大不里士多人伤亡。（新华社）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798854127,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "伊朗媒体：美以袭击造成伊朗大不里士多人伤亡",
+          "source": "华尔街见闻",
+          "time": "01-02 09:42",
+          "ts": 1798854127,
+          "url": "https://wallstreetcn.com/livenews/3224754"
+        }
+      ]
+    },
+    {
+      "id": "a0b4c9541ddf41",
+      "title": "科威特称正在应对伊朗导弹袭击",
+      "topic": "市场快讯",
+      "summary": "科威特称正在应对伊朗导弹袭击。",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798853886,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "科威特称正在应对伊朗导弹袭击",
+          "source": "华尔街见闻",
+          "time": "01-02 09:38",
+          "ts": 1798853886,
+          "url": "https://wallstreetcn.com/livenews/3224753"
+        }
+      ]
+    },
+    {
+      "id": "b79af5d753ac9a",
+      "title": "伊拉克全面关闭领空",
+      "topic": "市场快讯",
+      "summary": "当地时间1月2日凌晨，伊拉克民航部消息人士称，伊拉克全面关闭领空，过境航班将临时改道。（CCTV国际时讯）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798853460,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "伊拉克全面关闭领空",
+          "source": "华尔街见闻",
+          "time": "01-02 09:31",
+          "ts": 1798853460,
+          "url": "https://wallstreetcn.com/livenews/3224751"
+        }
+      ]
+    },
+    {
+      "id": "ec109dc580a95c",
+      "title": "伊朗媒体：美以袭击造成伊朗多处重要桥梁被毁",
+      "topic": "市场快讯",
+      "summary": "据伊朗媒体2日凌晨报道，该国多处重要桥梁在美以袭击中被毁，西北部主要高速公路被切断。（新华社）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798853407,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "伊朗媒体：美以袭击造成伊朗多处重要桥梁被毁",
+          "source": "华尔街见闻",
+          "time": "01-02 09:30",
+          "ts": 1798853407,
+          "url": "https://wallstreetcn.com/livenews/3224750"
+        }
+      ]
+    },
+    {
+      "id": "a4f741c23da9c9",
+      "title": "以外长拉皮德称美以打击伊朗旨在阻止其拥核",
+      "topic": "市场快讯",
+      "summary": "当地时间2日凌晨，以色列外交部长拉皮德发表声明说，美国和以色列当天对伊朗发动打击，旨在阻止伊朗获得核武器和非常规武器。拉皮德说，外交努力因伊朗政权拒绝妥协而失败，此次行动目标集中且明确。拉皮德还表示，以色列不寻求将此次行动扩大到其他战线，但将对任何挑衅作出有力回应。（央视新闻）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798852823,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "以外长拉皮德称美以打击伊朗旨在阻止其拥核",
+          "source": "华尔街见闻",
+          "time": "01-02 09:20",
+          "ts": 1798852823,
+          "url": "https://wallstreetcn.com/livenews/3224747"
+        }
+      ]
+    },
+    {
+      "id": "718789b1efe471",
+      "title": "以色列媒体2日称，以军已对伊朗发动五轮军事打击",
+      "topic": "市场快讯",
+      "summary": "以色列媒体2日称，以军已对伊朗发动五轮军事打击。（新华社）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798852598,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "以色列媒体2日称，以军已对伊朗发动五轮军事打击",
+          "source": "华尔街见闻",
+          "time": "01-02 09:16",
+          "ts": 1798852598,
+          "url": "https://wallstreetcn.com/livenews/3224746"
+        }
+      ]
+    },
+    {
+      "id": "c64118811b648d",
+      "title": "以媒：伊朗反击未直接造成以方人员伤亡或重大损失",
+      "topic": "市场快讯",
+      "summary": "据《以色列时报》2日报道，伊朗向以色列发射了30多枚弹道导弹，间隔时间很短。目前尚未有袭击直接造成人员伤亡或重大损失的报告。报道援引救护机构的消息说，有17人在奔向避难所途中摔倒并受轻伤，已被送往医院。（新华社）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798852516,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "以媒：伊朗反击未直接造成以方人员伤亡或重大损失",
+          "source": "华尔街见闻",
+          "time": "01-02 09:15",
+          "ts": 1798852516,
+          "url": "https://wallstreetcn.com/livenews/3224745"
+        }
+      ]
+    },
+    {
+      "id": "67990a26571fb0",
+      "title": "长三角铁路今日预计发送248万人次 计划增开旅客列车137列",
+      "topic": "市场快讯",
+      "summary": "据中国铁路上海局集团有限公司消息，2027年元旦假期首日（1月1日），长三角铁路发送旅客367.9万人次，整体平稳有序。2日，长三角铁路预计发送旅客248万人次，在启用高峰线运行图的基础上，精准灵活加大对重点时段和热门方向的运力投放，计划增开旅客列车137列，组织动车组列车重联283列、加挂车辆29列，全力满足旅客出行需要。",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798852409,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "长三角铁路今日预计发送248万人次 计划增开旅客列车137列",
+          "source": "华尔街见闻",
+          "time": "01-02 09:13",
+          "ts": 1798852409,
+          "url": "https://wallstreetcn.com/livenews/3224744"
+        }
+      ]
+    },
+    {
+      "id": "78a98c53df4457",
+      "title": "美军出动多架B-1轰炸机空袭伊朗",
+      "topic": "市场快讯",
+      "summary": "当地时间1月2日凌晨，美国和以色列对伊朗发动新一轮空袭。据美国福克斯新闻报道，美国官员称，美国在这次行动中出动了多架B-1轰炸机，机上携带了极重的载荷。这基本上是“史诗之怒”行动的重启。（看看新闻）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798852357,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "美军出动多架B-1轰炸机空袭伊朗",
+          "source": "华尔街见闻",
+          "time": "01-02 09:12",
+          "ts": 1798852357,
+          "url": "https://wallstreetcn.com/livenews/3224743"
+        }
+      ]
+    },
+    {
+      "id": "d107243e081c5b",
+      "title": "以色列国防军监测到新一波来袭导弹",
+      "topic": "市场快讯",
+      "summary": "当地时间2日凌晨，以色列国防军确认，其监测到新一波来袭导弹。（央视新闻）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798852114,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "以色列国防军监测到新一波来袭导弹",
+          "source": "华尔街见闻",
+          "time": "01-02 09:08",
+          "ts": 1798852114,
+          "url": "https://wallstreetcn.com/livenews/3224742"
+        }
+      ]
+    },
+    {
+      "id": "42af9b6be58942",
+      "title": "美媒：特朗普新年前夜已决定袭击伊朗，同日放出“烟雾弹”",
+      "topic": "市场快讯",
+      "summary": "据美国有线电视新闻网报道，三名知情人士称，美国总统特朗普当地时间2026年12月31日晚已决定重启对伊朗大规模军事打击，并于2027年1月1日向军方下达了最终指令。值得注意的是，特朗普12月31日当晚在佛罗里达州海湖庄园参加跨年派对时还对媒体说：“如果我准备采取行动，我是不会提前告诉你们的……目前没有什么迫在眉睫的行动……”。（环球网）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798851949,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "美媒：特朗普新年前夜已决定袭击伊朗，同日放出“烟雾弹”",
+          "source": "华尔街见闻",
+          "time": "01-02 09:05",
+          "ts": 1798851949,
+          "url": "https://wallstreetcn.com/livenews/3224741"
+        }
+      ]
+    },
+    {
+      "id": "079c7490978832",
+      "title": "美提醒公民“切勿前往”沙特、卡塔尔和阿联酋",
+      "topic": "市场快讯",
+      "summary": "美国国务院1月1日在美国与以色列再次对伊朗发动打击后升级旅行警告，建议美国公民不要前往沙特阿拉伯、卡塔尔和阿联酋。据美国媒体报道，针对这三个国家的旅行建议当天均被上调至最高的第4级，即“切勿前往”。（新华社）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798851653,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "美提醒公民“切勿前往”沙特、卡塔尔和阿联酋",
+          "source": "华尔街见闻",
+          "time": "01-02 09:00",
+          "ts": 1798851653,
+          "url": "https://wallstreetcn.com/livenews/3224740"
+        }
+      ]
+    },
+    {
+      "id": "c5072099e49b55",
+      "title": "伊朗向以色列发射超30枚弹道导弹",
+      "topic": "市场快讯",
+      "summary": "1月2日凌晨，以色列国防军后方司令部表示，在伊朗发射弹道导弹导致防空警报连续响起一个多小时后，此前拉响警报地区的民众现已获准离开防空洞，但仍须留在防空洞附近。据《以色列时报》援引以军方消息报道，伊朗本轮以较短间隔向以色列发射了30枚以上弹道导弹。目前尚无导弹袭击造成直接人员伤亡或重大损失的报告。 （央视新闻）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798851536,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "伊朗向以色列发射超30枚弹道导弹",
+          "source": "华尔街见闻",
+          "time": "01-02 08:58",
+          "ts": 1798851536,
+          "url": "https://wallstreetcn.com/livenews/3224738"
+        }
+      ]
+    },
+    {
+      "id": "4200217934ce13",
+      "title": "中国使馆特别提醒在伊朗中国公民：立即做好紧急避险",
+      "topic": "市场快讯",
+      "summary": "1月2日，伊朗再次遭受军事打击，当地安全形势极为严峻复杂。中国驻伊朗使领馆特别提醒在伊中国公民密切关注形势发展，保持镇定，提高警惕，加强安全防范，立即做好紧急避险，切勿前往敏感地点和人员密集场所。如遇紧急情况，请及时向当地警方报警，并与驻伊朗使领馆联系。",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798851465,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "中国使馆特别提醒在伊朗中国公民：立即做好紧急避险",
+          "source": "华尔街见闻",
+          "time": "01-02 08:57",
+          "ts": 1798851465,
+          "url": "https://wallstreetcn.com/livenews/3224737"
+        }
+      ]
+    },
+    {
+      "id": "b47e68ec242df9",
+      "title": "美军说对伊朗军事行动仍在进行",
+      "topic": "市场快讯",
+      "summary": "美军中央司令部在社交媒体上说，已对伊朗伊斯兰革命卫队发起大规模作战行动，行动仍在进行中。（新华社）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798851196,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "美军说对伊朗军事行动仍在进行",
+          "source": "华尔街见闻",
+          "time": "01-02 08:53",
+          "ts": 1798851196,
+          "url": "https://wallstreetcn.com/livenews/3224735"
+        }
+      ]
+    },
+    {
+      "id": "43476a9846a8e0",
+      "title": "美防长指责伊朗从事“恐怖活动”",
+      "topic": "市场快讯",
+      "summary": "美国国防部长赫格塞思1日说，根据美国总统特朗普的命令，美军对伊朗伊斯兰革命卫队实施精确导弹、空中及无人机打击。 赫格塞思援引所谓“情报”指责伊朗从事“恐怖活动”，包括刺杀阴谋、在美国城市使用化学武器、袭击霍尔木兹海峡、重新推进核计划，以及协调恐怖袭击以杀害美国人。（新华社）",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798851148,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "美防长指责伊朗从事“恐怖活动”",
+          "source": "华尔街见闻",
+          "time": "01-02 08:52",
+          "ts": 1798851148,
+          "url": "https://wallstreetcn.com/livenews/3224733"
+        }
+      ]
+    },
+    {
+      "id": "0574db6193ffcc",
+      "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
+      "topic": "市场快讯",
+      "summary": "Understanding moats and using a circle of competency can go a long way.",
+      "score": 1,
+      "score_breakdown": [
+        {
+          "label": "源站重点标记",
+          "points": 0,
+          "max": 3
+        },
+        {
+          "label": "存在关联行情",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "异动且时间可比",
+          "points": 0,
+          "max": 2
+        },
+        {
+          "label": "可用原文地址",
+          "points": 1,
+          "max": 1
+        },
+        {
+          "label": "多采集来源",
+          "points": 0,
+          "max": 1
+        }
+      ],
+      "angle": {
+        "format": "资讯快讯",
+        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
+        "checks": "原文及发布时间；行情口径；避免因果推断。"
+      },
+      "ts": 1798839301,
+      "symbols": [],
+      "related": [],
+      "evidence": [
+        {
+          "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
           "source": "Yahoo Finance",
-          "time": "01-02 00:08",
-          "ts": 1798819692,
-          "url": "https://www.tikr.com/blog/lucid-lost-75-in-2026-its-q4-delivery-report-is-2027s-first-test?ref=yahoofinance&tlnk=yf-270101-wg32rj47&.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "id": "1452644f0c4221",
-      "title": "美国已有5个州因网络攻击宣布进入紧急状态",
-      "topic": "市场快讯",
-      "summary": "美国弗吉尼亚州的社会保障系统相关网站遭遇网络攻击后，州政府2026年12月31日宣布进入为期45天的紧急状态。这是美国近期第5个因网络攻击而宣布进入紧急状态的州。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798813884,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "美国已有5个州因网络攻击宣布进入紧急状态",
-          "source": "华尔街见闻",
-          "time": "01-01 22:31",
-          "ts": 1798813884,
-          "url": "https://wallstreetcn.com/livenews/3224649"
-        }
-      ]
-    },
-    {
-      "id": "68edab45bd7252",
-      "title": "米其林遭遇网络安全事件 部分信息系统受到影响",
-      "topic": "市场快讯",
-      "summary": "米其林集团表示，该公司正在处理影响其部分信息系统的网络安全事件。米其林说，已动员团队隔离受影响的系统并采取保护措施，可能导致中断并影响服务。公司力求最大限度减少对客户的影响，并尽快逐步恢复正常产能。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798813175,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "米其林遭遇网络安全事件 部分信息系统受到影响",
-          "source": "华尔街见闻",
-          "time": "01-01 22:19",
-          "ts": 1798813175,
-          "url": "https://wallstreetcn.com/livenews/3224647"
-        }
-      ]
-    },
-    {
-      "id": "3ceb45e6f3de20",
-      "title": "长城汽车：2026年12月销售新车13.5万辆，同比增长8.56%",
-      "topic": "市场快讯",
-      "summary": "长城汽车：2026年12月销售新车13.5万辆，同比增长8.56%。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798812059,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "长城汽车：2026年12月销售新车13.5万辆，同比增长8.56%",
-          "source": "华尔街见闻",
-          "time": "01-01 22:00",
-          "ts": 1798812059,
-          "url": "https://wallstreetcn.com/livenews/3224645"
-        }
-      ]
-    },
-    {
-      "id": "583fd13a329de8",
-      "title": "特朗普回应是否向古巴派地面部队",
-      "topic": "市场快讯",
-      "summary": "据美国有线电视新闻网（CNN）记者今天（1月1日）在社交媒体平台发文称，美国总统特朗普在当地时间2026年12月31日的海湖庄园晚宴期间谈及古巴问题时表示“所有选项都摆在桌面上”。据这名记者称，她当时问特朗普“是否认为可以在不派遣地面部队的情况下实现其所谓‘自由古巴’的目标”。特朗普对此回应称：“所有选项都摆在桌面上。”（CCTV国际时讯）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798811932,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "特朗普回应是否向古巴派地面部队",
-          "source": "华尔街见闻",
-          "time": "01-01 21:58",
-          "ts": 1798811932,
-          "url": "https://wallstreetcn.com/livenews/3224644"
-        }
-      ]
-    },
-    {
-      "id": "54525dd7b5e6d4",
-      "title": "CNN的Treene在X上发文：特朗普称在古巴问题上“所有选项都在”",
-      "topic": "市场快讯",
-      "summary": "CNN的Treene在X上发文：特朗普称在古巴问题上“所有选项都在”。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798810514,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "CNN的Treene在X上发文：特朗普称在古巴问题上“所有选项都在”",
-          "source": "华尔街见闻",
-          "time": "01-01 21:35",
-          "ts": 1798810514,
-          "url": "https://wallstreetcn.com/livenews/3224642"
-        }
-      ]
-    },
-    {
-      "id": "1b88289931d2d4",
-      "title": "美国称扣押数亿美元“关联伊朗”的加密货币资产",
-      "topic": "宏观利率与政策",
-      "summary": "美军中央司令部2026年12月31日通报，美方过去2个月内查获一批关联伊朗中央银行的加密货币资产，价值1.25亿美元。加上2026年10月通报的一批，美国政府过去一年扣押的“关联伊朗”加密货币资产累计达4.75亿美元。美方声称，依据美国法院先前裁决，被美方扣押的上述资产将作为赔偿金分发给美国军人、平民承包商以及2003年至2019年间在伊拉克和阿富汗因“受伊朗资助的恐怖袭击”阵亡的人员家属。伊朗方面暂未回应美军中央司令部上述说法。伊朗央行并未对外公布所持加密货币资产规模。（新华社）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798810370,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "美国称扣押数亿美元“关联伊朗”的加密货币资产",
-          "source": "华尔街见闻",
-          "time": "01-01 21:32",
-          "ts": 1798810370,
-          "url": "https://wallstreetcn.com/livenews/3224643"
-        }
-      ]
-    },
-    {
-      "id": "b19d813ddc5a88",
-      "title": "据灯塔专业版，截至1月1日21时，2027年元旦节票房1.85亿",
-      "topic": "市场快讯",
-      "summary": "据灯塔专业版，截至1月1日21时，2027年元旦节票房1.85亿。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798808569,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "据灯塔专业版，截至1月1日21时，2027年元旦节票房1.85亿",
-          "source": "华尔街见闻",
-          "time": "01-01 21:02",
-          "ts": 1798808569,
-          "url": "https://wallstreetcn.com/livenews/3224641"
-        }
-      ]
-    },
-    {
-      "id": "e8298728d0912d",
-      "title": "涉地方选举“缺票”案，韩国投票系统供应商被查",
-      "topic": "市场快讯",
-      "summary": "韩国电子投票系统制造商Miru Systems公司被卷入2026年6月韩国地方选举“选票短缺”事件的调查中。据法新社1月1日报道，一个特别检察组正在调查韩国中央选举管理委员会相关违规和腐败嫌疑，Miru Systems是被查的多家企业之一，但目前尚未受到指控。Miru Systems1999年创立于韩国，生产选票打印机、电子计票机、选举结果传输机等选举相关软硬件产品，是韩国电子投票系统主要供应商之一。（新华社）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798807232,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "涉地方选举“缺票”案，韩国投票系统供应商被查",
-          "source": "华尔街见闻",
-          "time": "01-01 20:40",
-          "ts": 1798807232,
-          "url": "https://wallstreetcn.com/livenews/3224640"
-        }
-      ]
-    },
-    {
-      "id": "21b76354c97a0b",
-      "title": "安全事件发生后，币安钱包暂停加密货币中继服务",
-      "topic": "市场快讯",
-      "summary": "币安旗下加密货币钱包服务币安钱包1月1日表示，在发生一起安全事件后，已暂停由第三方“Relay Protocol”所提供的服务。该安全事件导致Relay停止了所有受支持区块链上的运营。Relay Protocol允许用户在不同区块链网络之间转移和兑换加密货币。目前其尚未明确恢复服务的时间表。（界面）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798807084,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "安全事件发生后，币安钱包暂停加密货币中继服务",
-          "source": "华尔街见闻",
-          "time": "01-01 20:38",
-          "ts": 1798807084,
-          "url": "https://wallstreetcn.com/livenews/3224639"
-        }
-      ]
-    },
-    {
-      "id": "39acaa1df2cda5",
-      "title": "万亿分之一秒内实现逆转，新方法有望大幅提升电子设备运算速度",
-      "topic": "市场快讯",
-      "summary": "据科技日报，德国雷根斯堡大学研究团队发现，无需借助磁场，仅利用光的电场，就能在不到万亿分之一秒的时间内逆转电子自旋方向，使原本不具有磁性的材料表面短暂呈现磁性。这种操控电子自旋的速率约为传统电子设备时钟频率的1000倍，为突破现有电子设备的信息处理速度极限开辟了新路径。相关研究成果发表于新一期《自然·光子学》杂志。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798806229,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "万亿分之一秒内实现逆转，新方法有望大幅提升电子设备运算速度",
-          "source": "华尔街见闻",
-          "time": "01-01 20:23",
-          "ts": 1798806229,
-          "url": "https://wallstreetcn.com/livenews/3224638"
-        }
-      ]
-    },
-    {
-      "id": "a00e77ae813ef1",
-      "title": "印度取消柴油出口关税",
-      "topic": "宏观利率与政策",
-      "summary": "印度取消柴油出口关税。（彭博）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798804625,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "印度取消柴油出口关税",
-          "source": "华尔街见闻",
-          "time": "01-01 19:57",
-          "ts": 1798804625,
-          "url": "https://wallstreetcn.com/livenews/3224637"
-        }
-      ]
-    },
-    {
-      "id": "fd0adf6996af0d",
-      "title": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
-      "topic": "市场快讯",
-      "summary": "当地时间2027年1月1日，伊朗伊斯兰革命卫队海军表示，有两艘超级油轮在触雷后发生剧烈爆炸，并引发火灾，一艘位于霍尔木兹海峡以东海域，另一艘位于盖奈姆岛以北海域。这两艘超级油轮当时正在进行“船对船”转运作业。（央视）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798803404,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
-          "source": "华尔街见闻",
-          "time": "01-01 19:36",
-          "ts": 1798803404,
-          "url": "https://wallstreetcn.com/livenews/3224636"
-        }
-      ]
-    },
-    {
-      "id": "8954ffdac012ea",
-      "title": "泽连斯基：2026年乌方接回3738名被扣押人员",
-      "topic": "市场快讯",
-      "summary": "当地时间1月1日，乌克兰总统泽连斯基在其官方社交平台发布消息称，2026年，通过被扣押人员交换行动，乌克兰方面共接回了3738名乌克兰人。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798803277,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "泽连斯基：2026年乌方接回3738名被扣押人员",
-          "source": "华尔街见闻",
-          "time": "01-01 19:34",
-          "ts": 1798803277,
-          "url": "https://wallstreetcn.com/livenews/3224635"
-        }
-      ]
-    },
-    {
-      "id": "26a47b1ac867d2",
-      "title": "土耳其伊斯坦布尔举行大规模集会声援巴勒斯坦",
-      "topic": "市场快讯",
-      "summary": "土耳其最大城市伊斯坦布尔1月1日举行大规模集会，声援巴勒斯坦、呼吁关注加沙地带人道主义局势。活动组织方称约有67万人参加。（新华社）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798803174,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "土耳其伊斯坦布尔举行大规模集会声援巴勒斯坦",
-          "source": "华尔街见闻",
-          "time": "01-01 19:32",
-          "ts": 1798803174,
-          "url": "https://wallstreetcn.com/livenews/3224634"
-        }
-      ]
-    },
-    {
-      "id": "c47b9766f12fa1",
-      "title": "患者总体治疗负担降90%左右 百万“抗癌针”医保支付今起落地",
-      "topic": "市场快讯",
-      "summary": "作为新版医保目录最受关注的创新疗法之一，CAR‑T（嵌合抗原受体T细胞）治疗药品也首次被纳入国家基本医保。今天（1月1日），多名接受治疗的患者陆续拿到医保直接结算的CAR‑T药物治疗单，曾经百万元级的“天价抗癌药”实现临床可及。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798802457,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "患者总体治疗负担降90%左右 百万“抗癌针”医保支付今起落地",
-          "source": "华尔街见闻",
-          "time": "01-01 19:20",
-          "ts": 1798802457,
-          "url": "https://wallstreetcn.com/livenews/3224633"
-        }
-      ]
-    },
-    {
-      "id": "de2fe2f3ff044a",
-      "title": "幻方招聘刷屏！百亿量化私募2026年净增近650人，追求极致人才密度、AI杠杆、研究“品味”",
-      "topic": "AI算力与科技产品",
-      "summary": "近期，幻方量化一则招聘刷屏：投研、数据分析、战略研究及人力、财务、市场等岗位，上海、杭州、北京三地同步在招，955工作制、提供六险一金与全球培训体系等福利。 量化“一哥”也下场抢人，量化私募在2026年的招聘节奏明显加快。私募排排网数据显示，截至2026年11月底，国内存续的7114家证券类私募员工合计7.12万人，比年初净增2715人（不含年内新备案私募）；其中百亿量化私募净增646人，占全行业净增量约24%，断层领跑。75家百亿量化私募中近九成实现人员净增长。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798801911,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "幻方招聘刷屏！百亿量化私募2026年净增近650人，追求极致人才密度、AI杠杆、研究“品味”",
-          "source": "华尔街见闻",
-          "time": "01-01 19:11",
-          "ts": 1798801911,
-          "url": "https://wallstreetcn.com/livenews/3224631"
-        }
-      ]
-    },
-    {
-      "id": "3023e711b5d77c",
-      "title": "博道基金莫泰山：2027年权益投资将重回阿尔法时代",
-      "topic": "财报与业绩",
-      "summary": "在博道基金董事长莫泰山看来，经过2026年下半年的调整，市场已站在一个赔率与胜率都相对友好的位置上。2027年上市公司盈利仍将增长但增速放缓，市场估值处于合理略偏低水平，指数大概率均衡震荡，权益投资或将重回阿尔法时代。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798801746,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "博道基金莫泰山：2027年权益投资将重回阿尔法时代",
-          "source": "华尔街见闻",
-          "time": "01-01 19:09",
-          "ts": 1798801746,
-          "url": "https://wallstreetcn.com/livenews/3224630"
-        }
-      ]
-    },
-    {
-      "id": "a8ae28833d4e3d",
-      "title": "俄国防部：停火期间乌军违规超4000次",
-      "topic": "市场快讯",
-      "summary": "当地时间2027年1月1日午间，俄罗斯国防部通报称，2026年12月31日0时01分新年停火实施起至2027年1月1日通报时，乌方共违反停火制度4007次，包括实施导弹袭击1次，使用无人机3840架，投弹431次，炮击162次，以及向俄军阵地发起攻击4次。 目前，乌克兰方面对此暂无回应。（央视）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798801305,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "俄国防部：停火期间乌军违规超4000次",
-          "source": "华尔街见闻",
-          "time": "01-01 19:01",
-          "ts": 1798801305,
-          "url": "https://wallstreetcn.com/livenews/3224629"
-        }
-      ]
-    },
-    {
-      "id": "dde5a60c806cf6",
-      "title": "伊朗否认向古巴提供无人机和进攻性武器",
-      "topic": "市场快讯",
-      "summary": "伊朗外交部发言人巴加埃2026年12月31日接受伊朗伊斯兰共和国广播电视台采访时，否认有关伊朗向古巴提供无人机和进攻性武器的说法，称相关指控“完全是谎言”。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798800794,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "伊朗否认向古巴提供无人机和进攻性武器",
-          "source": "华尔街见闻",
-          "time": "01-01 18:53",
-          "ts": 1798800794,
-          "url": "https://wallstreetcn.com/livenews/3224628"
-        }
-      ]
-    },
-    {
-      "id": "d3f8c1cab13cdd",
-      "title": "特朗普跨年夜称和中国关系非常好",
-      "topic": "市场快讯",
-      "summary": "当地时间2026年12月31日晚间，美国总统特朗普出席佛罗里达州棕榈滩海湖庄园跨年夜晚宴时就中美关系表态。 特朗普称：“目前，我们与中国的关系非常好，而且我们将继续保持这种良好关系。” 特朗普还表示：“美中关系取得了很大进展，我期待发生一些好的事情。”（东西问）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798778844,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "特朗普跨年夜称和中国关系非常好",
-          "source": "华尔街见闻",
-          "time": "01-01 12:47",
-          "ts": 1798778844,
-          "url": "https://wallstreetcn.com/livenews/3224593"
-        }
-      ]
-    },
-    {
-      "id": "d3d27f86fce71b",
-      "title": "澳门12月幸运博彩毛收入同比下降4.2%，预估为-7.7%",
-      "topic": "市场快讯",
-      "summary": "澳门12月幸运博彩毛收入同比下降4.2%，预估为-7.7%。 澳门1-12月份幸运博彩毛收入同比增长0.1%。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798778764,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "澳门12月幸运博彩毛收入同比下降4.2%，预估为-7.7%",
-          "source": "华尔街见闻",
-          "time": "01-01 12:46",
-          "ts": 1798778764,
-          "url": "https://wallstreetcn.com/livenews/3224592"
-        }
-      ]
-    },
-    {
-      "id": "db19ee12ade610",
-      "title": "蔚来汽车12月交付量35,581辆，环比增长3.7%",
-      "topic": "市场快讯",
-      "summary": "蔚来汽车：2026年12月，公司共交付35,581辆汽车。具体交付情况为：蔚来品牌交付17,280辆，乐道品牌交付7,401辆，萤火虫品牌交付10,900辆。2026年第四季度，公司共交付104,150辆汽车。2026年全年总交付量达到404,451辆，同比增长24.1%。截至2026年12月31日，累计交付量达1,402,043辆。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798777986,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "蔚来汽车12月交付量35,581辆，环比增长3.7%",
-          "source": "华尔街见闻",
-          "time": "01-01 12:33",
-          "ts": 1798777986,
-          "url": "https://wallstreetcn.com/livenews/3224591"
-        }
-      ]
-    },
-    {
-      "id": "4084123eb00b40",
-      "title": "极氪2026年交付超38万辆，同比增长70.4%",
-      "topic": "市场快讯",
-      "summary": "2027年1月1日，极氪公布2026年销量数据，全年交付381,927辆，同比增长70.4%，年度目标达成率127.3%。2026年全年，极氪全球平均客单价超43.5万元；全年海外销量超12万辆，位居中国高端汽车出口第一。有业内人士预计，随着全球化布局进一步深化，极氪2027年出口占比有望接近50%。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798777037,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "极氪2026年交付超38万辆，同比增长70.4%",
-          "source": "华尔街见闻",
-          "time": "01-01 12:17",
-          "ts": 1798777037,
-          "url": "https://wallstreetcn.com/livenews/3224590"
-        }
-      ]
-    },
-    {
-      "id": "1a4c9821b9640b",
-      "title": "Anthropic就用户隐私问题道歉，正在审查自身的数据收集做法",
-      "topic": "市场快讯",
-      "summary": "Anthropic工程主管Rahul Patil：我们将发布一套关于如何在用户隐私方面开展工作的原则，供大家监督我们落实。这些原则可能起步时范围不大，但会逐步完善。 我们正在全面审查与所有供应商的合作关系，并将公布任何审查结果。 我们正在审查自身的数据收集做法，并删除所有不必要的数据；同时，我们将向用户透明说明我们需要哪些数据，以及如何收集这些数据。 我们将增加在这一领域的人员配置和基础设施投入，避免再出现这一整类问题。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798770949,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "Anthropic就用户隐私问题道歉，正在审查自身的数据收集做法",
-          "source": "华尔街见闻",
-          "time": "01-01 10:35",
-          "ts": 1798770949,
-          "url": "https://wallstreetcn.com/livenews/3224578"
-        }
-      ]
-    },
-    {
-      "id": "79eee05bc00b10",
-      "title": "机构：2026年深圳一二手商品房网签成交12.58万套 同比增长2%",
-      "topic": "市场快讯",
-      "summary": "据乐有家研究中心监测数据，2026年全年深圳一二手商品房合计网签约12.58万套，同比增长2%；一二手商品住宅合计网签90990套，同比微跌3%，整体成交基本盘稳固。数据显示，深圳2026年一手商品住宅预售与现售合计网签35358套，同比回落7%；其中一手商品住宅预售网签21031套，同比回落14%；现售网签14327套，同比增长7%，现售占比由35%升至41%。二手商品住宅网签55632套，同比微降1%，近3年二手商品住宅年度网签量维持在5.5万套左右。2026年二手商品住宅网签占比由53%提升至61%，占比首次超六成。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798770579,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "机构：2026年深圳一二手商品房网签成交12.58万套 同比增长2%",
-          "source": "华尔街见闻",
-          "time": "01-01 10:29",
-          "ts": 1798770579,
-          "url": "https://wallstreetcn.com/livenews/3224577"
-        }
-      ]
-    },
-    {
-      "id": "742162c670d7c7",
-      "title": "美驻古巴使馆再次建议在古美国公民考虑离境",
-      "topic": "市场快讯",
-      "summary": "当地时间2026年12月31日，美国驻古巴大使馆发布安全提醒称，古巴安全形势依然复杂，且可能迅速发生变化，建议在古巴的美国公民尽量减少在公共场所露面，并考虑离开古巴。（央视新闻）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798769960,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "美驻古巴使馆再次建议在古美国公民考虑离境",
-          "source": "华尔街见闻",
-          "time": "01-01 10:19",
-          "ts": 1798769960,
-          "url": "https://wallstreetcn.com/livenews/3224575"
-        }
-      ]
-    },
-    {
-      "id": "b07a77086779f8",
-      "title": "小鹏集团：2026年全年累计交付新车454897台",
-      "topic": "市场快讯",
-      "summary": "据小鹏集团消息，2026年12月，小鹏集团共交付新车60252台，同比增长61%。连续2个月交付超6万台，连续3个月刷新单月交付纪录，连续5个月环比增长。2026年第四季度，小鹏集团交付新车170530台。全年累计交付454897台。单月、季度、全年交付量均创历史新高。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798769085,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "小鹏集团：2026年全年累计交付新车454897台",
-          "source": "华尔街见闻",
-          "time": "01-01 10:04",
-          "ts": 1798769085,
-          "url": "https://wallstreetcn.com/livenews/3224571"
-        }
-      ]
-    },
-    {
-      "id": "e932b069b03fec",
-      "title": "零跑汽车2026年累计交付超100万台",
-      "topic": "市场快讯",
-      "summary": "据零跑汽车公众号，2026年，零跑全年累计交付超100万台，同比增长超68%。全球累计交付突破200万台。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798766909,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "零跑汽车2026年累计交付超100万台",
-          "source": "华尔街见闻",
-          "time": "01-01 09:28",
-          "ts": 1798766909,
-          "url": "https://wallstreetcn.com/livenews/3224566"
-        }
-      ]
-    },
-    {
-      "id": "1eabcb1bf0cdf3",
-      "title": "医疗保障法今天正式施行",
-      "topic": "市场快讯",
-      "summary": "今天起，医疗保障法正式施行。这是我国医疗保障领域的首部基础性、综合性法律，它将我国多年来行之有效的医保制度上升为法律，明确公民依法参加基本医疗保险的权利和义务，夯实多层次医疗保障体系，也为长期护理保险制度提供了法律支撑。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798765501,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "医疗保障法今天正式施行",
-          "source": "华尔街见闻",
-          "time": "01-01 09:05",
-          "ts": 1798765501,
-          "url": "https://wallstreetcn.com/livenews/3224564"
-        }
-      ]
-    },
-    {
-      "id": "7348d907cc6145",
-      "title": "希腊15岁以下人群社交媒体禁令今起生效",
-      "topic": "市场快讯",
-      "summary": "自2027年1月1日起，希腊15岁以下人群使用社交媒体的禁令开始生效。2026年10月，希腊议会通过法案，禁止15岁以下人群使用社交媒体。根据该法案，互联网平台企业将承担用户年龄核验的职责，如违反此项规定，希腊政府将对互联网平台处以罚款，最高可达其全球营业额的6%。（央视新闻）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798760134,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "希腊15岁以下人群社交媒体禁令今起生效",
-          "source": "华尔街见闻",
-          "time": "01-01 07:35",
-          "ts": 1798760134,
-          "url": "https://wallstreetcn.com/livenews/3224551"
-        }
-      ]
-    },
-    {
-      "id": "4d3d8f15621463",
-      "title": "加拿大总理卡尼：关税措施完全没有道理",
-      "topic": "宏观利率与政策",
-      "summary": "加拿大总理卡尼：关税措施完全没有道理。 关税将损害北美汽车产业。 加拿大正在认真审查这些关税。 将毫不犹豫地采取适当行动。 美国关税行动基于错误事实。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798758257,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "加拿大总理卡尼：关税措施完全没有道理",
-          "source": "华尔街见闻",
-          "time": "01-01 07:04",
-          "ts": 1798758257,
-          "url": "https://wallstreetcn.com/livenews/3224550"
-        }
-      ]
-    },
-    {
-      "id": "ff24907d7c1b1e",
-      "title": "伊朗称捣毁一涉摩萨德武器走私网络",
-      "topic": "市场快讯",
-      "summary": "据伊朗伊斯兰共和国广播电视台12月31日报道，伊朗情报部门捣毁一个与以色列情报和特勤局（摩萨德）有关联的武器走私网络，逮捕该网络全部18名成员。（新华社）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798757243,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "伊朗称捣毁一涉摩萨德武器走私网络",
-          "source": "华尔街见闻",
-          "time": "01-01 06:47",
-          "ts": 1798757243,
-          "url": "https://wallstreetcn.com/livenews/3224548"
-        }
-      ]
-    },
-    {
-      "id": "0cfca763e16e5b",
-      "title": "两年期美债收益率2026年收官日涨超13.5个基点，全年涨超151个基点",
-      "topic": "宏观利率与政策",
-      "summary": "周四（12月31日）纽约尾盘，美国10年期基准国债收益率涨13.14个基点，报5.2058%，逼近10月14日盘中最高位5.3272%、10月7日顶部5.3624%，12月份累计上涨25.43个基点，四季度累跌7.91个基点，2026年全年累涨103.88个基点。 两年期美债收益率涨13.52个基点，报4.9876%，逼近2024年4月30日顶部5.0434%、2023年10月19日顶部5.2571%，12月份累涨22.79个基点，四季度累涨9.86个基点，全年累涨151.25个基点——结束之前连续三年回撤的趋势（2022年涨369.36个基点）。 02/10年期美债收益率利差12月份涨2.2",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798755992,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "两年期美债收益率2026年收官日涨超13.5个基点，全年涨超151个基点",
-          "source": "华尔街见闻",
-          "time": "01-01 06:26",
-          "ts": 1798755992,
-          "url": "https://wallstreetcn.com/livenews/3224546"
-        }
-      ]
-    },
-    {
-      "id": "d3cee97a401e3a",
-      "title": "多家AI实验室根据美国白宫协议聘请外部审计",
-      "topic": "AI算力与科技产品",
-      "summary": "多家AI实验室根据美国白宫协议聘请外部审计。（Semafor）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798755839,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "多家AI实验室根据美国白宫协议聘请外部审计",
-          "source": "华尔街见闻",
-          "time": "01-01 06:23",
-          "ts": 1798755839,
-          "url": "https://wallstreetcn.com/livenews/3224545"
-        }
-      ]
-    },
-    {
-      "id": "a06902318cd203",
-      "title": "美国俄亥俄州长将未来数据中心的销售税减免额度砍掉一半",
-      "topic": "AI算力与科技产品",
-      "summary": "美国俄亥俄州州长德瓦恩（Mike DeWine）签署法案HB 176，将未来数据中心的最高销售税和使用税豁免额度削减一半，并自动适用于相关项目。该法案还将地方财产税减免上限设定为物业增值部分的50%，并将部分数据中心销售税收入拨入专项基金，为房主提供每年150美元的财产税抵免。 在12月31日的新闻发布会上，德瓦恩称该法案为“进行中的工作”，而批评者表示，这削弱了候任州长阿克顿（Amy Acton）遏制“失控的长期税收激励”措施的能力。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798755633,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "美国俄亥俄州长将未来数据中心的销售税减免额度砍掉一半",
-          "source": "华尔街见闻",
-          "time": "01-01 06:20",
-          "ts": 1798755633,
-          "url": "https://wallstreetcn.com/livenews/3224544"
-        }
-      ]
-    },
-    {
-      "id": "d564c423426036",
-      "title": "周四（12月31日）纽约尾盘（周五北京时间05:59）",
-      "topic": "市场快讯",
-      "summary": "周四（12月31日）纽约尾盘（周五北京时间05:59），离岸人民币（CNH）兑美元报6.6691元，较周三纽约尾盘跌74点，日内整体交投于6.6575-6.6764元区间。 12月份，离岸人民币累计下跌大约0.25%，四季度累涨0.59%，2026年全年累涨超4.39%，延续2025年涨超4.93%的表现（之前连续三年走低）。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798754728,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "周四（12月31日）纽约尾盘（周五北京时间05:59）",
-          "source": "华尔街见闻",
-          "time": "01-01 06:05",
-          "ts": 1798754728,
-          "url": "https://wallstreetcn.com/livenews/3224541"
-        }
-      ]
-    },
-    {
-      "id": "ca80cf5dc7c8bf",
-      "title": "乌克兰计划对俄罗斯使用弹道导弹",
-      "topic": "市场快讯",
-      "summary": "乌克兰计划对俄罗斯使用弹道导弹。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798753857,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "乌克兰计划对俄罗斯使用弹道导弹",
-          "source": "华尔街见闻",
-          "time": "01-01 05:50",
-          "ts": 1798753857,
-          "url": "https://wallstreetcn.com/livenews/3224539"
-        }
-      ]
-    },
-    {
-      "id": "3eb3a586a7e4ed",
-      "title": "两名阿拉伯高级官员表示，卡塔尔、沙特阿拉伯、埃及、土耳其和巴基斯坦的外交部长计划于本周日访问德黑兰，与伊朗高级官员举行会谈，试图打破…",
-      "topic": "市场快讯",
-      "summary": "两名阿拉伯高级官员表示，卡塔尔、沙特阿拉伯、埃及、土耳其和巴基斯坦的外交部长计划于本周日访问德黑兰，与伊朗高级官员举行会谈，试图打破美伊谈判的僵局。（Axios）",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798753848,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "两名阿拉伯高级官员表示，卡塔尔、沙特阿拉伯、埃及、土耳其和巴基斯坦的外交部长计划于本周日访问德黑兰，与伊朗高级官员举行会谈，试图打破…",
-          "source": "华尔街见闻",
-          "time": "01-01 05:50",
-          "ts": 1798753848,
-          "url": "https://wallstreetcn.com/livenews/3224538"
-        }
-      ]
-    },
-    {
-      "id": "364696600f139c",
-      "title": "周四（12月31日），彭博电动汽车价格回报指数涨0.8%，报2766.89点，绝大部分时间高位持稳，亚太早盘显著反弹，12月份累涨1…",
-      "topic": "市场快讯",
-      "summary": "周四（12月31日），彭博电动汽车价格回报指数涨0.8%，报2766.89点，绝大部分时间高位持稳，亚太早盘显著反弹，12月份累涨1.03%，四季度累跌12.14%，2026年全年回撤超过19.65%。",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798753196,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "周四（12月31日），彭博电动汽车价格回报指数涨0.8%，报2766.89点，绝大部分时间高位持稳，亚太早盘显著反弹，12月份累涨1…",
-          "source": "华尔街见闻",
-          "time": "01-01 05:39",
-          "ts": 1798753196,
-          "url": "https://wallstreetcn.com/livenews/3224534"
-        }
-      ]
-    },
-    {
-      "id": "7227348ccf9f52",
-      "title": "20年期美债ETF收跌超1.7%，领跌美股大类资产类ETF，布油基金全年涨约114%",
-      "topic": "宏观利率与政策",
-      "summary": "周四（12月31日），美国国债20+年ETF收跌1.74%，美国房地产ETF、美国投资级公司债ETF、纳斯达克100 ETF至多跌1.34%，罗素2000指数ETF、道指ETF、标普500 ETF至少跌0.85%，欧元做多、巴克莱美国可转债ETF、日元做多至多跌0.53%，农产品基金收平，新兴市场ETF则收涨0.09%，做多美元指数、大豆基金涨0.53%，黄金ETF涨1.44%，恐慌指数做多涨2.75%，美国布伦特油价基金涨6.17%。 2026年全年，布油基金累涨113.95%，大豆基金涨21.5%，做多美元指数、房地产ETF至多涨14.11%，纳指ETF、标普ETF、小盘股指ETF、新兴市",
-      "score": 1,
-      "score_breakdown": [
-        {
-          "label": "源站重点标记",
-          "points": 0,
-          "max": 3
-        },
-        {
-          "label": "存在关联行情",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "异动且时间可比",
-          "points": 0,
-          "max": 2
-        },
-        {
-          "label": "可用原文地址",
-          "points": 1,
-          "max": 1
-        },
-        {
-          "label": "多采集来源",
-          "points": 0,
-          "max": 1
-        }
-      ],
-      "angle": {
-        "format": "资讯快讯",
-        "angle": "写清主体、事件、时间及已知事实，再补充背景。",
-        "checks": "原文及发布时间；行情口径；避免因果推断。"
-      },
-      "ts": 1798752365,
-      "symbols": [],
-      "related": [],
-      "evidence": [
-        {
-          "title": "20年期美债ETF收跌超1.7%，领跌美股大类资产类ETF，布油基金全年涨约114%",
-          "source": "华尔街见闻",
-          "time": "01-01 05:26",
-          "ts": 1798752365,
-          "url": "https://wallstreetcn.com/livenews/3224528"
+          "time": "01-02 05:35",
+          "ts": 1798839301,
+          "url": "https://www.fool.com/investing/2027/01/01/what-warren-buffett-s-investing-philosophy-can-teach-stock-buyers-in-2027/?.tsrc=rss"
         }
       ]
     }
@@ -4540,8 +2894,8 @@
       {
         "market": "US",
         "rank": "涨幅",
-        "ok": false,
-        "total": 13917,
+        "ok": true,
+        "total": 13909,
         "sample": 50,
         "rows": [
           {
@@ -4665,20 +3019,14 @@
             "observed_ts": 1798750800
           }
         ],
-        "fetched_at": "2027-01-01 09:58:33",
-        "endpoint": "push2.eastmoney.com",
-        "cached": true,
-        "errors": [
-          "push2.eastmoney.com: HTTPError",
-          "push2delay.eastmoney.com: HTTPError",
-          "82.push2.eastmoney.com: RemoteDisconnected"
-        ]
+        "fetched_at": "2027-01-02 10:06:30",
+        "endpoint": "push2.eastmoney.com"
       },
       {
         "market": "US",
         "rank": "跌幅",
-        "ok": false,
-        "total": 13917,
+        "ok": true,
+        "total": 13909,
         "sample": 50,
         "rows": [
           {
@@ -4706,20 +3054,14 @@
             "observed_ts": 1798750800
           }
         ],
-        "fetched_at": "2027-01-01 09:58:33",
-        "endpoint": "push2.eastmoney.com",
-        "cached": true,
-        "errors": [
-          "push2.eastmoney.com: HTTPError",
-          "push2delay.eastmoney.com: HTTPError",
-          "82.push2.eastmoney.com: RemoteDisconnected"
-        ]
+        "fetched_at": "2027-01-02 10:06:30",
+        "endpoint": "push2.eastmoney.com"
       },
       {
         "market": "US",
         "rank": "成交额",
-        "ok": false,
-        "total": 13917,
+        "ok": true,
+        "total": 13909,
         "sample": 50,
         "rows": [
           {
@@ -4843,19 +3185,13 @@
             "observed_ts": 1798750800
           }
         ],
-        "fetched_at": "2027-01-01 09:58:33",
-        "endpoint": "push2.eastmoney.com",
-        "cached": true,
-        "errors": [
-          "push2.eastmoney.com: HTTPError",
-          "push2delay.eastmoney.com: HTTPError",
-          "82.push2.eastmoney.com: RemoteDisconnected"
-        ]
+        "fetched_at": "2027-01-02 10:06:30",
+        "endpoint": "push2.eastmoney.com"
       },
       {
         "market": "HK",
         "rank": "涨幅",
-        "ok": false,
+        "ok": true,
         "total": 2947,
         "sample": 50,
         "rows": [
@@ -4980,19 +3316,13 @@
             "observed_ts": 1798690109
           }
         ],
-        "fetched_at": "2027-01-01 09:58:33",
-        "endpoint": "push2.eastmoney.com",
-        "cached": true,
-        "errors": [
-          "push2.eastmoney.com: HTTPError",
-          "push2delay.eastmoney.com: HTTPError",
-          "82.push2.eastmoney.com: RemoteDisconnected"
-        ]
+        "fetched_at": "2027-01-02 10:06:30",
+        "endpoint": "push2.eastmoney.com"
       },
       {
         "market": "HK",
         "rank": "跌幅",
-        "ok": false,
+        "ok": true,
         "total": 2947,
         "sample": 50,
         "rows": [
@@ -5069,19 +3399,13 @@
             "observed_ts": 1798690109
           }
         ],
-        "fetched_at": "2027-01-01 09:58:33",
-        "endpoint": "push2.eastmoney.com",
-        "cached": true,
-        "errors": [
-          "push2.eastmoney.com: HTTPError",
-          "push2delay.eastmoney.com: HTTPError",
-          "82.push2.eastmoney.com: RemoteDisconnected"
-        ]
+        "fetched_at": "2027-01-02 10:06:30",
+        "endpoint": "push2.eastmoney.com"
       },
       {
         "market": "HK",
         "rank": "成交额",
-        "ok": false,
+        "ok": true,
         "total": 2947,
         "sample": 50,
         "rows": [
@@ -5206,14 +3530,8 @@
             "observed_ts": 1798690109
           }
         ],
-        "fetched_at": "2027-01-01 09:58:33",
-        "endpoint": "push2.eastmoney.com",
-        "cached": true,
-        "errors": [
-          "push2.eastmoney.com: HTTPError",
-          "push2delay.eastmoney.com: HTTPError",
-          "82.push2.eastmoney.com: RemoteDisconnected"
-        ]
+        "fetched_at": "2027-01-02 10:06:30",
+        "endpoint": "push2.eastmoney.com"
       }
     ],
     "calendar": [
@@ -11698,7 +10016,7 @@
       "returned": 500,
       "total": 1047,
       "limited": true,
-      "fetched_at": "2027-01-02T00:51:53+08:00"
+      "fetched_at": "2027-01-02T10:06:39+08:00"
     }
   },
   "health": {
@@ -11709,12 +10027,12 @@
     "美股行业ETF": "11/11 成功",
     "港交所披露易": "成功 · 443 条有效样本 · 样本不完整",
     "Yahoo Finance 行情": "30/30 成功",
-    "东方财富/US/涨幅": "获取失败 · 使用上次成功快照",
-    "东方财富/US/跌幅": "获取失败 · 使用上次成功快照",
-    "东方财富/US/成交额": "获取失败 · 使用上次成功快照",
-    "东方财富/HK/涨幅": "获取失败 · 使用上次成功快照",
-    "东方财富/HK/跌幅": "获取失败 · 使用上次成功快照",
-    "东方财富/HK/成交额": "获取失败 · 使用上次成功快照",
+    "东方财富/US/涨幅": "成功 · push2.eastmoney.com · 2027-01-02 10:06:30",
+    "东方财富/US/跌幅": "成功 · push2.eastmoney.com · 2027-01-02 10:06:30",
+    "东方财富/US/成交额": "成功 · push2.eastmoney.com · 2027-01-02 10:06:30",
+    "东方财富/HK/涨幅": "成功 · push2.eastmoney.com · 2027-01-02 10:06:30",
+    "东方财富/HK/跌幅": "成功 · push2.eastmoney.com · 2027-01-02 10:06:30",
+    "东方财富/HK/成交额": "成功 · push2.eastmoney.com · 2027-01-02 10:06:30",
     "Nasdaq 财报/2027-01-01": "获取失败",
     "Nasdaq 财报/2027-01-04": "获取失败",
     "Nasdaq 财报/2027-01-05": "获取失败",
